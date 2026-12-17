@@ -247,3 +247,18 @@ Fixed in `0.3.5` (verified: same profile, no warning, `http=401`). Two things fo
    answers.
 2. **The refusal is the honest half.** For 837 entries the runtime refuses up front; for an entry that passes, the
    failure surfaces later and quietly. That asymmetry is worth knowing before treating "installable" as "works".
+
+## Where else this data is the missing half
+
+`dsh-plugin-hub` (609★) already files an issue on a plugin repository **after** a user's install fails — that
+channel exists and works. What it cannot do is tell a user **before** they try. Two places the same evaluation
+would be the difference between "failed silently" and "flagged":
+
+1. **Install-time pre-check.** Given the running harness version and an entry's `engines.dsh`, the verdict is one
+   semver call. `check-engines.mjs` is that call over the whole published index.
+2. **Version-source bugs masquerading as compatibility bugs.** [dsh-plugin-hub#1164](https://github.com/dshplugin/dsh-plugin-hub/issues/1164)
+   is a plugin that cannot be found at all: its release tag is `v20261215-020238` (not semver) while its
+   `package.json` says `20261215.20238.0` (valid semver) and its `engines.dsh` is `>=0.2.2-rc.1` — installable on
+   `0.3.0-rc.3`. Reading the manifest before the tag fixes it; no non-semver handling needed. Measured, not
+   inferred: npm's own rules make this class impossible on the registry (2,535 packages scanned, every
+   `dist-tags.latest` a valid semver), so it only ever comes from a release tag or a hand-maintained list.
