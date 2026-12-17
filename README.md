@@ -427,3 +427,26 @@ Checked before deciding where to spend effort:
 | `dsh-plugin-hub` | 2026-11-23 — no outside merge in 24 days |
 
 That changes the expected value of the two paths: the catalog PRs are in a queue that moves daily; the hub PR is a fix waiting on a maintainer who has not merged anything external for three weeks. Both are worth leaving open, but only one is worth waiting on.
+
+## Clean-room check (a clone, not this machine)
+
+A repository that says "run this" and then fails on a fresh clone is worse than a report with no tool. Tested from
+scratch — `git clone`, `npm install` (one package, 0.4 s), then:
+
+```
+node scripts/check-engines.mjs   837 of 3956 entries … refuse DSH 0.3.0-rc.3 (21.2%)
+node matrix.mjs                  six targets, 481 → 1298 → 794 → 837
+node audit.mjs                   2519 packages, 177 rejected, 1 unreachable
+node report.mjs                  ranked by weekly: dsh-remote 152346, dsh-agent-compare 84920, …
+```
+
+Two defects that only showed up this way, both fixed in `7a7766e`:
+
+1. `audit.mjs` resolved semver through `../dsh-vertical-kit/node_modules/semver` — a path that exists on one
+   machine and nowhere else. Now a declared dependency.
+2. `matrix.mjs` / `forecast.mjs` / `freshness.mjs` / `delta-versions.mjs` required `/tmp/cat-index.json`. They now
+   fetch the published index by default and take a path only when one is passed.
+
+And one number worth keeping: **the per-package scan dropped from 191 to 177 in six hours.** Fourteen packages were
+fixed by their authors between two runs of the same command. That is the strongest evidence that this belongs in a
+schedule rather than in a report — a static document about "which plugins are broken" is obsolete within a day.
