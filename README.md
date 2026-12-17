@@ -192,3 +192,34 @@ manifests — it did, for 12 packages, before the bypass existed):
 32 / 32 installable. Worth stating plainly because it is the one part of the audit that was self-inflicted:
 a report that asks 837 entries to fix their range while its author's own 37 sit in the same list is not
 credible.
+
+## How fresh is the index? (3,956 declared ranges, compared to the registry)
+
+`node freshness.mjs` — catalog snapshot vs live npm, same day:
+
+| state | count | |
+|---|---|---|
+| identical range | 3,824 | 96.7% |
+| range changed since the snapshot | 129 | 3.3% |
+| package removed from npm | 3 | still listed |
+
+Of the 129 changed ranges, evaluated against `0.3.0-rc.3`:
+
+| | count |
+|---|---|
+| was refused, now installs (author fixed it) | **72** |
+| was installable, now refused (regression) | **0** |
+| still refused, range edited for other reasons | 4 |
+| still installable, range edited for other reasons | 53 |
+
+Two corrections to the picture above, in the interest of not overstating it:
+
+1. **The catalog probe is timely** — 96.7% of recorded ranges match the registry. A "stale data" complaint about
+   the index would be wrong.
+2. **The ecosystem heals fast and does not regress** — 72 entries were fixed by their authors within the snapshot
+   window, and none broke. So 837 is a snapshot, not a floor: it moves down on its own. What the catalog lacks is
+   not freshness of the raw field but a **standing evaluation** of it — the number a reader needs is "installable
+   on the version I run", not "what range the author wrote at publish time".
+
+That is also why this belongs in a pipeline rather than in a one-off report: the answer changes whenever an author
+publishes or a harness `rc` ships, and both happen several times a week.

@@ -1,0 +1,1067 @@
+{
+ "at": "2026-12-17T03:34:25.503Z",
+ "checked": 3956,
+ "by": {
+  "same": 3824,
+  "range-changed": 129,
+  "unpublished": 3
+ },
+ "changed": [
+  {
+   "name": "@nz_in_dva/dsh-conch",
+   "snapshotVersion": "0.4.0",
+   "snapshotRange": ">=0.2.0 <0.3.0",
+   "liveVersion": "0.4.1",
+   "liveRange": ">=0.2.0 <0.4.0",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-mcp-and-tools-manager",
+   "snapshotVersion": "0.7.9",
+   "snapshotRange": ">=0.2.2-rc.2 <0.3.0-0",
+   "liveVersion": "0.8.0",
+   "liveRange": ">=0.2.2-rc.2 <0.3.0-0 || >=0.3.0-rc.1 <0.4.0-0",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-simple-chat-edit",
+   "snapshotVersion": "0.6.1",
+   "snapshotRange": ">=0.2.2-rc.2 <0.3.0-0",
+   "liveVersion": "0.6.3",
+   "liveRange": ">=0.2.2-rc.2 <0.4.0-0",
+   "state": "range-changed"
+  },
+  {
+   "name": "@breey05/dsh-balance-widget",
+   "snapshotVersion": "1.4.11",
+   "snapshotRange": ">=0.2.1-rc.2 <0.3.0",
+   "liveVersion": "1.4.13",
+   "liveRange": ">=0.2.1-rc.2 <0.3.0 || ^0.3.0-rc.2",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-next-reply",
+   "snapshotVersion": "0.9.1",
+   "snapshotRange": ">=0.2.2-rc.2",
+   "liveVersion": "0.10.0",
+   "liveRange": ">=0.3.0-rc.2",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-depth-tool-gate",
+   "snapshotVersion": "0.20.0",
+   "snapshotRange": ">=0.2.2-rc.1 <0.3.0-0",
+   "liveVersion": "0.20.3",
+   "liveRange": ">=0.2.2-rc.1 <0.4.0-0",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-moa-native",
+   "snapshotVersion": "4.6.5",
+   "snapshotRange": ">=0.2.1-rc.3 <0.3.0-0",
+   "liveVersion": "4.7.5",
+   "liveRange": ">=0.2.1-rc.3 <0.4.0-0",
+   "state": "range-changed"
+  },
+  {
+   "name": "dwguard-dsh-hmos",
+   "snapshotVersion": "1.0.9",
+   "snapshotRange": ">=0.2.1-rc.0 <0.3.0",
+   "liveVersion": "1.0.10",
+   "liveRange": "^0.3.0-rc.2",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-opencode-go",
+   "snapshotVersion": "0.6.3",
+   "snapshotRange": ">=0.2.1-rc.5",
+   "liveVersion": "0.7.3",
+   "liveRange": ">=0.3.0-rc.1 <0.4.0-0",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-plugin-llm-balance",
+   "snapshotVersion": "0.4.3",
+   "snapshotRange": "^0.2.0-rc.2",
+   "liveVersion": "0.4.4",
+   "liveRange": "^0.2.0-rc.2 || ^0.3.0-rc.2",
+   "state": "range-changed"
+  },
+  {
+   "name": "deepseek-ducktor",
+   "snapshotVersion": "0.2.4",
+   "snapshotRange": ">=0.2.1-rc.2 <0.3.0-0",
+   "liveVersion": "0.2.5",
+   "liveRange": ">=0.2.1-rc.2 <0.4.0-0",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-redo",
+   "snapshotVersion": "0.8.0",
+   "snapshotRange": "0.2.2-rc.5 || 0.3.0-rc.1 || 0.3.0-rc.2",
+   "liveVersion": "0.8.2",
+   "liveRange": "0.2.2-rc.5 || 0.3.0-rc.1 || 0.3.0-rc.2 || 0.3.0-rc.3",
+   "state": "range-changed"
+  },
+  {
+   "name": "@jasonfreelab/dsh-superpowers",
+   "snapshotVersion": "0.4.0",
+   "snapshotRange": ">=0.2.2-rc.4 <0.3.0",
+   "liveVersion": "0.5.1",
+   "liveRange": "^0.3.0-rc.3",
+   "state": "range-changed"
+  },
+  {
+   "name": "@jayyuen66/dsh-ocr-review",
+   "snapshotVersion": "0.1.26",
+   "snapshotRange": "^0.2.3-alpha.4",
+   "liveVersion": "0.2.0",
+   "liveRange": "^0.3.0-rc.2",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-agent-presets",
+   "snapshotVersion": "0.1.2",
+   "snapshotRange": ">=0.2.2-rc.5 <0.3.0",
+   "liveVersion": "0.1.3",
+   "liveRange": ">=0.2.2-rc.5 <0.4.0",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-powertools",
+   "snapshotVersion": "0.6.1",
+   "snapshotRange": "0.3.0-rc.1 || 0.2.3-alpha.2 || 0.2.2-rc.5",
+   "liveVersion": "0.6.3",
+   "liveRange": "^0.3.0-rc.1 || 0.2.3-alpha.2 || 0.2.2-rc.5",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-tavily-mcp",
+   "version": "0.1.2",
+   "range": ">=0.2.1-rc.2 <0.3.0-0 || >=0.2.2-0 <0.3.0-0",
+   "entry": "NingYuanLee/dsh-tavily-mcp",
+   "category": "tools",
+   "state": "unpublished"
+  },
+  {
+   "name": "dsh-tree-view",
+   "snapshotVersion": "1.3.1",
+   "snapshotRange": ">=0.1.5-rc.2 <0.3.0-0",
+   "liveVersion": "1.4.0",
+   "liveRange": ">=0.1.5-rc.2",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-costacean",
+   "snapshotVersion": "0.1.3",
+   "snapshotRange": ">=0.2.2-rc.3 <0.3.0",
+   "liveVersion": "0.1.5",
+   "liveRange": ">=0.2.0-rc.1",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-glassbox",
+   "snapshotVersion": "0.2.4",
+   "snapshotRange": ">=0.2.2-rc.3 <0.3.0",
+   "liveVersion": "0.3.10",
+   "liveRange": ">=0.2.0-rc.1",
+   "state": "range-changed"
+  },
+  {
+   "name": "@sieuno/dsh-native-collab",
+   "snapshotVersion": "0.5.0",
+   "snapshotRange": "=0.3.0-rc.1",
+   "liveVersion": "0.5.1",
+   "liveRange": "=0.3.0-rc.1 || =0.3.0-rc.2 || =0.3.0-rc.3",
+   "state": "range-changed"
+  },
+  {
+   "name": "@just-ai/dsh-auto-update",
+   "version": "0.1.5",
+   "range": ">=0.2.0-rc.2",
+   "entry": "Tuhuaqing/just-dsh-plugins#dsh-auto-update",
+   "category": "usage",
+   "state": "unpublished"
+  },
+  {
+   "name": "dsh-zotero",
+   "snapshotVersion": "1.6.0",
+   "snapshotRange": ">=0.3.0-rc.1 <0.4.0",
+   "liveVersion": "1.6.1",
+   "liveRange": ">=0.3.0-rc.3 <0.4.0-0",
+   "state": "range-changed"
+  },
+  {
+   "name": "@wilshi/dsh-agent-deck",
+   "snapshotVersion": "0.2.0",
+   "snapshotRange": ">=0.1.5-rc.3 <0.3.0-0",
+   "liveVersion": "0.3.0",
+   "liveRange": ">=0.1.5-rc.3 <0.4.0-0",
+   "state": "range-changed"
+  },
+  {
+   "name": "@wisdoverse/dsh-inline-media-viewer",
+   "snapshotVersion": "1.0.16",
+   "snapshotRange": ">=0.1.7-rc.2 <=0.2.2-rc.5 || 0.2.3-alpha.2",
+   "liveVersion": "1.0.17",
+   "liveRange": ">=0.1.7-rc.2 <=0.2.2-rc.5 || 0.2.3-alpha.2 || 0.3.0-rc.2",
+   "state": "range-changed"
+  },
+  {
+   "name": "@wisdoverse/dsh-skills-manager",
+   "snapshotVersion": "1.0.10",
+   "snapshotRange": ">=0.1.1-rc.2 <0.1.2 || >=0.1.2-alpha.3 <0.2.0-0 || >=0.1.3-alpha.1 <0.2.0-0 || 0.2.0-rc.2 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.5 || 0.2.2-rc.1 || 0.2.2-rc.3 || 0.2.2-rc.5 || 0.2.3-alpha.2",
+   "liveVersion": "1.0.11",
+   "liveRange": ">=0.1.1-rc.2 <0.1.2 || >=0.1.2-alpha.3 <0.2.0-0 || >=0.1.3-alpha.1 <0.2.0-0 || 0.2.0-rc.2 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.5 || 0.2.2-rc.1 || 0.2.2-rc.3 || 0.2.2-rc.5 || 0.2.3-alpha.2 || 0.3.0-rc.2",
+   "state": "range-changed"
+  },
+  {
+   "name": "@xiao-53/dsh-mindmap",
+   "snapshotVersion": "0.4.9",
+   "snapshotRange": ">=0.2.2-alpha.3 <0.3.0-0",
+   "liveVersion": "0.5.0",
+   "liveRange": ">=0.3.0-rc.2 <0.4.0-0",
+   "state": "range-changed"
+  },
+  {
+   "name": "@zhubai0528/dsh-client-ui-aqua-community-fix",
+   "snapshotVersion": "2.0.10",
+   "snapshotRange": ">=0.2.1-0 <0.3.0",
+   "liveVersion": "2.3.0",
+   "liveRange": ">=0.2.1-0 <0.4.0-0",
+   "state": "range-changed"
+  },
+  {
+   "name": "@zhengxiantai/dsh-mindmap",
+   "snapshotVersion": "0.12.1",
+   "snapshotRange": "^0.3.0-rc.2",
+   "liveVersion": "0.12.2",
+   "liveRange": ">=0.3.0-rc.2 <0.4.0-0",
+   "state": "range-changed"
+  },
+  {
+   "name": "@alb233/dsh-error-monitor",
+   "snapshotVersion": "1.7.0",
+   "snapshotRange": ">=0.2.2-rc.1 <0.3.0-0",
+   "liveVersion": "1.7.3",
+   "liveRange": ">=0.2.2-rc.1 <0.4.0-0",
+   "state": "range-changed"
+  },
+  {
+   "name": "@alexturbo/dsh-roblox-development",
+   "snapshotVersion": "1.8.3",
+   "snapshotRange": ">=0.2.2-rc.5 <0.4.0",
+   "liveVersion": "1.9.0",
+   "liveRange": ">=0.2.3-alpha.3 <0.4.0",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-skills-manager-plus",
+   "snapshotVersion": "0.2.3",
+   "snapshotRange": ">=0.1.5-rc.1",
+   "liveVersion": "0.2.4",
+   "liveRange": ">0.2.0",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-content-search",
+   "snapshotVersion": "1.0.1",
+   "snapshotRange": ">=0.1.6-alpha.1 <0.3.0",
+   "liveVersion": "1.0.2",
+   "liveRange": ">=0.2.0-0",
+   "state": "range-changed"
+  },
+  {
+   "name": "@npmghost/dsh-ram-meter",
+   "snapshotVersion": "0.1.3",
+   "snapshotRange": ">=0.2.2-rc.2 <0.3.0",
+   "liveVersion": "0.1.4",
+   "liveRange": ">=0.2.2-rc.2 <0.3.0-0 || >=0.3.0-rc.2 <0.4.0",
+   "state": "range-changed"
+  },
+  {
+   "name": "@ash-qw/dsh-theme-prts",
+   "snapshotVersion": "5.1.0",
+   "snapshotRange": "0.3.0-rc.1 || 0.3.0-rc.2",
+   "liveVersion": "5.2.0",
+   "liveRange": "0.3.0-rc.1 || 0.3.0-rc.2 || 0.3.0-rc.3",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-supervision",
+   "snapshotVersion": "0.3.1",
+   "snapshotRange": "^0.3.0-rc.2",
+   "liveVersion": "0.3.2",
+   "liveRange": "^0.3.0-rc.3",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-workflow-orchestrator",
+   "snapshotVersion": "0.4.0",
+   "snapshotRange": ">=0.2.2-rc.3 <0.3.0-0",
+   "liveVersion": "0.5.0",
+   "liveRange": ">=0.2.2-rc.3 <0.4.0-0 || >=0.3.0-0 <0.4.0-0",
+   "state": "range-changed"
+  },
+  {
+   "name": "harness-dsh-native",
+   "snapshotVersion": "0.8.0",
+   "snapshotRange": "0.2.1-rc.2 || 0.2.2-rc.5",
+   "liveVersion": "0.8.2",
+   "liveRange": ">=0.2.1-rc.2",
+   "state": "range-changed"
+  },
+  {
+   "name": "@elvisw/dsh-magic-context",
+   "snapshotVersion": "0.18.15",
+   "snapshotRange": "0.2.1-rc.1 || 0.2.2-rc.1 || 0.2.2-rc.5",
+   "liveVersion": "0.18.16",
+   "liveRange": "0.2.1-rc.1 || 0.2.2-rc.1 || 0.2.2-rc.5 || 0.3.0-rc.3",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-structured",
+   "snapshotVersion": "1.4.5",
+   "snapshotRange": ">=0.1.7-rc.2 <0.4.0-0 || >=0.2.1-rc.0 <0.2.2",
+   "liveVersion": "1.4.7",
+   "liveRange": ">=0.1.7-rc.2 <0.4.0-0",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-leader-agent",
+   "snapshotVersion": "0.11.0",
+   "snapshotRange": ">=0.2.1-rc.2 <0.3.0",
+   "liveVersion": "0.12.0",
+   "liveRange": ">=0.2.1-rc.2 <0.3.0-0 || >=0.3.0-rc.2 <0.4.0",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-live-captions",
+   "snapshotVersion": "1.1.1",
+   "snapshotRange": ">=0.2.2-rc.1 <0.3.0-0",
+   "liveVersion": "1.1.2",
+   "liveRange": ">=0.2.2-rc.1 <0.3.0-0 || >=0.3.0-rc.3 <0.4.0-0",
+   "state": "range-changed"
+  },
+  {
+   "name": "@fotor-ai/dsh-fotor-plugin",
+   "snapshotVersion": "0.8.1",
+   "snapshotRange": ">=0.2.1-rc.2 <0.3.0-0",
+   "liveVersion": "0.8.2",
+   "liveRange": ">=0.3.0-rc.1",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-codebuddy-cli",
+   "snapshotVersion": "0.4.15",
+   "snapshotRange": ">=0.2.1-rc.2 <0.3.0",
+   "liveVersion": "0.5.1",
+   "liveRange": "^0.3.0-rc.2",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-plugin-dingtalk-bridge",
+   "snapshotVersion": "0.5.1",
+   "snapshotRange": ">=0.2.1-rc.3 <0.3.0-0",
+   "liveVersion": "0.5.2",
+   "liveRange": ">=0.2.1-rc.3 <0.4.0-0",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-tool-deny",
+   "snapshotVersion": "0.1.2",
+   "snapshotRange": ">=0.2.1-rc.1 <0.3.0-0",
+   "liveVersion": "0.1.3",
+   "liveRange": ">=0.2.1-rc.1 <1.0.0-0",
+   "state": "range-changed"
+  },
+  {
+   "name": "@ictrek/dsh-tool-audio-transcription",
+   "version": "0.1.2",
+   "range": "0.2.2-rc.1",
+   "entry": "ictrektech/V-yovoice#tool-audio-transcription",
+   "category": "voice",
+   "state": "unpublished"
+  },
+  {
+   "name": "dsh-file-library",
+   "snapshotVersion": "0.3.0",
+   "snapshotRange": ">=0.2.2-rc.3 <0.4.0-0",
+   "liveVersion": "0.4.0",
+   "liveRange": ">=0.2.2-rc.3 <0.3.0-0 || >=0.3.0-rc.1 <0.4.0-0",
+   "state": "range-changed"
+  },
+  {
+   "name": "@kagurazakayashi/dsh-startup-command",
+   "snapshotVersion": "1.1.2",
+   "snapshotRange": ">=0.2.0-rc.1",
+   "liveVersion": "1.2.0",
+   "liveRange": ">=0.2.0-rc.1 <0.4.0-0",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-warp-prism",
+   "snapshotVersion": "0.8.0",
+   "snapshotRange": ">=0.2.2-rc.1 <0.3.0-0",
+   "liveVersion": "0.8.1",
+   "liveRange": "^0.3.0-rc.2",
+   "state": "range-changed"
+  },
+  {
+   "name": "@kutebai/dsh-keelwatch",
+   "snapshotVersion": "0.4.3",
+   "snapshotRange": ">=0.2.1-0 <0.3.0-0",
+   "liveVersion": "0.5.0",
+   "liveRange": ">=0.3.0-rc.2 <0.4.0-0",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-pstack",
+   "snapshotVersion": "0.5.2",
+   "snapshotRange": ">=0.2.2-rc.2",
+   "liveVersion": "0.6.0",
+   "liveRange": ">=0.3.0-alpha.1",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-mem0",
+   "snapshotVersion": "0.6.3",
+   "snapshotRange": ">=0.2.1-rc.5 <0.3.0",
+   "liveVersion": "0.6.4",
+   "liveRange": ">=0.2.1-rc.5 <0.4.0-0",
+   "state": "range-changed"
+  },
+  {
+   "name": "@lightcheng/dsh-strata",
+   "snapshotVersion": "0.5.3",
+   "snapshotRange": ">=0.2.1-rc.5 <0.3.0",
+   "liveVersion": "0.5.4",
+   "liveRange": ">=0.2.1-rc.5 <0.4.0-0",
+   "state": "range-changed"
+  },
+  {
+   "name": "@lightcheng/dsh-slate",
+   "snapshotVersion": "0.2.9",
+   "snapshotRange": ">=0.2.1-rc.5 <0.3.0",
+   "liveVersion": "0.3.1",
+   "liveRange": ">=0.2.1-rc.5 <0.4.0-0",
+   "state": "range-changed"
+  },
+  {
+   "name": "@lingda-ai/dsh-plugin-hublink",
+   "snapshotVersion": "0.3.6",
+   "snapshotRange": ">=0.2.2-rc.5 <0.3.0-0 || >=0.3.0-0 <0.4.0-0",
+   "liveVersion": "0.3.7",
+   "liveRange": ">=0.2.2-rc.5 <0.2.3-0 || >=0.2.3-0 <0.2.4-0 || >=0.3.0-0 <0.3.1-0 || >=0.3.1-0 <0.4.0-0",
+   "state": "range-changed"
+  },
+  {
+   "name": "@lingda-ai/dsh-plugin-ledger",
+   "snapshotVersion": "0.1.40",
+   "snapshotRange": ">=0.2.2-rc.5 <0.3.0-0 || >=0.3.0-0 <0.4.0-0",
+   "liveVersion": "0.1.41",
+   "liveRange": ">=0.2.2-rc.5 <0.2.3-0 || >=0.2.3-0 <0.2.4-0 || >=0.3.0-0 <0.3.1-0 || >=0.3.1-0 <0.4.0-0",
+   "state": "range-changed"
+  },
+  {
+   "name": "@lingda-ai/dsh-plugin-quota",
+   "snapshotVersion": "0.1.21",
+   "snapshotRange": ">=0.2.2-rc.5 <0.3.0-0 || >=0.3.0-0 <0.4.0-0",
+   "liveVersion": "0.1.22",
+   "liveRange": ">=0.2.2-rc.5 <0.2.3-0 || >=0.2.3-0 <0.2.4-0 || >=0.3.0-0 <0.3.1-0 || >=0.3.1-0 <0.4.0-0",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-plugin-tower",
+   "snapshotVersion": "0.12.10",
+   "snapshotRange": ">=0.2.2-rc.5 <0.3.0-0 || >=0.3.0-0 <0.4.0-0",
+   "liveVersion": "0.12.11",
+   "liveRange": ">=0.2.2-rc.5 <0.2.3-0 || >=0.2.3-0 <0.2.4-0 || >=0.3.0-0 <0.3.1-0 || >=0.3.1-0 <0.4.0-0",
+   "state": "range-changed"
+  },
+  {
+   "name": "@lingda-ai/dsh-plugin-replay",
+   "snapshotVersion": "0.1.20",
+   "snapshotRange": ">=0.2.2-rc.5 <0.3.0-0 || >=0.3.0-0 <0.4.0-0",
+   "liveVersion": "0.1.21",
+   "liveRange": ">=0.2.2-rc.5 <0.2.3-0 || >=0.2.3-0 <0.2.4-0 || >=0.3.0-0 <0.3.1-0 || >=0.3.1-0 <0.4.0-0",
+   "state": "range-changed"
+  },
+  {
+   "name": "@lingda-ai/dsh-plugin-skyport",
+   "snapshotVersion": "0.2.4",
+   "snapshotRange": ">=0.2.2-rc.5 <0.3.0-0 || >=0.3.0-0 <0.4.0-0",
+   "liveVersion": "0.2.5",
+   "liveRange": ">=0.2.2-rc.5 <0.2.3-0 || >=0.2.3-0 <0.2.4-0 || >=0.3.0-0 <0.3.1-0 || >=0.3.1-0 <0.4.0-0",
+   "state": "range-changed"
+  },
+  {
+   "name": "@lingda-ai/dsh-plugin-vault",
+   "snapshotVersion": "0.1.17",
+   "snapshotRange": ">=0.2.2-rc.5 <0.3.0-0 || >=0.3.0-0 <0.4.0-0",
+   "liveVersion": "0.1.18",
+   "liveRange": ">=0.2.2-rc.5 <0.2.3-0 || >=0.2.3-0 <0.2.4-0 || >=0.3.0-0 <0.3.1-0 || >=0.3.1-0 <0.4.0-0",
+   "state": "range-changed"
+  },
+  {
+   "name": "@lostgost/dsh-timezone-set",
+   "snapshotVersion": "0.5.3",
+   "snapshotRange": "^0.2.2-rc.5 || 0.3.0-rc.1 || 0.3.0-rc.2",
+   "liveVersion": "0.5.4",
+   "liveRange": "^0.2.2-rc.5 || >=0.3.0-rc.1 <0.4.0-0",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-kube",
+   "snapshotVersion": "2.0.0",
+   "snapshotRange": "0.2.0-rc.2 || >=0.2.1-rc.1 <0.3.0-0",
+   "liveVersion": "2.0.1",
+   "liveRange": ">=0.2.0-rc.2",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-split-workspace",
+   "snapshotVersion": "0.14.9",
+   "snapshotRange": ">=0.2.0-rc.2",
+   "liveVersion": "0.14.10",
+   "liveRange": ">=0.2.0-rc.1",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-coding-sound",
+   "snapshotVersion": "0.3.1",
+   "snapshotRange": ">=0.3.0-rc.1",
+   "liveVersion": "0.3.2",
+   "liveRange": ">=0.2.0-rc.1",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-think-effort",
+   "snapshotVersion": "0.8.2",
+   "snapshotRange": ">=0.3.0-rc.1",
+   "liveVersion": "0.8.3",
+   "liveRange": ">=0.2.0-rc.1",
+   "state": "range-changed"
+  },
+  {
+   "name": "@mokuyoaxis/dsh-iris",
+   "snapshotVersion": "0.3.6",
+   "snapshotRange": "0.1.2-rc.1 || 0.1.5-rc.1 || 0.1.5-rc.2 || 0.1.5-rc.3 || 0.1.7-rc.1 || 0.1.7-rc.2 || 0.2.0-rc.1 || 0.2.0-rc.2 || 0.2.1-alpha.1 || 0.2.1-alpha.2 || 0.2.1-alpha.3 || 0.2.1-alpha.4 || 0.2.1-alpha.5 || 0.2.1-rc.1 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.4 || 0.2.1-rc.5 || 0.2.2-alpha.2 || 0.2.2-alpha.3 || 0.2.2-rc.1 || 0.2.2-rc.2 || 0.2.2-rc.3 || 0.2.2-rc.4 || 0.2.2-rc.5",
+   "liveVersion": "0.3.8",
+   "liveRange": "0.1.2-rc.1 || 0.1.5-rc.1 || 0.1.5-rc.2 || 0.1.5-rc.3 || 0.1.7-rc.1 || 0.1.7-rc.2 || 0.2.0-rc.1 || 0.2.0-rc.2 || 0.2.1-alpha.1 || 0.2.1-alpha.2 || 0.2.1-alpha.3 || 0.2.1-alpha.4 || 0.2.1-alpha.5 || 0.2.1-rc.1 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.4 || 0.2.1-rc.5 || 0.2.2-alpha.2 || 0.2.2-alpha.3 || 0.2.2-rc.1 || 0.2.2-rc.2 || 0.2.2-rc.3 || 0.2.2-rc.4 || 0.2.2-rc.5 || 0.3.0-alpha.1 || 0.3.0-rc.1",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-coding-next-preset",
+   "snapshotVersion": "0.7.3",
+   "snapshotRange": ">=0.2.2-rc.3 <=0.2.2-rc.5",
+   "liveVersion": "0.7.5",
+   "liveRange": "^0.3.0-rc.1",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-eplan",
+   "snapshotVersion": "0.16.4",
+   "snapshotRange": ">=0.2.2-rc.3 <=0.2.2-rc.5",
+   "liveVersion": "0.17.0",
+   "liveRange": ">=0.3.0-rc.1 <0.4.0-0",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-go-plugin-sync",
+   "snapshotVersion": "0.6.5",
+   "snapshotRange": ">=0.2.1-rc.2 <0.2.2-0 || >=0.2.2-rc.1",
+   "liveVersion": "0.6.6",
+   "liveRange": ">=0.2.1-rc.2 <0.2.2-0 || >=0.2.2-rc.1 <0.3.0-0 || >=0.3.0-alpha.1 <0.4.0-0",
+   "state": "range-changed"
+  },
+  {
+   "name": "@oxmumu3/dsh-family-assistant",
+   "snapshotVersion": "0.2.13",
+   "snapshotRange": "0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.4 || 0.2.1-rc.5 || 0.2.2-rc.1 || 0.2.2-rc.2 || 0.2.2-rc.3 || 0.2.2-rc.4 || 0.2.2-rc.5 || 0.2.3-alpha.2 || 0.2.3-alpha.3 || 0.3.0-rc.1 || 0.3.0-rc.2",
+   "liveVersion": "0.2.14",
+   "liveRange": "0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.4 || 0.2.1-rc.5 || 0.2.2-rc.1 || 0.2.2-rc.2 || 0.2.2-rc.3 || 0.2.2-rc.4 || 0.2.2-rc.5 || 0.2.3-alpha.2 || 0.2.3-alpha.3 || >=0.3.0-rc.1 <0.4.0-0",
+   "state": "range-changed"
+  },
+  {
+   "name": "@oxmumu3/dsh-plugin-finder",
+   "snapshotVersion": "0.17.1",
+   "snapshotRange": "0.2.1-rc.5 || 0.2.2-rc.1 || 0.2.2-rc.2 || 0.2.2-rc.3 || 0.2.2-rc.4 || 0.2.2-rc.5 || 0.2.3-alpha.2 || 0.2.3-alpha.3 || 0.3.0-rc.1 || 0.3.0-rc.2",
+   "liveVersion": "0.17.2",
+   "liveRange": "0.2.1-rc.5 || 0.2.2-rc.1 || 0.2.2-rc.2 || 0.2.2-rc.3 || 0.2.2-rc.4 || 0.2.2-rc.5 || 0.2.3-alpha.2 || 0.2.3-alpha.3 || >=0.3.0-rc.1 <0.4.0-0",
+   "state": "range-changed"
+  },
+  {
+   "name": "@oxmumu3/dsh-project-companion",
+   "snapshotVersion": "0.45.17",
+   "snapshotRange": "0.2.0-rc.2 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.4 || 0.2.1-rc.5 || 0.2.2-rc.1 || 0.2.2-rc.2 || 0.2.2-rc.3 || 0.2.2-rc.4 || 0.2.2-rc.5 || 0.2.3-alpha.2 || 0.2.3-alpha.3 || 0.3.0-rc.1 || 0.3.0-rc.2",
+   "liveVersion": "0.45.18",
+   "liveRange": "0.2.0-rc.2 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.4 || 0.2.1-rc.5 || 0.2.2-rc.1 || 0.2.2-rc.2 || 0.2.2-rc.3 || 0.2.2-rc.4 || 0.2.2-rc.5 || 0.2.3-alpha.2 || 0.2.3-alpha.3 || >=0.3.0-rc.1 <0.4.0-0",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-batch-review",
+   "snapshotVersion": "1.1.3",
+   "snapshotRange": ">=0.2.1-rc.3 <0.2.2 || >=0.2.2-rc.1 <=0.2.2 || >=0.2.3-alpha.1 <=0.2.3",
+   "liveVersion": "1.2.0",
+   "liveRange": ">=0.2.1-rc.3 <0.2.2 || >=0.2.2-rc.1 <=0.2.2 || >=0.2.3-alpha.1 <0.2.4 || >=0.3.0-alpha.1 <=0.3.0",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-xiaomi-tts",
+   "snapshotVersion": "5.9.0",
+   "snapshotRange": ">=0.2.3-alpha.4",
+   "liveVersion": "5.9.1",
+   "liveRange": ">=0.2.3-alpha.4 || >=0.3.0-0",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-qixin-insight-mcp-oauth",
+   "snapshotVersion": "1.1.1",
+   "snapshotRange": ">=0.1.1-rc.2 <0.3.0-0",
+   "liveVersion": "1.1.2",
+   "liveRange": ">=0.1.1-rc.2",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-session-status-hub",
+   "snapshotVersion": "0.6.1",
+   "snapshotRange": ">=0.2.0-rc.2",
+   "liveVersion": "0.6.2",
+   "liveRange": ">=0.2.2-rc.2",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-oc-tui",
+   "snapshotVersion": "0.4.0",
+   "snapshotRange": ">=0.1.1-rc.2 <0.3.0-0",
+   "liveVersion": "0.5.0",
+   "liveRange": ">=0.1.1-rc.2 <0.3.0-0 || >=0.3.0-rc.1 <=0.3.0-rc.2",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-attune",
+   "snapshotVersion": "0.5.0",
+   "snapshotRange": ">=0.2.1-rc.1 <0.3.0-0",
+   "liveVersion": "0.6.0",
+   "liveRange": ">=0.2.1-rc.1 <0.4.0-0",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-note-to-learn",
+   "snapshotVersion": "0.1.11",
+   "snapshotRange": ">=0.2.2-rc.1 <0.3.0-0",
+   "liveVersion": "0.2.1",
+   "liveRange": ">=0.2.2-rc.1 <0.3.0-0 || >=0.3.0-rc.2 <0.4.0-0",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-environment-tray",
+   "snapshotVersion": "0.1.3",
+   "snapshotRange": "^0.2.0-rc.2",
+   "liveVersion": "0.1.4",
+   "liveRange": "^0.3.0-rc.2",
+   "state": "range-changed"
+  },
+  {
+   "name": "@jiyicell/dsh-hongguo",
+   "snapshotVersion": "1.3.1",
+   "snapshotRange": ">=0.2.3",
+   "liveVersion": "1.3.2",
+   "liveRange": ">=0.2.3 <0.4.0-0",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-readpilot",
+   "snapshotVersion": "0.7.0",
+   "snapshotRange": ">=0.2.2-rc.2 <0.3.0",
+   "liveVersion": "0.8.0",
+   "liveRange": "^0.3.0-rc.2",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-evolve-preset",
+   "snapshotVersion": "0.2.11",
+   "snapshotRange": ">=0.2.1-alpha.4",
+   "liveVersion": "0.2.12",
+   "liveRange": ">=0.3.0-rc.2",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-plc-decode",
+   "snapshotVersion": "0.4.1",
+   "snapshotRange": ">=0.2.1-alpha.1",
+   "liveVersion": "0.4.2",
+   "liveRange": ">=0.3.0-rc.2",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-xmind-viewer",
+   "snapshotVersion": "0.1.0",
+   "snapshotRange": ">=0.2.2-rc.3 <0.3.0",
+   "liveVersion": "0.1.1",
+   "liveRange": "^0.2.2-rc.3 || ^0.3.0-rc.1",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-shell-switch",
+   "snapshotVersion": "0.4.9",
+   "snapshotRange": ">=0.2.1-rc.2 <0.3.0",
+   "liveVersion": "0.4.10",
+   "liveRange": ">=0.2.1-rc.2 <0.4.0",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-soul-radar",
+   "snapshotVersion": "0.5.16",
+   "snapshotRange": ">=0.2.2-0",
+   "liveVersion": "0.5.18",
+   "liveRange": ">=0.2.2-0 <0.4.0",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-checkpoints",
+   "snapshotVersion": "2.1.1",
+   "snapshotRange": "^0.2.1-rc.3",
+   "liveVersion": "2.1.2",
+   "liveRange": "^0.2.1-rc.3 || ^0.3.0-rc.1",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-damage-pulse",
+   "snapshotVersion": "4.3.16",
+   "snapshotRange": "^0.1.0-rc.5||^0.1.1-rc.2||^0.1.2-alpha.1||^0.1.3-alpha.1||^0.1.5-alpha.1||^0.1.6-alpha.1||^0.1.7-rc.2||0.2.0-rc.2||0.2.1-rc.1||0.2.1-rc.2||0.2.1-rc.3||0.2.1-rc.4||0.2.1-rc.5||0.2.2-alpha.2||0.2.2-alpha.3||0.2.2-alpha.2-ce7073d-dirty||0.2.2-rc.1||0.2.2-rc.2||0.2.2-rc.3||0.2.2-rc.4||0.2.2-rc.5||0.2.3-alpha.1||0.2.3-alpha.2||0.2.3-alpha.3||0.2.3-alpha.4||0.3.0-alpha.1||0.3.0-rc.1",
+   "liveVersion": "4.3.18",
+   "liveRange": "^0.1.0-rc.5||^0.1.1-rc.2||^0.1.2-alpha.1||^0.1.3-alpha.1||^0.1.5-alpha.1||^0.1.6-alpha.1||^0.1.7-rc.2||0.2.0-rc.2||0.2.1-rc.1||0.2.1-rc.2||0.2.1-rc.3||0.2.1-rc.4||0.2.1-rc.5||0.2.2-alpha.2||0.2.2-alpha.3||0.2.2-alpha.2-ce7073d-dirty||0.2.2-rc.1||0.2.2-rc.2||0.2.2-rc.3||0.2.2-rc.4||0.2.2-rc.5||0.2.3-alpha.1||0.2.3-alpha.2||0.2.3-alpha.3||0.2.3-alpha.4||0.3.0-alpha.1||0.3.0-rc.1||0.3.0-rc.2||0.3.0-rc.3",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-notify-xc",
+   "snapshotVersion": "0.2.9",
+   "snapshotRange": ">=0.1.2-alpha.4",
+   "liveVersion": "0.2.11",
+   "liveRange": "^0.3.0-rc.2",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-power-xc",
+   "snapshotVersion": "0.1.10",
+   "snapshotRange": ">=0.2.0-rc.1",
+   "liveVersion": "0.1.12",
+   "liveRange": "^0.3.0-rc.2",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-native-uia",
+   "snapshotVersion": "0.10.3",
+   "snapshotRange": "0.3.0-rc.2",
+   "liveVersion": "0.10.6",
+   "liveRange": "0.3.0-rc.2 || 0.3.0-rc.3",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-everywhere",
+   "snapshotVersion": "0.1.2",
+   "snapshotRange": ">=0.1.5-rc.2 <0.3.0",
+   "liveVersion": "0.2.0",
+   "liveRange": ">=0.1.5-rc.2 <0.4.0",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-kharon-cockpit",
+   "snapshotVersion": "1.1.2",
+   "snapshotRange": "^0.2.0-rc.1 || ^0.3.0-rc.1",
+   "liveVersion": "1.2.0",
+   "liveRange": ">=0.2.3",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-subscription-balance",
+   "snapshotVersion": "1.6.2",
+   "snapshotRange": ">=0.2.2-rc.1 <0.3.0",
+   "liveVersion": "1.7.0",
+   "liveRange": ">=0.2.2-rc.1 <0.4.0-0",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-adr-check",
+   "snapshotVersion": "0.2.4",
+   "snapshotRange": ">=0.2.2-rc.1 <0.3.0-0",
+   "liveVersion": "0.2.5",
+   "liveRange": ">=0.2.2-rc.1 || >=0.3.0-0 <0.4.0-0",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-agreement-check",
+   "snapshotVersion": "0.1.5",
+   "snapshotRange": ">=0.2.2-rc.1 <0.3.0-0",
+   "liveVersion": "0.1.6",
+   "liveRange": ">=0.2.2-rc.1 || >=0.3.0-0 <0.4.0-0",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-api-doc-check",
+   "snapshotVersion": "0.1.5",
+   "snapshotRange": ">=0.2.2-rc.1 <0.3.0-0",
+   "liveVersion": "0.1.6",
+   "liveRange": ">=0.2.2-rc.1 || >=0.3.0-0 <0.4.0-0",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-bug-report-check",
+   "snapshotVersion": "0.1.4",
+   "snapshotRange": ">=0.2.2-rc.1 <0.3.0-0",
+   "liveVersion": "0.1.5",
+   "liveRange": ">=0.2.2-rc.1 || >=0.3.0-0 <0.4.0-0",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-commit-msg-check",
+   "snapshotVersion": "0.3.3",
+   "snapshotRange": ">=0.2.2-rc.1 <0.3.0-0",
+   "liveVersion": "0.3.4",
+   "liveRange": ">=0.2.2-rc.1 || >=0.3.0-0 <0.4.0-0",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-contributing-check",
+   "snapshotVersion": "0.1.2",
+   "snapshotRange": ">=0.2.2-rc.1 <0.3.0-0",
+   "liveVersion": "0.1.3",
+   "liveRange": ">=0.2.2-rc.1 || >=0.3.0-0 <0.4.0-0",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-dockerfile-check",
+   "snapshotVersion": "0.1.3",
+   "snapshotRange": ">=0.2.2-rc.1 <0.3.0-0",
+   "liveVersion": "0.1.4",
+   "liveRange": ">=0.2.2-rc.1 || >=0.3.0-0 <0.4.0-0",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-document-check",
+   "snapshotVersion": "0.1.12",
+   "snapshotRange": ">=0.2.2-rc.1 <0.3.0-0",
+   "liveVersion": "0.1.13",
+   "liveRange": ">=0.2.2-rc.1 || >=0.3.0-0 <0.4.0-0",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-env-example-check",
+   "snapshotVersion": "0.2.3",
+   "snapshotRange": ">=0.2.2-rc.1 <0.3.0-0",
+   "liveVersion": "0.2.4",
+   "liveRange": ">=0.2.2-rc.1 || >=0.3.0-0 <0.4.0-0",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-expense-claim-check",
+   "snapshotVersion": "0.1.3",
+   "snapshotRange": ">=0.2.2-rc.1 <0.3.0-0",
+   "liveVersion": "0.1.4",
+   "liveRange": ">=0.2.2-rc.1 || >=0.3.0-0 <0.4.0-0",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-handover-check",
+   "snapshotVersion": "0.2.7",
+   "snapshotRange": ">=0.2.2-rc.1 <0.3.0-0",
+   "liveVersion": "0.2.8",
+   "liveRange": ">=0.2.2-rc.1 || >=0.3.0-0 <0.4.0-0",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-invoice-check",
+   "snapshotVersion": "0.1.4",
+   "snapshotRange": ">=0.2.2-rc.1 <0.3.0-0",
+   "liveVersion": "0.1.5",
+   "liveRange": ">=0.2.2-rc.1 || >=0.3.0-0 <0.4.0-0",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-incident-report-check",
+   "snapshotVersion": "0.1.4",
+   "snapshotRange": ">=0.2.2-rc.1 <0.3.0-0",
+   "liveVersion": "0.1.5",
+   "liveRange": ">=0.2.2-rc.1 || >=0.3.0-0 <0.4.0-0",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-license-check",
+   "snapshotVersion": "0.2.3",
+   "snapshotRange": ">=0.2.2-rc.1 <0.3.0-0",
+   "liveVersion": "0.2.4",
+   "liveRange": ">=0.2.2-rc.1 || >=0.3.0-0 <0.4.0-0",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-listing-check",
+   "snapshotVersion": "0.2.2",
+   "snapshotRange": ">=0.2.2-rc.1 <0.3.0-0",
+   "liveVersion": "0.2.3",
+   "liveRange": ">=0.2.2-rc.1 || >=0.3.0-0 <0.4.0-0",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-migration-guide-check",
+   "snapshotVersion": "0.1.5",
+   "snapshotRange": ">=0.2.2-rc.1 <0.3.0-0",
+   "liveVersion": "0.1.6",
+   "liveRange": ">=0.2.2-rc.1 || >=0.3.0-0 <0.4.0-0",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-meeting-notes-check",
+   "snapshotVersion": "0.1.6",
+   "snapshotRange": ">=0.2.2-rc.1 <0.3.0-0",
+   "liveVersion": "0.1.7",
+   "liveRange": ">=0.2.2-rc.1 || >=0.3.0-0 <0.4.0-0",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-onboarding-check",
+   "snapshotVersion": "0.3.8",
+   "snapshotRange": ">=0.2.2-rc.1 <0.3.0-0",
+   "liveVersion": "0.3.9",
+   "liveRange": ">=0.2.2-rc.1 || >=0.3.0-0 <0.4.0-0",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-ops-runbook-check",
+   "snapshotVersion": "0.2.5",
+   "snapshotRange": ">=0.2.2-rc.1 <0.3.0-0",
+   "liveVersion": "0.2.6",
+   "liveRange": ">=0.2.2-rc.1 || >=0.3.0-0 <0.4.0-0",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-perf-report-check",
+   "snapshotVersion": "0.1.2",
+   "snapshotRange": ">=0.2.2-rc.1 <0.3.0-0",
+   "liveVersion": "0.1.3",
+   "liveRange": ">=0.2.2-rc.1 || >=0.3.0-0 <0.4.0-0",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-plugin-entry-check",
+   "snapshotVersion": "0.1.5",
+   "snapshotRange": ">=0.2.2-rc.1 <0.3.0-0",
+   "liveVersion": "0.1.6",
+   "liveRange": ">=0.2.2-rc.1 || >=0.3.0-0 <0.4.0-0",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-plugin-healthcheck",
+   "snapshotVersion": "0.3.2",
+   "snapshotRange": ">=0.2.2-rc.1 <0.3.0-0",
+   "liveVersion": "0.3.4",
+   "liveRange": ">=0.2.2-rc.1 || >=0.3.0-0 <0.4.0-0",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-pr-description-check",
+   "snapshotVersion": "0.2.3",
+   "snapshotRange": ">=0.2.2-rc.1 <0.3.0-0",
+   "liveVersion": "0.2.4",
+   "liveRange": ">=0.2.2-rc.1 || >=0.3.0-0 <0.4.0-0",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-privacy-notice-check",
+   "snapshotVersion": "0.1.5",
+   "snapshotRange": ">=0.2.2-rc.1 <0.3.0-0",
+   "liveVersion": "0.1.6",
+   "liveRange": ">=0.2.2-rc.1 || >=0.3.0-0 <0.4.0-0",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-release-notes-check",
+   "snapshotVersion": "0.3.3",
+   "snapshotRange": ">=0.2.2-rc.1 <0.3.0-0",
+   "liveVersion": "0.3.4",
+   "liveRange": ">=0.2.2-rc.1 || >=0.3.0-0 <0.4.0-0",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-plugin-package-check",
+   "snapshotVersion": "0.1.0",
+   "snapshotRange": ">=0.2.2-rc.1 <0.3.0-0",
+   "liveVersion": "0.1.1",
+   "liveRange": ">=0.2.2-rc.1 || >=0.3.0-0 <0.4.0-0",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-resume-check",
+   "snapshotVersion": "0.1.7",
+   "snapshotRange": ">=0.2.2-rc.1 <0.3.0-0",
+   "liveVersion": "0.1.8",
+   "liveRange": ">=0.2.2-rc.1 || >=0.3.0-0 <0.4.0-0",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-spec-doc-check",
+   "snapshotVersion": "0.1.5",
+   "snapshotRange": ">=0.2.2-rc.1 <0.3.0-0",
+   "liveVersion": "0.1.6",
+   "liveRange": ">=0.2.2-rc.1 || >=0.3.0-0 <0.4.0-0",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-security-advisory-check",
+   "snapshotVersion": "0.1.4",
+   "snapshotRange": ">=0.2.2-rc.1 <0.3.0-0",
+   "liveVersion": "0.1.5",
+   "liveRange": ">=0.2.2-rc.1 || >=0.3.0-0 <0.4.0-0",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-test-report-check",
+   "snapshotVersion": "0.1.7",
+   "snapshotRange": ">=0.2.2-rc.1 <0.3.0-0",
+   "liveVersion": "0.1.8",
+   "liveRange": ">=0.2.2-rc.1 || >=0.3.0-0 <0.4.0-0",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-weekly-report-check",
+   "snapshotVersion": "0.1.5",
+   "snapshotRange": ">=0.2.2-rc.1 <0.3.0-0",
+   "liveVersion": "0.1.6",
+   "liveRange": ">=0.2.2-rc.1 || >=0.3.0-0 <0.4.0-0",
+   "state": "range-changed"
+  },
+  {
+   "name": "@zlqd123/dsh-timed-send",
+   "snapshotVersion": "0.4.1",
+   "snapshotRange": ">=0.2.0 <0.3.0",
+   "liveVersion": "0.4.2",
+   "liveRange": ">=0.2.0",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-agnes-studio",
+   "snapshotVersion": "1.1.8",
+   "snapshotRange": ">=0.2.0-rc.1 <0.3.0-0",
+   "liveVersion": "1.2.2",
+   "liveRange": "^0.3.0-rc.2",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-decision-engine",
+   "snapshotVersion": "2.4.3",
+   "snapshotRange": ">=0.2.0 <0.3.0",
+   "liveVersion": "3.0.0",
+   "liveRange": ">=0.3.0-0 <0.4.0",
+   "state": "range-changed"
+  },
+  {
+   "name": "dsh-plugin-upgrader",
+   "snapshotVersion": "1.12.0",
+   "snapshotRange": ">=0.2.1-rc.3 <0.3.0-0",
+   "liveVersion": "1.12.1",
+   "liveRange": ">=0.2.1-rc.3 <0.4.0-0",
+   "state": "range-changed"
+  }
+ ]
+}
