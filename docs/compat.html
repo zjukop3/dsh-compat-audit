@@ -9,7 +9,8 @@
   h1 { font-size: 1.4rem; margin-bottom: .3rem; }
   .sub { color: #666; margin-top: 0; font-size: .95rem; }
   label { display: block; margin: 1.4rem 0 .35rem; font-size: .85rem; color: #555; text-transform: uppercase; letter-spacing: .04em; }
-  input, select { font: inherit; padding: .5rem .6rem; width: 100%; box-sizing: border-box; border: 1px solid #ccc; border-radius: 6px; background: canvas; color: inherit; }
+  input, select, textarea { font: inherit; padding: .5rem .6rem; width: 100%; box-sizing: border-box; border: 1px solid #ccc; border-radius: 6px; background: canvas; color: inherit; resize: vertical; }
+  textarea { font-family: ui-monospace, monospace; font-size: .88rem; }
   input:focus, select:focus { outline: 2px solid #0b5cd5; outline-offset: 1px; }
   .answer { margin-top: 1.4rem; padding: 1rem 1.1rem; border-radius: 8px; background: #f4f6f9; border: 1px solid #e2e6ec; }
   .ok { font-size: 1.15rem; font-weight: 600; }
@@ -40,6 +41,10 @@ This says which release to use instead — including when the newest one is the 
 <div id="answer" class="answer" hidden></div>
 
 <p class="hint" id="coverage"></p>
+
+<label for="bulk">Or check a whole profile at once</label>
+<textarea id="bulk" rows="4" placeholder="one package name per line — paste the keys of your profile's dependencies"></textarea>
+<div id="bulkOut"></div>
 
 <h2>Why the install was refused</h2>
 <p>dsh checks one field before it installs anything: the release's <code>engines.dsh</code> range. If your dsh version is
@@ -84,6 +89,7 @@ async function loadHost(host) {
     : `${row.installable.toLocaleString('en-US')} of ${row.total.toLocaleString('en-US')} plugins have a release that installs on ${host}. `
       + `${row.rescued.toLocaleString('en-US')} of those need an older release than the newest one.`
   render()
+  renderBulk()
 }
 
 function render() {
@@ -138,7 +144,28 @@ function escapeHtml(text) {
   return String(text).replace(/[&<>"']/g, character => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[character]))
 }
 
+function renderBulk() {
+  const box = document.getElementById('bulkOut')
+  const names = document.getElementById('bulk').value.split(/[\s,]+/).map(part => part.trim()).filter(Boolean)
+  if (names.length === 0) { box.innerHTML = ''; return }
+  const rows = names.map(name => {
+    const installable = table[name]
+    return { name, state: installable === undefined ? 'not listed' : installable === null ? 'refused' : installable }
+  })
+  const counts = rows.reduce((acc, row) => { acc[row.state === 'not listed' ? 'unknown' : row.state === 'refused' ? 'refused' : 'ok'] = (acc[row.state === 'not listed' ? 'unknown' : row.state === 'refused' ? 'refused' : 'ok'] ?? 0) + 1; return acc }, {})
+  box.innerHTML = `<table>
+    <tr><th>package</th><th>install on ${escapeHtml(tableHost)}</th></tr>
+    ${rows.map(row => `<tr><td><code>${escapeHtml(row.name)}</code></td><td>${
+      row.state === 'not listed' ? '<span class="hint">not in the catalog</span>'
+        : row.state === 'refused' ? '<span class="bad">no release installs</span>'
+          : `<code>${escapeHtml(row.state)}</code>`
+    }</td></tr>`).join('')}
+  </table>
+  <p class="hint">${counts.ok ?? 0} installable · ${counts.refused ?? 0} refused at every release · ${counts.unknown ?? 0} not in the catalog</p>`
+}
+
 hostSelect.addEventListener('change', () => loadHost(hostSelect.value))
+document.getElementById('bulk').addEventListener('input', renderBulk)
 queryInput.addEventListener('input', render)
 const preferred = new URLSearchParams(location.search).get('host')
 hostSelect.value = preferred !== null && index.hosts.some(row => row.host === preferred) ? preferred : index.hosts[0].host
