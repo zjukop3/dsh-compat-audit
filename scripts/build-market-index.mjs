@@ -103,20 +103,34 @@ function readCache(name) {
  * otherwise the ecosystem convention is a lockstep `@deepseek-ai/dsh*` peer
  * range, which the host's own install gate reads the same way.
  */
+/**
+ * The DSH range a manifest declares: its own `engines.dsh`, else the lockstep
+ * `@deepseek-ai/dsh*` peer range the install gate reads when the engine is
+ * absent.
+ *
+ * Only an unambiguous peer set is used. When several lockstep peers disagree,
+ * "satisfies all of them" is a conjunction one `engines.dsh` string cannot
+ * express, so nothing is published and the entry keeps declaring nothing —
+ * the same status quo a reader had before, instead of a range that would pass
+ * for the wrong host. This is the same rule as
+ * https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/23914.
+ */
 function dshRange(manifest) {
-  const engine = manifest?.engines?.dsh
-  if (typeof engine === 'string' && semver.validRange(engine) !== null) return engine
-  const peers = manifest?.peerDependencies ?? {}
-  const names = ['@deepseek-ai/dsh', '@deepseek-ai/dsh-settings', '@deepseek-ai/dsh-web']
-  for (const name of names) {
-    const range = peers[name]
-    if (typeof range === 'string' && !range.startsWith('workspace:') && semver.validRange(range) !== null) return range
-  }
-  const lockstep = Object.entries(peers).filter(([name]) => /^@deepseek-ai\/dsh(?:-|$)/u.test(name))
-  for (const [, range] of lockstep) {
-    if (typeof range === 'string' && !range.startsWith('workspace:') && semver.validRange(range) !== null) return range
-  }
-  return undefined
+  const engine = usable(manifest?.engines?.dsh)
+  if (engine !== null) return engine
+  const peers = manifest?.peerDependencies
+  if (typeof peers !== 'object' || peers === null) return undefined
+  const ranges = Object.entries(peers)
+    .filter(([name]) => /^@deepseek-ai\/dsh(?:-|$)/u.test(name))
+    .map(([, range]) => usable(range))
+    .filter((range) => range !== null)
+  if (ranges.length === 0) return undefined
+  return new Set(ranges).size === 1 ? ranges[0] : undefined
+}
+
+/** A usable SemVer range, or null: workspace links and malformed strings say nothing about a released host. */
+function usable(range) {
+  return typeof range === 'string' && !range.startsWith('workspace:') && semver.validRange(range) !== null ? range : null
 }
 
 function versionsOf(packument) {

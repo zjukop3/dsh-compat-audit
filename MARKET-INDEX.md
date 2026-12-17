@@ -46,8 +46,8 @@ https://zjukop3.github.io/dsh-compat-audit/market-index-latest.json
 | 插件 | 8,355（目录 16,018 条里发布到 npm 的那些） |
 | 版本 | 62,253 |
 | 分类 | 23 |
-| 声明了 `engines.dsh` | 5,747；其余 2,608 不声明，宿主按「任意 DSH 版本」处理 |
-| 体积 | 15.4 MB，gzip 3.8 MB（宿主上限 128 MB） |
+| 声明了 `engines.dsh` | 5,695；其余 2,660 不声明，宿主按「任意 DSH 版本」处理 |
+| 体积 | 15.3 MB，gzip 3.8 MB（宿主上限 128 MB） |
 
 按宿主同一套 `semver.satisfies(host, range, { includePrerelease: true })` 算，**每个插件的默认（最新）版本**能不能装：
 
@@ -72,7 +72,7 @@ https://zjukop3.github.io/dsh-compat-audit/market-index-latest.json
 | `metadata.sortKeys.updated` | 该插件最新版本的发布时间（Unix 秒） |
 | `versions[].publishTimestamp` | npm packument 的 `time[version]` |
 | `versions[].source` | 一律 `{"type":"npm"}`，不写 `registry`，用宿主自己配的 registry |
-| `versions[].engines.dsh` | manifest 的 `engines.dsh`；没有时取 lockstep 的 `@deepseek-ai/dsh` / `-settings` / `-web` peer 范围——宿主安装门槛读的是同一个字段，所以索引与实际能否装上一致 |
+| `versions[].engines.dsh` | manifest 的 `engines.dsh`；没有时取 lockstep 的 `@deepseek-ai/dsh*` peer 范围——宿主安装门槛读的是同一个字段，所以索引与实际能否装上一致。**只有 peer 范围唯一时才用**：多个 lockstep peer 互相冲突时，「同时满足所有」是一个 `engines.dsh` 字符串表达不了的合取式，这时不发布任何范围，保持「什么都没声明」的原状 |
 
 不臆造：manifest 里没有任何版本声明的，`engines` 留空（宿主按「任意 DSH 版本」处理）。被 `deprecated` 的版本、含 `+build` 的版本、时间戳缺失的版本丢弃。每个插件最多保留最新 15 个版本（安装只需要一个，保留一些便于回退）。
 
