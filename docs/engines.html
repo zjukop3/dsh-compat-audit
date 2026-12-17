@@ -1,0 +1,86 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>How fast the DSH plugin ecosystem moved to 0.3.0</title>
+<style>
+  body { font: 16px/1.65 system-ui, sans-serif; max-width: 50rem; margin: 3.5rem auto; padding: 0 1.5rem; color: #111; }
+  h1 { font-size: 1.5rem; margin-bottom: .2rem; }
+  h2 { font-size: 1.05rem; margin-top: 2.2rem; }
+  .sub { color: #666; margin-top: 0; }
+  table { border-collapse: collapse; width: 100%; margin: 1rem 0; font-variant-numeric: tabular-nums; }
+  th, td { text-align: left; padding: .35rem .6rem; border-bottom: 1px solid #e5e5e5; }
+  td.n, th.n { text-align: right; }
+  code { background: #f4f4f5; padding: .1rem .3rem; font-size: .9em; }
+  .bar { background: #0b5cd5; height: .8rem; display: inline-block; vertical-align: middle; }
+  .row { display: grid; grid-template-columns: 7rem 1fr 3rem; gap: .6rem; align-items: center; margin: .15rem 0; font-variant-numeric: tabular-nums; }
+  ul { padding-left: 1.2rem; }
+</style>
+<h1>How fast the DSH plugin ecosystem moved to 0.3.0</h1>
+<p class="sub">Every npm release of every plugin in the catalog, grouped by the day its <code>engines.dsh</code> range first
+covered <code>0.3.0-rc.3</code>. Generated <span id="gen"></span> from 119,398 published releases.</p>
+
+<h2>Where things stand</h2>
+<table>
+  <tr><td>plugins on npm</td><td class="n" id="t-plugins"></td></tr>
+  <tr><td>now covers <code>0.3.0-rc.3</code></td><td class="n" id="t-covers"></td></tr>
+  <tr><td>now refuses <code>0.3.0-rc.3</code></td><td class="n" id="t-refuses"></td></tr>
+  <tr><td>declares no range at all (treated as "any version")</td><td class="n" id="t-none"></td></tr>
+</table>
+
+<h2>When they widened, day by day</h2>
+<p>Counted from <code>2026-12-11</code>, the day <code>0.3.0-alpha.1</code> published. <code>0.3.0-rc.1</code> followed on
+12-12, <code>-rc.2</code> on 12-14, <code>-rc.3</code> on 12-16.</p>
+<div id="days"></div>
+<table>
+  <tr><td>widened after the pivot</td><td class="n" id="t-widened"></td></tr>
+  <tr><td>median days from pivot to the widening release</td><td class="n" id="t-median"></td></tr>
+  <tr><td>within 24 hours</td><td class="n" id="t-24"></td></tr>
+  <tr><td>within 72 hours</td><td class="n" id="t-72"></td></tr>
+</table>
+
+<h2>What it says</h2>
+<ul>
+  <li>The migration is real and fast: <strong id="p-widened"></strong> plugins shipped a release that widened their
+  range, with a median of <strong id="p-median"></strong> days. The peak is 12-14, the day <code>0.3.0-rc.2</code>
+  landed — authors react to releases, not to announcements.</li>
+  <li>But <strong id="p-none"></strong> plugins still declare no <code>engines.dsh</code> at all. dsh's install gate
+  treats those as "any version", so the catalog's index tells every reader they are compatible with 0.3.0 whether or
+  not they are. Most of them support it through a lockstep <code>@deepseek-ai/dsh*</code> peer range instead — which
+  the gate reads, and the index does not.</li>
+  <li><strong id="p-refuses"></strong> plugins still refuse <code>0.3.0-rc.3</code> outright, most of them on an
+  explicit <code>&lt;0.3.0</code> ceiling or an exact pin.</li>
+</ul>
+
+<h2>Data</h2>
+<p><a href="engines-history.json">engines-history.json</a> — per plugin: every release's range, the release that first
+covered 0.3.0, and what came before it. Rebuild with
+<code>node scripts/engines-history.mjs</code> from a warmed <code>data/npm</code> cache.</p>
+<p>Judgement is <code>semver.satisfies('0.3.0-rc.3', range, { includePrerelease: true })</code> — the same call dsh's
+install gate makes.</p>
+
+<script type="module">
+const data = await (await fetch('engines-history.json')).json()
+const n = (value) => value.toLocaleString('en-US')
+document.getElementById('gen').textContent = data.generatedAt.slice(0, 10)
+document.getElementById('t-plugins').textContent = n(data.totals.plugins)
+document.getElementById('t-covers').textContent = n(data.totals.covers03Now)
+document.getElementById('t-refuses').textContent = n(data.totals.rejects03Now)
+document.getElementById('t-none').textContent = n(data.totals.declaresNothing)
+const w = data.widenedAfterPivot
+document.getElementById('t-widened').textContent = n(w.plugins)
+document.getElementById('t-median').textContent = String(w.medianDaysToWiden)
+document.getElementById('t-24').textContent = n(w.within24h)
+document.getElementById('t-72').textContent = n(w.within72h)
+document.getElementById('p-widened').textContent = n(w.plugins)
+document.getElementById('p-median').textContent = String(w.medianDaysToWiden)
+document.getElementById('p-none').textContent = n(data.totals.declaresNothing)
+document.getElementById('p-refuses').textContent = n(data.totals.rejects03Now)
+const days = Object.entries(w.byDay).sort(([a], [b]) => a.localeCompare(b))
+const max = Math.max(...days.map(([, count]) => count))
+const host = document.getElementById('days')
+for (const [day, count] of days) {
+  const row = document.createElement('div')
+  row.className = 'row'
+  row.innerHTML = `<span>${day}</span><span><span class="bar" style="width:${(count / max * 100).toFixed(1)}%"></span></span><span class="n">${count}</span>`
+  host.append(row)
+}
+</script>
