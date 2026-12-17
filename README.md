@@ -138,3 +138,37 @@ package's own manifest at install time. Same package, two ranges, installed from
 
 `dsh-plugin-healthcheck@0.3.4` now carries the second range; it is refused on `0.3.0-rc.3` at `0.3.3` and
 installs at `0.3.4`. That is the whole remedy offered to the 837 entries above.
+
+## The same data, every harness version
+
+`node matrix.mjs` — same published index, evaluated against each release line:
+
+| target | refused | of entries that declare a range | share |
+|---|---|---|---|
+| `0.2.2-rc.5` | 481 | 3,956 | 12.2% |
+| `0.2.3-alpha.4` | 512 | 3,956 | 12.9% |
+| `0.3.0-alpha.1` | 1,298 | 3,956 | 32.8% |
+| `0.3.0-rc.1` | 913 | 3,956 | 23.1% |
+| `0.3.0-rc.2` | 794 | 3,956 | 20.1% |
+| `0.3.0-rc.3` | 837 | 3,956 | 21.2% |
+
+Two things this shows that a single number cannot:
+
+1. **The problem is not new to 0.3.0.** Even on the line people have been running (`0.2.2-rc.5`), 481 entries
+   declare a range that excludes it. Any harness release loses entries; 0.3.0 just made the loss visible by
+   refusing instead of warning.
+2. **The ecosystem is closing the gap slowly** — 32.8% at `alpha.1` down to 20.1% at `rc.2` — and then `rc.3`
+   went back up.
+
+## Who the next release breaks, and why
+
+`node delta-versions.mjs` — attributing new losses to the range style:
+
+```
+0.3.0-rc.1 → 0.3.0-rc.2:  refused 913 → 794  | new losses 15 (6 are rc pins) | recovered 134
+0.3.0-rc.2 → 0.3.0-rc.3:  refused 794 → 837  | new losses 43 (27 are rc pins) | recovered 0
+```
+
+27 of the 43 entries that stopped being installable between `rc.2` and `rc.3` did so **only because they
+enumerate pre-releases**. Nobody touched those packages; a new `rc` shipped and the enumeration no longer
+matched. That is `data/version-delta.json`.

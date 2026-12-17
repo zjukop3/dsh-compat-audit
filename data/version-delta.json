@@ -1,0 +1,91 @@
+{
+ "at": "2026-12-17T03:13:23.084Z",
+ "pairs": [
+  {
+   "from": "0.3.0-rc.1",
+   "to": "0.3.0-rc.2",
+   "refusedFrom": 913,
+   "refusedTo": 794,
+   "dropped": 15,
+   "droppedByRcPins": 6,
+   "returned": 134,
+   "droppedSample": [
+    {
+     "name": "@0disoft/dsh-chatgpt-connect",
+     "range": "0.2.2-rc.5 || 0.3.0-alpha.1 || 0.3.0-rc.1"
+    },
+    {
+     "name": "@dsh-electron/dsh-plugin-git",
+     "range": "0.2.2-rc.5 || 0.3.0-rc.1"
+    },
+    {
+     "name": "@hui-xu-ai/dsh-wensu",
+     "range": "0.3.0-rc.1"
+    },
+    {
+     "name": "@huliux/dsh-asr-plugin",
+     "range": "0.2.0-rc.2 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.5 || >=0.2.2-rc.1 <0.2.3-0 || 0.3.0-rc.1"
+    },
+    {
+     "name": "@mpd-dsh/mpd",
+     "range": ">=0.2.1-rc.5 <0.3.0-0 || 0.3.0-alpha.1 || 0.3.0-rc.1"
+    },
+    {
+     "name": "@qwqbig/dsh-archive-delete",
+     "range": "0.2.1-rc.3 || 0.2.1-rc.5 || 0.2.2-rc.3 || 0.2.2-rc.5 || 0.3.0-rc.1"
+    },
+    {
+     "name": "@sieuno/dsh-native-collab",
+     "range": "=0.3.0-rc.1"
+    },
+    {
+     "name": "dsh-better-file-viewer",
+     "range": ">=0.2.2-rc.5 <0.3.0-0 || 0.3.0-rc.1"
+    }
+   ]
+  },
+  {
+   "from": "0.3.0-rc.2",
+   "to": "0.3.0-rc.3",
+   "refusedFrom": 794,
+   "refusedTo": 837,
+   "dropped": 43,
+   "droppedByRcPins": 27,
+   "returned": 0,
+   "droppedSample": [
+    {
+     "name": "@alpacachen/dsh-kanban",
+     "range": "0.3.0-rc.2"
+    },
+    {
+     "name": "@ash-qw/dsh-theme-prts",
+     "range": "0.3.0-rc.1 || 0.3.0-rc.2"
+    },
+    {
+     "name": "@lostgost/dsh-timezone-set",
+     "range": "^0.2.2-rc.5 || 0.3.0-rc.1 || 0.3.0-rc.2"
+    },
+    {
+     "name": "@nzlov/dsh-acp",
+     "range": "0.2.2-rc.5 || 0.3.0-rc.1 || 0.3.0-rc.2"
+    },
+    {
+     "name": "@oxmumu3/dsh-family-assistant",
+     "range": "0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.4 || 0.2.1-rc.5 || 0.2.2-rc.1 || 0.2.2-rc.2 || 0.2.2-rc.3 || 0.2.2-rc.4 || 0.2.2-rc.5 || 0.2.3-alpha.2 || 0.2.3-alpha.3 || 0.3.0-rc.1 || 0.3.0-rc.2"
+    },
+    {
+     "name": "@oxmumu3/dsh-plugin-finder",
+     "range": "0.2.1-rc.5 || 0.2.2-rc.1 || 0.2.2-rc.2 || 0.2.2-rc.3 || 0.2.2-rc.4 || 0.2.2-rc.5 || 0.2.3-alpha.2 || 0.2.3-alpha.3 || 0.3.0-rc.1 || 0.3.0-rc.2"
+    },
+    {
+     "name": "@oxmumu3/dsh-project-companion",
+     "range": "0.2.0-rc.2 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.4 || 0.2.1-rc.5 || 0.2.2-rc.1 || 0.2.2-rc.2 || 0.2.2-rc.3 || 0.2.2-rc.4 || 0.2.2-rc.5 || 0.2.3-alpha.2 || 0.2.3-alpha.3 || 0.3.0-rc.1 || 0.3.0-rc.2"
+    },
+    {
+     "name": "@ryuu-64/dsh-session-tools",
+     "range": "0.2.0-rc.2 || 0.2.1-rc.2 || 0.2.2-rc.1 || 0.2.2-rc.3 || 0.2.2-rc.5 || 0.3.0-rc.1 || 0.3.0-rc.2"
+    }
+   ]
+  }
+ ]
+}

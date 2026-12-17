@@ -1,0 +1,48 @@
+{
+ "at": "2026-12-17T03:13:03.884Z",
+ "entries": 8400,
+ "matrix": [
+  {
+   "target": "0.2.2-rc.5",
+   "refused": 481,
+   "declareRange": 3956,
+   "share": 12.2,
+   "rcPinned": 19
+  },
+  {
+   "target": "0.2.3-alpha.4",
+   "refused": 512,
+   "declareRange": 3956,
+   "share": 12.9,
+   "rcPinned": 54
+  },
+  {
+   "target": "0.3.0-alpha.1",
+   "refused": 1298,
+   "declareRange": 3956,
+   "share": 32.8,
+   "rcPinned": 60
+  },
+  {
+   "target": "0.3.0-rc.1",
+   "refused": 913,
+   "declareRange": 3956,
+   "share": 23.1,
+   "rcPinned": 40
+  },
+  {
+   "target": "0.3.0-rc.2",
+   "refused": 794,
+   "declareRange": 3956,
+   "share": 20.1,
+   "rcPinned": 39
+  },
+  {
+   "target": "0.3.0-rc.3",
+   "refused": 837,
+   "declareRange": 3956,
+   "share": 21.2,
+   "rcPinned": 66
+  }
+ ]
+}
