@@ -37,6 +37,21 @@ covered <code>0.3.0-rc.3</code>. Generated <span id="gen"></span> from 119,398 p
   <tr><td>within 72 hours</td><td class="n" id="t-72"></td></tr>
 </table>
 
+<h2>Why the ones that still refuse, refuse</h2>
+<p>The shape of the range matters more than the count. An author who pinned the exact rc they tested against, or put
+the ceiling at the current release, has already done the work and will fall out again on the next one.</p>
+<table>
+  <tr><th>shape</th><th class="n">plugins</th><th class="n">share</th></tr>
+  <tr><td>explicit or implicit <strong>ceiling</strong> (<code>^0.2.0-0</code>, <code>&lt;0.3.0-0</code>)</td><td class="n">623</td><td class="n">82%</td></tr>
+  <tr><td><strong>exact pin</strong> to one release (<code>0.2.2-rc.5</code>)</td><td class="n">53</td><td class="n">7%</td></tr>
+  <tr><td><strong>enumerated rcs</strong> (<code>0.2.0-rc.2 || 0.2.1-rc.3 || …</code>)</td><td class="n">48</td><td class="n">6%</td></tr>
+  <tr><td>mixed: a ceiling plus listed rcs</td><td class="n">35</td><td class="n">5%</td></tr>
+  <tr><td>no ceiling, but <code>=</code>-pinned alternatives</td><td class="n">2</td><td class="n">&lt;1%</td></tr>
+</table>
+<p>The 101 plugins in the middle two rows are the unlucky ones: they <em>did</em> ship a release for 0.3.0, and their
+range still stops at the release they happened to test. The shape that survives a release train is the minor line —
+<code>&gt;=0.3.0-0 &lt;0.4.0-0</code> — because it covers every rc, every patch, and the final without another publish.</p>
+
 <h2>What it says</h2>
 <ul>
   <li>The migration is real and fast: <strong id="p-widened"></strong> plugins shipped a release that widened their
