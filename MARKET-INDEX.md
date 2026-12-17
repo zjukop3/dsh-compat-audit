@@ -2,6 +2,8 @@
 
 DSH 0.3.0 起，**插件市场的 UI 由宿主自己提供**：`@deepseek-ai/dsh-client-ui-plugin-market` 贡献「插件 → Discover」页签，读的是「用户配置的插件市场索引」（plugin market index，format 1）。社区市场不再是「自带 UI 的插件」，而是「产出一个索引文件」。
 
+> **先看这个**：awesome-dsh-plugin 已经发布了官方索引 `https://awesome-dsh-plugin.com/index.json`（8,397 个插件，format 1，用同一个校验器）。**日常使用请优先填那一个**——它由上游目录的流水线每天生成，我这份只是同一份数据的另一种切法（更多历史版本、带排序键），用来对照和补缺。真正该修的地方在上游生成器，相关 PR：[awesome-dsh-plugin#23914](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/23914)。
+
 这个仓库产出一份这样的索引：`out/market-index.json`，内容是 awesome-dsh-plugin 目录里所有发布到 npm 的 DSH 插件，附每个版本声明的 DSH 版本范围。
 
 ## 为什么值得用

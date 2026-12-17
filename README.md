@@ -22,6 +22,11 @@ DSH 0.3.0 起在安装期校验 `engines.dsh`，不满足就**直接拒绝安装
 DSH 0.3.0 ships the Plugins page **Discover** tab itself and reads the plugin market indexes a user configures, so a
 catalog now ships as an index document instead of its own UI. This repo builds one from the awesome-dsh-plugin catalog:
 
+> The upstream list publishes its own index at `https://awesome-dsh-plugin.com/index.json` — prefer that one day to
+> day. This build is the same data cut differently (up to 15 releases per plugin, `downloads` / `stars` / `updated`
+> sort keys, and the lockstep-peer fallback proposed in
+> [awesome-dsh-plugin#23914](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/23914)).
+
 ```
 https://zjukop3.github.io/dsh-compat-audit/market-index.json          # up to 15 releases per plugin, 15.4 MB
 https://zjukop3.github.io/dsh-compat-audit/market-index-latest.json   # newest release only, 9.3 MB
