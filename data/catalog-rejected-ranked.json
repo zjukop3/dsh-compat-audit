@@ -1,0 +1,7915 @@
+{
+ "at": "2026-12-17T05:41:29.568Z",
+ "target": "0.3.0-rc.3",
+ "summary": {
+  "target": "0.3.0-rc.3",
+  "entries": 8400,
+  "declareRange": 3956,
+  "noRange": 4444,
+  "malformedRange": 0,
+  "refused": 837,
+  "refusedShare": 21.2,
+  "rcPinned": 66
+ },
+ "count": 837,
+ "rows": [
+  {
+   "name": "dsh-remote",
+   "version": "1.6.10",
+   "range": ">=0.1.0-rc.6 <0.2.3-0 || >=0.1.5-0 <0.1.6 || >=0.1.7-0 <0.1.8 || >=0.2.0-0 <0.2.1 || >=0.2.1-0 <0.2.2 || >=0.2.2-0 <0.2.3-0 || 0.2.3-alpha.4 || 0.3.0-rc.1 || 0.3.0-rc.2",
+   "entry": "flymysql/dsh-remote",
+   "category": "remote",
+   "rcPinned": [
+    "0.3.0-rc.1",
+    "0.3.0-rc.2"
+   ],
+   "weekly": 152346
+  },
+  {
+   "name": "dsh-agent-compare",
+   "version": "4.0.0",
+   "range": ">=0.2.1-rc.3 <0.3.0-0 || =0.3.0-rc.1 || =0.3.0-rc.2",
+   "entry": "lijiaqi-AI-Product-Manager/dsh-agent-compare",
+   "category": "workflow",
+   "rcPinned": null,
+   "weekly": 84920
+  },
+  {
+   "name": "dsh-ops",
+   "version": "0.5.8",
+   "range": "0.3.0-alpha.1 || 0.3.0-rc.1 || 0.3.0-rc.2",
+   "entry": "T-Auto/dsh-ops",
+   "category": "tools",
+   "rcPinned": [
+    "0.3.0-rc.1",
+    "0.3.0-rc.2"
+   ],
+   "weekly": 41687
+  },
+  {
+   "name": "dsh-auto-archive-cleaner",
+   "version": "1.11.3",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "entry": "dafeiyu-dev-coder/dsh-auto-archive-cleaner",
+   "category": "session",
+   "rcPinned": null,
+   "weekly": 16733
+  },
+  {
+   "name": "dsh-world",
+   "version": "0.8.11",
+   "range": ">=0.2.1-rc.2 <0.3.0-0 || >=0.2.2-rc.1 <0.3.0-0 || 0.3.0-rc.1 || 0.3.0-rc.2",
+   "entry": "chenkezhen480/dsh-world",
+   "category": "agi",
+   "rcPinned": [
+    "0.3.0-rc.1",
+    "0.3.0-rc.2"
+   ],
+   "weekly": 7697
+  },
+  {
+   "name": "@bananasoldier01/dsh-tidychat",
+   "version": "0.4.0",
+   "range": ">=0.2.0-rc.2 <0.3.0-0",
+   "entry": "BananaSoldier01/dsh-tidychat",
+   "category": "session",
+   "rcPinned": null,
+   "weekly": 4705
+  },
+  {
+   "name": "dsh-consult-advisor",
+   "version": "0.11.4",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "raj601822-debug/dsh-consult-advisor",
+   "category": "model",
+   "rcPinned": null,
+   "weekly": 3960
+  },
+  {
+   "name": "@elvisw/dsh-magic-context",
+   "version": "0.18.15",
+   "range": "0.2.1-rc.1 || 0.2.2-rc.1 || 0.2.2-rc.5",
+   "entry": "elvisw/dsh-plugin-magic-context",
+   "category": "memory",
+   "rcPinned": [
+    "0.2.1-rc.1",
+    "0.2.2-rc.1",
+    "0.2.2-rc.5"
+   ],
+   "weekly": 3701
+  },
+  {
+   "name": "dsh-tg-bridge",
+   "version": "1.55.13",
+   "range": ">=0.2.1-rc.2 <0.3.0-0 || >=0.2.2-rc.1 <0.3.0-0",
+   "entry": "aleksvega/dsh-tg-bridge",
+   "category": "remote",
+   "rcPinned": null,
+   "weekly": 3222
+  },
+  {
+   "name": "dsh-super-kanban",
+   "version": "0.12.7",
+   "range": ">=0.2.1-rc.5 <0.3.0-0 || 0.3.0-rc.1 || 0.3.0-rc.2",
+   "entry": "topmindspace/dsh-super-kanban",
+   "category": "workflow",
+   "rcPinned": [
+    "0.3.0-rc.1",
+    "0.3.0-rc.2"
+   ],
+   "weekly": 2824
+  },
+  {
+   "name": "dsh-vault",
+   "version": "1.10.76",
+   "range": "^0.2.3-alpha.2",
+   "entry": "Ox0400/dsh-vault",
+   "category": "security",
+   "rcPinned": null,
+   "weekly": 2672
+  },
+  {
+   "name": "dsh-native-uia",
+   "version": "0.10.3",
+   "range": "0.3.0-rc.2",
+   "entry": "xiaobaga281/dsh-native-uia",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 2621
+  },
+  {
+   "name": "@ash-qw/dsh-theme-prts",
+   "version": "5.1.0",
+   "range": "0.3.0-rc.1 || 0.3.0-rc.2",
+   "entry": "ash-qw/dsh-theme-prts",
+   "category": "theme",
+   "rcPinned": [
+    "0.3.0-rc.1",
+    "0.3.0-rc.2"
+   ],
+   "weekly": 2126
+  },
+  {
+   "name": "dsh-damage-pulse",
+   "version": "4.3.16",
+   "range": "^0.1.0-rc.5||^0.1.1-rc.2||^0.1.2-alpha.1||^0.1.3-alpha.1||^0.1.5-alpha.1||^0.1.6-alpha.1||^0.1.7-rc.2||0.2.0-rc.2||0.2.1-rc.1||0.2.1-rc.2||0.2.1-rc.3||0.2.1-rc.4||0.2.1-rc.5||0.2.2-alpha.2||0.2.2-alpha.3||0.2.2-alpha.2-ce7073d-dirty||0.2.2-rc.1||0.2.2-rc.2||0.2.2-rc.3||0.2.2-rc.4||0.2.2-rc.5||0.2.3-alpha.1||0.2.3-alpha.2||0.2.3-alpha.3||0.2.3-alpha.4||0.3.0-alpha.1||0.3.0-rc.1",
+   "entry": "wssfk12138/dsh-damage-pulse",
+   "category": "usage",
+   "rcPinned": [
+    "0.2.0-rc.2",
+    "0.2.1-rc.1",
+    "0.2.1-rc.2",
+    "0.2.1-rc.3",
+    "0.2.1-rc.4",
+    "0.2.1-rc.5",
+    "0.2.2-rc.1",
+    "0.2.2-rc.2",
+    "0.2.2-rc.3",
+    "0.2.2-rc.4",
+    "0.2.2-rc.5",
+    "0.3.0-rc.1"
+   ],
+   "weekly": 1886
+  },
+  {
+   "name": "dsh-agnes-studio",
+   "version": "1.1.8",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "entry": "zmm863-commits/dsh-agnes-studio",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 1811
+  },
+  {
+   "name": "dsh-redo",
+   "version": "0.8.0",
+   "range": "0.2.2-rc.5 || 0.3.0-rc.1 || 0.3.0-rc.2",
+   "entry": "Imzl-zl/dsh-redo",
+   "category": "session",
+   "rcPinned": [
+    "0.2.2-rc.5",
+    "0.3.0-rc.1",
+    "0.3.0-rc.2"
+   ],
+   "weekly": 1790
+  },
+  {
+   "name": "dsh-an-persona",
+   "version": "0.1.9",
+   "range": ">=0.2.0-rc.2 <=0.3.0-rc.2",
+   "entry": "dayuyouhai/dsh-an-persona",
+   "category": "agi",
+   "rcPinned": null,
+   "weekly": 1775
+  },
+  {
+   "name": "dsh-workbuddy-connect-community",
+   "version": "0.1.29",
+   "range": "0.2.1-rc.1 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.4 || 0.2.1-rc.5 || 0.2.2-rc.1 || 0.2.2-rc.2 || 0.2.2-rc.3 || 0.2.2-rc.4 || 0.2.2-rc.5 || 0.3.0-rc.2",
+   "entry": "tangyixiao/dsh-workbuddy-connect-community",
+   "category": "model",
+   "rcPinned": [
+    "0.2.1-rc.1",
+    "0.2.1-rc.2",
+    "0.2.1-rc.3",
+    "0.2.1-rc.4",
+    "0.2.1-rc.5",
+    "0.2.2-rc.1",
+    "0.2.2-rc.2",
+    "0.2.2-rc.3",
+    "0.2.2-rc.4",
+    "0.2.2-rc.5",
+    "0.3.0-rc.2"
+   ],
+   "weekly": 1769
+  },
+  {
+   "name": "dsh-office-tools",
+   "version": "1.0.9",
+   "range": "^0.1.0-rc.6 || ^0.1.1-rc.0 || ^0.1.2-alpha.0 || ^0.1.5-alpha.0 || ^0.2.0-rc.1 || ^0.2.1-rc.3 || ^0.2.2-rc.5",
+   "entry": "kw78/dsh-office-tools",
+   "category": "docs",
+   "rcPinned": null,
+   "weekly": 1738
+  },
+  {
+   "name": "dsh-totonai",
+   "version": "0.1.35",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "entry": "zemyao7/dsh-totonai",
+   "category": "model",
+   "rcPinned": null,
+   "weekly": 1727
+  },
+  {
+   "name": "dsh-noname-kit",
+   "version": "2.0.3",
+   "range": "0.3.0-rc.2 || 0.3.0-rc.1 || 0.2.2-rc.5 || 0.2.2-rc.3 || 0.2.2-rc.1 || 0.2.1-rc.5 || 0.2.1-rc.3 || 0.2.1-rc.2 || 0.2.1-rc.1 || 0.2.0-rc.2 || 0.1.7-rc.1 || 0.1.5-rc.2 || 0.1.5-rc.1 || 0.1.5-alpha.2 || 0.1.5-alpha.1 || 0.1.3-alpha.2 || 0.1.2-rc.1 || 0.1.2-alpha.5 || 0.1.2-alpha.4 || 0.1.2-alpha.3 || 0.1.2-alpha.2",
+   "entry": "qtaik/dsh-noname-kit",
+   "category": "dev",
+   "rcPinned": [
+    "0.3.0-rc.2",
+    "0.3.0-rc.1",
+    "0.2.2-rc.5",
+    "0.2.2-rc.3",
+    "0.2.2-rc.1",
+    "0.2.1-rc.5",
+    "0.2.1-rc.3",
+    "0.2.1-rc.2",
+    "0.2.1-rc.1",
+    "0.2.0-rc.2",
+    "0.1.7-rc.1",
+    "0.1.5-rc.2",
+    "0.1.5-rc.1",
+    "0.1.2-rc.1"
+   ],
+   "weekly": 1711
+  },
+  {
+   "name": "dsh-octopus",
+   "version": "3.0.3",
+   "range": "0.3.0-rc.2",
+   "entry": "MorseWayne/dsh-octopus",
+   "category": "agi",
+   "rcPinned": null,
+   "weekly": 1682
+  },
+  {
+   "name": "@zzchen/dsh-go-adb-link",
+   "version": "1.3.4",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "entry": "chen114514st/dsh-go-adb-link",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 1613
+  },
+  {
+   "name": "dsh-vibe-math",
+   "version": "2.8.5",
+   "range": ">=0.1.2-alpha.4 <0.1.3-0 || >=0.1.3-alpha.2 <0.1.5-0 || >=0.1.5-alpha.1 <0.1.6-0 || >=0.1.6-alpha.1 <0.1.7-0 || >=0.1.7-alpha.1 <0.2.0-0 || >=0.2.0-alpha.1 <0.3.0-0",
+   "entry": "ChongCyrus/Vibe-Mathematics",
+   "category": "workflow",
+   "rcPinned": null,
+   "weekly": 1588
+  },
+  {
+   "name": "dsh-config-sync-lite",
+   "version": "0.5.0",
+   "range": ">=0.2.1-rc.5 <0.3.0-0",
+   "entry": "mobius-2046/dsh-config-sync-lite",
+   "category": "dev",
+   "rcPinned": null,
+   "weekly": 1479
+  },
+  {
+   "name": "dsh-niuma-timer",
+   "version": "1.12.5",
+   "range": ">=0.2.2-rc.5 <0.3.0-0 || 0.3.0-rc.1 || 0.3.0-rc.2",
+   "entry": "yzzshanyin-rgb/dsh-niuma-timer",
+   "category": "ui",
+   "rcPinned": [
+    "0.3.0-rc.1",
+    "0.3.0-rc.2"
+   ],
+   "weekly": 1471
+  },
+  {
+   "name": "dsh-hindsight-gui",
+   "version": "1.4.11",
+   "range": ">=0.2.2-rc.3 <0.2.3-0 || >=0.2.3-alpha.4 <0.2.4-0 || 0.3.0-alpha.1 || 0.3.0-rc.1 || 0.3.0-rc.2",
+   "entry": "KouzakiUmi/dsh-hindsight-gui",
+   "category": "memory",
+   "rcPinned": [
+    "0.3.0-rc.1",
+    "0.3.0-rc.2"
+   ],
+   "weekly": 1467
+  },
+  {
+   "name": "@xiaoyuyu6420/dsh-backup",
+   "version": "0.14.8",
+   "range": "^0.1.1-rc.2 || ^0.1.2-rc.1 || ^0.1.5-rc.1 || ^0.1.6-alpha.1 || ^0.1.7-alpha.1 || ^0.2.0-rc.1",
+   "entry": "xiaoyuyu6420/dsh-backup",
+   "category": "dev",
+   "rcPinned": null,
+   "weekly": 1374
+  },
+  {
+   "name": "dsh-comfyui",
+   "version": "0.5.5",
+   "range": ">=0.1.2-alpha.4 <0.3.0-0",
+   "entry": "fandc520/dsh-comfyui",
+   "category": "vision",
+   "rcPinned": null,
+   "weekly": 1279
+  },
+  {
+   "name": "dsh-computer-use",
+   "version": "0.3.4",
+   "range": "0.2.2-rc.5 || 0.2.3-alpha.2 || 0.2.3-alpha.3",
+   "entry": "988hj7tczd-oss/dsh-computer-use",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 1275
+  },
+  {
+   "name": "@wilshi/dsh-agent-deck",
+   "version": "0.2.0",
+   "range": ">=0.1.5-rc.3 <0.3.0-0",
+   "entry": "WilShi/dsh-agent-deck",
+   "category": "workflow",
+   "rcPinned": null,
+   "weekly": 1254
+  },
+  {
+   "name": "dsh-gpt-adapter",
+   "version": "0.2.27",
+   "range": "0.2.3-alpha.4 || 0.2.3-alpha.3 || 0.2.3-alpha.2",
+   "entry": "oh-dsh-plugins/dsh-gpt-adapter",
+   "category": "model",
+   "rcPinned": null,
+   "weekly": 1227
+  },
+  {
+   "name": "dsh-plugin-rea",
+   "version": "2.0.18",
+   "range": ">=0.1.7-rc.2 <0.3.0-0",
+   "entry": "czcdr/dsh-plugin-rea",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 1224
+  },
+  {
+   "name": "@alpacachen/dsh-kanban",
+   "version": "1.14.1",
+   "range": "0.3.0-rc.2",
+   "entry": "alpacachen/dsh-kanban",
+   "category": "workflow",
+   "rcPinned": null,
+   "weekly": 1206
+  },
+  {
+   "name": "dsh-zcode-ui",
+   "version": "2.3.16",
+   "range": ">=0.2.0-rc.2 <0.3.0-0",
+   "entry": "jungenius-stack/dsh-zcode-ui",
+   "category": "theme",
+   "rcPinned": null,
+   "weekly": 1178
+  },
+  {
+   "name": "dsh-custom-mode",
+   "version": "2.3.2",
+   "range": ">=0.1.5-rc.2 <0.2.0-0 || >=0.1.6-alpha.1 <0.2.0-0 || >=0.1.7-alpha.1 <0.2.0-0 || >=0.2.0-0 <0.3.0-0 || >=0.2.1-alpha.1 <0.3.0-0 || >=0.2.2-alpha.2 <0.3.0-0 || >=0.2.3-alpha.3 <0.3.0-0",
+   "entry": "BOWLUNA/dsh-custom-mode",
+   "category": "identity",
+   "rcPinned": null,
+   "weekly": 1172
+  },
+  {
+   "name": "dsh-perch",
+   "version": "0.6.2",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "entry": "bychance6600/dsh-perch",
+   "category": "identity",
+   "rcPinned": null,
+   "weekly": 1162
+  },
+  {
+   "name": "dsh-tied-memory",
+   "version": "0.10.8",
+   "range": ">=0.2.2-rc.5 <0.3.0-0",
+   "entry": "xkshct198570/dsh-tied-memory",
+   "category": "memory",
+   "rcPinned": null,
+   "weekly": 1159
+  },
+  {
+   "name": "dsh-subagent-control",
+   "version": "1.1.1",
+   "range": ">=0.2.1-rc.1 <0.3.0-0",
+   "entry": "SpaceRelay/dsh-subagent-control",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 1146
+  },
+  {
+   "name": "dsh-plugin-upgrader",
+   "version": "1.12.0",
+   "range": ">=0.2.1-rc.3 <0.3.0-0",
+   "entry": "zuwenyin/dsh-plugin-upgrader",
+   "category": "market",
+   "rcPinned": null,
+   "weekly": 1113
+  },
+  {
+   "name": "dsh-zcode-plan-bridge",
+   "version": "0.7.3",
+   "range": ">=0.1.5 <0.3.0-0 || ^0.1.5-rc.1 || ^0.1.7-rc.1 || ^0.2.0-rc.1 || ^0.2.1-rc.1 || 0.2.2-rc.1 || 0.2.2-rc.3 || 0.2.2-rc.5 || 0.3.0-rc.2",
+   "entry": "tangyixiao/dsh-zcode-plan-bridge",
+   "category": "model",
+   "rcPinned": [
+    "0.2.2-rc.1",
+    "0.2.2-rc.3",
+    "0.2.2-rc.5",
+    "0.3.0-rc.2"
+   ],
+   "weekly": 1105
+  },
+  {
+   "name": "@deepblend/dsh-blender-bundle",
+   "version": "0.40.0",
+   "range": "0.1.5-rc.2 || 0.2.1-rc.1 || 0.2.2-rc.5",
+   "entry": "pearjelly/deep-blend#bundle",
+   "category": "tools",
+   "rcPinned": [
+    "0.1.5-rc.2",
+    "0.2.1-rc.1",
+    "0.2.2-rc.5"
+   ],
+   "weekly": 1089
+  },
+  {
+   "name": "@takboo/dsh-coopanion",
+   "version": "0.4.27",
+   "range": "0.2.0-rc.2 || 0.2.1-alpha.1 || 0.2.1-rc.1 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.5 || 0.2.2-rc.1 || 0.2.2-rc.2 || 0.2.2-rc.3 || 0.2.2-rc.5",
+   "entry": "takboo/dsh-coopanion",
+   "category": "fun",
+   "rcPinned": [
+    "0.2.0-rc.2",
+    "0.2.1-rc.1",
+    "0.2.1-rc.2",
+    "0.2.1-rc.3",
+    "0.2.1-rc.5",
+    "0.2.2-rc.1",
+    "0.2.2-rc.2",
+    "0.2.2-rc.3",
+    "0.2.2-rc.5"
+   ],
+   "weekly": 1072
+  },
+  {
+   "name": "dsh-simple-chat-edit",
+   "version": "0.6.1",
+   "range": ">=0.2.2-rc.2 <0.3.0-0",
+   "entry": "Archmonger/dsh-simple-chat-edit",
+   "category": "workflow",
+   "rcPinned": null,
+   "weekly": 1048
+  },
+  {
+   "name": "dsh-claude-compat",
+   "version": "2.0.2",
+   "range": ">=0.2.2-rc.5 <0.3.0-0",
+   "entry": "biedongbin/dsh-claude-compat",
+   "category": "dev",
+   "rcPinned": null,
+   "weekly": 1042
+  },
+  {
+   "name": "dsh-multigameassistant",
+   "version": "2.4.1",
+   "range": ">=0.2.2-rc.3 <0.3.0-0",
+   "entry": "haaahhhis/MultiGameAssistant#dsh-plugin",
+   "category": "workflow",
+   "rcPinned": null,
+   "weekly": 1005
+  },
+  {
+   "name": "dsh-whale-musume",
+   "version": "2.5.3",
+   "range": ">=0.1.0-rc.6 <0.3.0-0",
+   "entry": "Sutera-Diffusus/dsh-whale-musume",
+   "category": "fun",
+   "rcPinned": null,
+   "weekly": 996
+  },
+  {
+   "name": "dsh-agy-cli",
+   "version": "0.19.5",
+   "range": ">=0.2.2-rc.5 <0.3.0-0",
+   "entry": "Gaudi-XIX/dsh-agy-cli",
+   "category": "model",
+   "rcPinned": null,
+   "weekly": 978
+  },
+  {
+   "name": "dsh-mobile-connector",
+   "version": "0.1.36",
+   "range": "=0.2.2-rc.5 || =0.3.0-rc.1 || =0.3.0-rc.2",
+   "entry": "Imzl-zl/deepseek-harness-mobile#connector",
+   "category": "remote",
+   "rcPinned": null,
+   "weekly": 961
+  },
+  {
+   "name": "dsh-md-studio",
+   "version": "1.3.17",
+   "range": ">=0.2.2-rc.5 <0.3.0-0",
+   "entry": "BioAIEvolu/dsh-md-studio",
+   "category": "docs",
+   "rcPinned": null,
+   "weekly": 954
+  },
+  {
+   "name": "dsh-magpie-hub",
+   "version": "0.2.10",
+   "range": ">=0.2.0-rc.2 <0.3.0-0",
+   "entry": "LingMowen/dsh-magpie-hub",
+   "category": "model",
+   "rcPinned": null,
+   "weekly": 916
+  },
+  {
+   "name": "dsh-drydock",
+   "version": "1.2.3",
+   "range": ">=0.1.7-rc.2 <0.3.0-0",
+   "entry": "nonentity303/dsh-drydock",
+   "category": "market",
+   "rcPinned": null,
+   "weekly": 912
+  },
+  {
+   "name": "@tnnevol/dsh-failover-search",
+   "version": "10.0.1",
+   "range": "0.3.0-rc.2",
+   "entry": "FNOSP/fnos-dsh#dsh-failover-search-plugin",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 903
+  },
+  {
+   "name": "dsh-opendesign-corouter",
+   "version": "0.3.7",
+   "range": ">=0.2.1-rc.3 <0.2.2-0 || >=0.2.2-0 <0.3.0-0 || 0.2.3-alpha.4 || 0.3.0-alpha.1 || 0.3.0-rc.1 || 0.3.0-rc.2",
+   "entry": "KouzakiUmi/dsh-opendesign-corouter",
+   "category": "model",
+   "rcPinned": [
+    "0.3.0-rc.1",
+    "0.3.0-rc.2"
+   ],
+   "weekly": 892
+  },
+  {
+   "name": "oss-prompt-optimizer",
+   "version": "1.13.4",
+   "range": "^0.2.0-rc.2 || ^0.2.1-rc.3 || ^0.2.2-rc.1",
+   "entry": "seven282/oss-prompt-optimizer",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 881
+  },
+  {
+   "name": "dsh-im-companion",
+   "version": "0.2.27",
+   "range": ">=0.1.2-alpha.2 <0.3.0-0",
+   "entry": "FeatherHunter/dsh-im-companion",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 877
+  },
+  {
+   "name": "dsh-maoying",
+   "version": "0.1.41",
+   "range": ">=0.1.7 <0.3",
+   "entry": "lifangjin/dsh-maoying",
+   "category": "agi",
+   "rcPinned": null,
+   "weekly": 865
+  },
+  {
+   "name": "qfish",
+   "version": "0.3.39",
+   "range": "^0.2.1-rc.2",
+   "entry": "hyun20202023-ui/dsh-qfish",
+   "category": "identity",
+   "rcPinned": null,
+   "weekly": 859
+  },
+  {
+   "name": "dsh-claude-desktop-theme",
+   "version": "0.12.1",
+   "range": ">=0.2.1-rc.3 <0.3.0-0",
+   "entry": "zkforge/dsh-claude-desktop-theme",
+   "category": "theme",
+   "rcPinned": null,
+   "weekly": 849
+  },
+  {
+   "name": "dsh-longterm-memory",
+   "version": "0.5.0",
+   "range": ">=0.2.1-rc.3 <0.3.0-0",
+   "entry": "bufan528/dsh-longterm-memory",
+   "category": "memory",
+   "rcPinned": null,
+   "weekly": 831
+  },
+  {
+   "name": "@0disoft/dsh-chatgpt-connect",
+   "version": "0.32.1",
+   "range": "0.2.2-rc.5 || 0.3.0-alpha.1 || 0.3.0-rc.1",
+   "entry": "0disoft/dsh-chatgpt-connect",
+   "category": "model",
+   "rcPinned": [
+    "0.2.2-rc.5",
+    "0.3.0-rc.1"
+   ],
+   "weekly": 802
+  },
+  {
+   "name": "@tnnevol/dsh-midscene",
+   "version": "10.0.1",
+   "range": "0.3.0-rc.2",
+   "entry": "FNOSP/fnos-dsh#dsh-midscene-plugin",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 797
+  },
+  {
+   "name": "dsh-plugin-dualtransfer",
+   "version": "0.2.16",
+   "range": "0.2.1-rc.2 || >=0.2.2-rc.1 <0.2.3-0",
+   "entry": "AXTUT/dsh-plugin-dualtransfer-trial#dualtransfer",
+   "category": "remote",
+   "rcPinned": null,
+   "weekly": 794
+  },
+  {
+   "name": "harness-dsh-native",
+   "version": "0.8.0",
+   "range": "0.2.1-rc.2 || 0.2.2-rc.5",
+   "entry": "duskbreakmist/dsh-harness-bridge",
+   "category": "session",
+   "rcPinned": [
+    "0.2.1-rc.2",
+    "0.2.2-rc.5"
+   ],
+   "weekly": 793
+  },
+  {
+   "name": "dsh-provider-doctor",
+   "version": "0.1.13",
+   "range": "0.2.2-rc.1 || 0.2.2-rc.3 || 0.2.2-rc.5 || 0.3.0-rc.2",
+   "entry": "tangyixiao/dsh-provider-doctor",
+   "category": "dev",
+   "rcPinned": [
+    "0.2.2-rc.1",
+    "0.2.2-rc.3",
+    "0.2.2-rc.5",
+    "0.3.0-rc.2"
+   ],
+   "weekly": 781
+  },
+  {
+   "name": "dsh-open-code-review",
+   "version": "0.1.7",
+   "range": "0.1.7-rc.2 || 0.2.0-rc.2 || 0.2.1-rc.1 || 0.2.1-rc.2 || 0.2.1-rc.5 || 0.2.2-rc.1 || 0.2.2-rc.3 || 0.2.2-rc.5 || 0.3.0-rc.1 || 0.3.0-rc.2",
+   "entry": "mocilukalbj/dsh-open-code-review",
+   "category": "git",
+   "rcPinned": [
+    "0.1.7-rc.2",
+    "0.2.0-rc.2",
+    "0.2.1-rc.1",
+    "0.2.1-rc.2",
+    "0.2.1-rc.5",
+    "0.2.2-rc.1",
+    "0.2.2-rc.3",
+    "0.2.2-rc.5",
+    "0.3.0-rc.1",
+    "0.3.0-rc.2"
+   ],
+   "weekly": 780
+  },
+  {
+   "name": "dsh-go-printable-doc",
+   "version": "1.1.0",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "entry": "aishenkiki/dsh-go-printable-doc",
+   "category": "docs",
+   "rcPinned": null,
+   "weekly": 772
+  },
+  {
+   "name": "dsh-unthrottle",
+   "version": "1.14.0",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "koopmannleon19977-cmyk/dsh-unthrottle",
+   "category": "model",
+   "rcPinned": null,
+   "weekly": 765
+  },
+  {
+   "name": "dsh-convenient-window",
+   "version": "0.3.3",
+   "range": "0.2.2-rc.1 || 0.2.2-rc.5 || 0.3.0-rc.1 || 0.3.0-rc.2",
+   "entry": "ximizhou/convenient_window_free#dsh-convenient-window",
+   "category": "tools",
+   "rcPinned": [
+    "0.2.2-rc.1",
+    "0.2.2-rc.5",
+    "0.3.0-rc.1",
+    "0.3.0-rc.2"
+   ],
+   "weekly": 762
+  },
+  {
+   "name": "dsh-file-review",
+   "version": "0.9.1",
+   "range": ">=0.2.2-rc.1 <0.2.3-0",
+   "entry": "left0ver/dsh-file-review",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 759
+  },
+  {
+   "name": "dsh-pr-release-workspace",
+   "version": "0.1.11",
+   "range": ">=0.2.2-rc.1 <0.3.0-0 || 0.3.0-rc.2",
+   "entry": "tangyixiao/dsh-pr-release-workspace",
+   "category": "git",
+   "rcPinned": null,
+   "weekly": 750
+  },
+  {
+   "name": "dsh-plugin-dingtalk-bridge",
+   "version": "0.5.1",
+   "range": ">=0.2.1-rc.3 <0.3.0-0",
+   "entry": "gcggcg/dsh-plugin-dingtalk-bridge",
+   "category": "notify",
+   "rcPinned": null,
+   "weekly": 736
+  },
+  {
+   "name": "dsh-rewind-chat",
+   "version": "0.9.1",
+   "range": "0.3.0-rc.2 || 0.3.0-rc.1 || >=0.2.2-rc.2 <=0.2.2-rc.5",
+   "entry": "Nioyastra/dsh-rewind-chat",
+   "category": "session",
+   "rcPinned": [
+    "0.3.0-rc.2",
+    "0.3.0-rc.1"
+   ],
+   "weekly": 735
+  },
+  {
+   "name": "dsh-living",
+   "version": "0.4.2",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "AlexisVon/dsh-living#core",
+   "category": "agi",
+   "rcPinned": null,
+   "weekly": 727
+  },
+  {
+   "name": "dsh-nebula-memory",
+   "version": "2.11.6",
+   "range": ">=0.2.0-0 <0.3.0-0",
+   "entry": "yb-zhai/agent-memory",
+   "category": "memory",
+   "rcPinned": null,
+   "weekly": 727
+  },
+  {
+   "name": "dsh-astro-plan",
+   "version": "0.4.37",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "entry": "SiriusYANG91/dsh-astro-plan",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 724
+  },
+  {
+   "name": "dsh-crew-x",
+   "version": "0.5.0",
+   "range": ">=0.1.0-rc.6 <0.3.0-0",
+   "entry": "xiaobaijiadepugongyingpai-coder/dsh-crew-x",
+   "category": "workflow",
+   "rcPinned": null,
+   "weekly": 724
+  },
+  {
+   "name": "dsh-gemini-image",
+   "version": "0.2.2",
+   "range": ">=0.2.0-rc.1 <0.3.0-0 || >=0.2.2-0 <0.3.0-0",
+   "entry": "baijinjinjin/dsh-gemini-image",
+   "category": "vision",
+   "rcPinned": null,
+   "weekly": 718
+  },
+  {
+   "name": "dsh-model-context-catalog",
+   "version": "0.6.0",
+   "range": ">=0.2.0-rc.2 <0.3.0-0",
+   "entry": "HOWILLMAKEIT/dsh-model-context-catalog",
+   "category": "model",
+   "rcPinned": null,
+   "weekly": 712
+  },
+  {
+   "name": "dsh-suzu-memory",
+   "version": "2.0.0",
+   "range": "0.3.0-rc.1",
+   "entry": "eryucheng/dsh-suzu-memory",
+   "category": "memory",
+   "rcPinned": null,
+   "weekly": 706
+  },
+  {
+   "name": "dsh-minimax-voice",
+   "version": "0.2.1",
+   "range": ">=0.2.0 <0.3.0-0",
+   "entry": "Sunshine334419520/dsh-minimax-voice",
+   "category": "voice",
+   "rcPinned": null,
+   "weekly": 701
+  },
+  {
+   "name": "dsh-powertools",
+   "version": "0.6.1",
+   "range": "0.3.0-rc.1 || 0.2.3-alpha.2 || 0.2.2-rc.5",
+   "entry": "MistRipple/dsh-powertools",
+   "category": "tools",
+   "rcPinned": [
+    "0.3.0-rc.1",
+    "0.2.2-rc.5"
+   ],
+   "weekly": 694
+  },
+  {
+   "name": "dsh-usage-state",
+   "version": "0.4.17",
+   "range": "^0.2.0-rc.2 || ^0.2.1-rc.1 || 0.2.2-rc.3",
+   "entry": "Balance & Quota · 余额与额度",
+   "category": "usage",
+   "rcPinned": null,
+   "weekly": 680
+  },
+  {
+   "name": "dsh-theone",
+   "version": "0.4.7",
+   "range": ">=0.2.0-rc.2 <0.3.0-0",
+   "entry": "YunongDai2005/dsh-theone",
+   "category": "session",
+   "rcPinned": null,
+   "weekly": 678
+  },
+  {
+   "name": "voice-call",
+   "version": "0.3.10",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "crease123/voice-call",
+   "category": "voice",
+   "rcPinned": null,
+   "weekly": 674
+  },
+  {
+   "name": "dsh-remote-local-plugin",
+   "version": "0.8.24",
+   "range": ">=0.2.2-rc.2 <0.3.0-0 || 0.3.0-rc.1",
+   "entry": "Golden-Pigeon/dsh-remote#packages/local-plugin",
+   "category": "remote",
+   "rcPinned": null,
+   "weekly": 654
+  },
+  {
+   "name": "dsh-quota-cordis",
+   "version": "0.8.0",
+   "range": ">=0.2.2-rc.1 <0.2.3-0",
+   "entry": "WXYS1209/dsh-quota-cordis",
+   "category": "usage",
+   "rcPinned": null,
+   "weekly": 652
+  },
+  {
+   "name": "dsh-oc-tui",
+   "version": "0.4.0",
+   "range": ">=0.1.1-rc.2 <0.3.0-0",
+   "entry": "rayafriandion/dsh-oc-tui",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 650
+  },
+  {
+   "name": "dsh-connect-tabbit",
+   "version": "0.2.2",
+   "range": ">=0.1.7-rc.1 <0.2.0-0 || >=0.2.0-rc.1 <0.2.1-0 || >=0.2.1-rc.1 <0.2.2-0 || >=0.2.2-rc.1 <0.3.0-0",
+   "entry": "dx2020z/dsh-connect-tabbit",
+   "category": "model",
+   "rcPinned": null,
+   "weekly": 641
+  },
+  {
+   "name": "dsh-task-time-cost",
+   "version": "2.1.0",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "leicheng42/dsh-task-time-cost",
+   "category": "usage",
+   "rcPinned": null,
+   "weekly": 638
+  },
+  {
+   "name": "dsh-mcp-and-tools-manager",
+   "version": "0.7.9",
+   "range": ">=0.2.2-rc.2 <0.3.0-0",
+   "entry": "Archmonger/dsh-mcp-and-tools-manager",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 631
+  },
+  {
+   "name": "dsh-plugin-bridge",
+   "version": "0.5.2",
+   "range": ">=0.1.0-rc.7 <0.2.0-0 || 0.2.0-rc.2 || >=0.2.1-alpha.1 <0.2.2-0 || >=0.2.2-alpha <0.2.3-0",
+   "entry": "Totoro-qaq/dsh-plugin-bridge",
+   "category": "session",
+   "rcPinned": null,
+   "weekly": 624
+  },
+  {
+   "name": "dsh-pet-eyes",
+   "version": "0.3.0",
+   "range": "0.2.1-rc.5",
+   "entry": "W5U7/dsh-pet-eye",
+   "category": "vision",
+   "rcPinned": null,
+   "weekly": 621
+  },
+  {
+   "name": "dsh-remedy",
+   "version": "0.5.1",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "entry": "jjjjjjjjnnjnn/dsh-remedy#dsh-remedy",
+   "category": "dev",
+   "rcPinned": null,
+   "weekly": 621
+  },
+  {
+   "name": "dsh-gokifu-compact",
+   "version": "1.20.1",
+   "range": "^0.2.0-rc.2",
+   "entry": "MYCF711/dsh-GOkifu-compact",
+   "category": "memory",
+   "rcPinned": null,
+   "weekly": 618
+  },
+  {
+   "name": "dsh-ai-terminal-pet",
+   "version": "1.2.37",
+   "range": ">=0.2.0-0 <0.3.0-0",
+   "entry": "jjjjjjjjnnjnn/ai-terminal-pet#dsh-ai-terminal-pet",
+   "category": "notify",
+   "rcPinned": null,
+   "weekly": 612
+  },
+  {
+   "name": "dsh-science-plugin",
+   "version": "0.15.1",
+   "range": ">=0.2.2-rc.3 <0.2.3-0 || >=0.2.3-alpha.2 <0.2.4-0",
+   "entry": "SPYfighting/dsh-science-plugin",
+   "category": "workflow",
+   "rcPinned": null,
+   "weekly": 605
+  },
+  {
+   "name": "dsh-subagent-arg-guard",
+   "version": "0.3.9",
+   "range": ">=0.2.2-rc.1 <0.3.0-0 || 0.2.3-alpha.1 || 0.2.3-alpha.2 || 0.2.3-alpha.3 || 0.2.3-alpha.4 || 0.3.0-rc.1",
+   "entry": "NekogamiJam/dsh-subagent-arg-guard",
+   "category": "security",
+   "rcPinned": null,
+   "weekly": 596
+  },
+  {
+   "name": "@dsh-electron/dsh-plugin-git",
+   "version": "0.2.15",
+   "range": "0.2.2-rc.5 || 0.3.0-rc.1",
+   "entry": "cherrchen/dsh-plugin-git",
+   "category": "git",
+   "rcPinned": [
+    "0.2.2-rc.5",
+    "0.3.0-rc.1"
+   ],
+   "weekly": 589
+  },
+  {
+   "name": "dsh-smart-file-butler",
+   "version": "1.0.1",
+   "range": "0.2.2-rc.5 || 0.3.0-rc.2",
+   "entry": "yzzshanyin-rgb/dsh-smart-file-butler",
+   "category": "tools",
+   "rcPinned": [
+    "0.2.2-rc.5",
+    "0.3.0-rc.2"
+   ],
+   "weekly": 585
+  },
+  {
+   "name": "dsh-dhdm",
+   "version": "0.1.6",
+   "range": "^0.2.2-rc.5",
+   "entry": "th-dd/dsh-dhdm",
+   "category": "dev",
+   "rcPinned": null,
+   "weekly": 582
+  },
+  {
+   "name": "dsh-plugin-remote-access",
+   "version": "1.6.2",
+   "range": "^0.2.1-rc.1",
+   "entry": "Mzy123l/dsh-plugin-remote-access",
+   "category": "remote",
+   "rcPinned": null,
+   "weekly": 576
+  },
+  {
+   "name": "dsh-image-editor",
+   "version": "0.2.0",
+   "range": ">=0.2.1-rc.5 <0.2.2-0 || >=0.2.2-alpha.2 <0.3.0-0",
+   "entry": "chenyth/dsh-image-editor",
+   "category": "vision",
+   "rcPinned": null,
+   "weekly": 566
+  },
+  {
+   "name": "dsh-science-review",
+   "version": "0.4.1",
+   "range": ">=0.2.2-rc.5 <0.2.3-0 || >=0.2.3-alpha.2 <0.2.4-0",
+   "entry": "SPYfighting/dsh-science-review",
+   "category": "workflow",
+   "rcPinned": null,
+   "weekly": 564
+  },
+  {
+   "name": "dsh-codexlike-projectless",
+   "version": "2.0.0",
+   "range": "0.2.2-rc.5",
+   "entry": "NoProblUm/dsh-codexlike-projectless",
+   "category": "session",
+   "rcPinned": null,
+   "weekly": 563
+  },
+  {
+   "name": "dsh-tree-view",
+   "version": "1.3.1",
+   "range": ">=0.1.5-rc.2 <0.3.0-0",
+   "entry": "Rice00/dsh-tree-view",
+   "category": "session",
+   "rcPinned": null,
+   "weekly": 560
+  },
+  {
+   "name": "dsh-approval-toast",
+   "version": "1.0.5",
+   "range": ">=0.2.1-rc.1 <0.3.0-0",
+   "entry": "zy12342/dsh-approval-toast",
+   "category": "notify",
+   "rcPinned": null,
+   "weekly": 559
+  },
+  {
+   "name": "dsh-remote-console",
+   "version": "0.14.0",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "entry": "cccodder/dsh-remote-console",
+   "category": "remote",
+   "rcPinned": null,
+   "weekly": 556
+  },
+  {
+   "name": "dsh-image-designer",
+   "version": "0.1.3",
+   "range": ">=0.2.1-rc.5 <0.2.2-0 || >=0.2.2-alpha.2 <0.3.0-0",
+   "entry": "chenyth/dsh-image-designer",
+   "category": "vision",
+   "rcPinned": null,
+   "weekly": 554
+  },
+  {
+   "name": "dsh-paoding",
+   "version": "0.4.10",
+   "range": ">=0.1.5 <0.3",
+   "entry": "lifangjin/dsh-paoding",
+   "category": "workflow",
+   "rcPinned": null,
+   "weekly": 553
+  },
+  {
+   "name": "@fotor-ai/dsh-fotor-plugin",
+   "version": "0.8.1",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "entry": "fotor-ai/dsh-fotor-plugin",
+   "category": "vision",
+   "rcPinned": null,
+   "weekly": 552
+  },
+  {
+   "name": "dsh-peak-indicator",
+   "version": "0.1.34",
+   "range": "0.2.1-rc.2 || 0.2.1-rc.5",
+   "entry": "future007s/dsh-peak-indicator",
+   "category": "ui",
+   "rcPinned": [
+    "0.2.1-rc.2",
+    "0.2.1-rc.5"
+   ],
+   "weekly": 541
+  },
+  {
+   "name": "dsh-subagent-antigravity",
+   "version": "0.1.0",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "entry": "PipeDream941/dsh-subagent-antigravity",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 540
+  },
+  {
+   "name": "dsh-plugin-sessivra",
+   "version": "0.3.0-dev.64",
+   "range": "0.2.1-rc.5 || 0.2.2-rc.1 || 0.2.2-rc.5 || 0.3.0-rc.2",
+   "entry": "leoan698-tom/dsh-sessivra",
+   "category": "session",
+   "rcPinned": [
+    "0.2.1-rc.5",
+    "0.2.2-rc.1",
+    "0.2.2-rc.5",
+    "0.3.0-rc.2"
+   ],
+   "weekly": 536
+  },
+  {
+   "name": "@crosery/dsh-viewer",
+   "version": "0.3.7",
+   "range": ">=0.0.1-rc.0 <0.0.2-0 || >=0.1.0-rc.0 <0.1.1-0 || >=0.1.1-rc.0 <0.1.2-0 || >=0.1.2-alpha.0 <0.1.3-0 || >=0.1.3-alpha.0 <0.1.4-0 || >=0.1.5-alpha.0 <0.1.6-0 || >=0.1.6-alpha.0 <0.1.7-0 || >=0.1.7-alpha.0 <0.1.8-0 || >=0.2.0-rc.1 <0.2.1-0 || >=0.2.1-alpha.0 <0.2.2-0 || >=0.2.2-alpha.0 <0.2.3-0",
+   "entry": "Crosery/dsh-viewer",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 529
+  },
+  {
+   "name": "dsh-pulse",
+   "version": "0.6.2",
+   "range": ">=0.2.0-rc.2 <0.3",
+   "entry": "Enc-hanted/dsh-pulse",
+   "category": "usage",
+   "rcPinned": null,
+   "weekly": 522
+  },
+  {
+   "name": "dsh-git-badge",
+   "version": "0.23.0",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "Kevin-McIsaac/dsh-workspace-git-badge#dsh-git-badge",
+   "category": "git",
+   "rcPinned": null,
+   "weekly": 519
+  },
+  {
+   "name": "dsh-task-signal",
+   "version": "0.1.4",
+   "range": "0.2.2-rc.3 || 0.2.2-rc.5 || 0.3.0-rc.2",
+   "entry": "tangyixiao/dsh-task-signal",
+   "category": "notify",
+   "rcPinned": [
+    "0.2.2-rc.3",
+    "0.2.2-rc.5",
+    "0.3.0-rc.2"
+   ],
+   "weekly": 514
+  },
+  {
+   "name": "dsh-reasoning-adapter",
+   "version": "0.1.0",
+   "range": "^0.2.0-0",
+   "entry": "Hatiaa/dsh-reasoning-adapter",
+   "category": "model",
+   "rcPinned": null,
+   "weekly": 513
+  },
+  {
+   "name": "@gm-hz/agent-dag-workflow",
+   "version": "1.2.0",
+   "range": "0.2.0-rc.2 || 0.2.2-rc.5 || 0.2.3-alpha.2",
+   "entry": "GM-HZ/agent-dag-workflow",
+   "category": "workflow",
+   "rcPinned": [
+    "0.2.0-rc.2",
+    "0.2.2-rc.5"
+   ],
+   "weekly": 510
+  },
+  {
+   "name": "dsh-agentdeck",
+   "version": "0.3.5",
+   "range": "0.2.3-alpha.3 || 0.2.3-alpha.4",
+   "entry": "oh-dsh-plugins/dsh-agentdeck",
+   "category": "agi",
+   "rcPinned": null,
+   "weekly": 510
+  },
+  {
+   "name": "dsh-codecraft",
+   "version": "0.5.8",
+   "range": ">=0.2.2-rc.3 <0.2.3",
+   "entry": "lllirunze/dsh-codecraft",
+   "category": "dev",
+   "rcPinned": null,
+   "weekly": 510
+  },
+  {
+   "name": "dsh-quote-followup",
+   "version": "0.2.12",
+   "range": ">=0.1.2-rc.1 <0.2.3-0",
+   "entry": "tr1v3r/dsh-quote-followup",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 509
+  },
+  {
+   "name": "dsh-github-repo-search",
+   "version": "1.4.1",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "entry": "ZhaoDezhang9998/dsh-github-repo-search",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 506
+  },
+  {
+   "name": "@chengzhao-dev/dsh-quarto-book",
+   "version": "0.6.31",
+   "range": ">=0.2.1-rc.1 <0.3.0-0",
+   "entry": "chengzhao-dev/dsh-quarto-book",
+   "category": "docs",
+   "rcPinned": null,
+   "weekly": 503
+  },
+  {
+   "name": "dsh-comfy-suite",
+   "version": "1.6.4",
+   "range": ">=0.2.1-rc.5 <0.3.0-0",
+   "entry": "Elgwia-dsh/dsh-comfy-suite",
+   "category": "vision",
+   "rcPinned": null,
+   "weekly": 502
+  },
+  {
+   "name": "dsh-token-tally",
+   "version": "0.2.2",
+   "range": ">=0.2.2-rc.5 <0.3.0-0",
+   "entry": "BioAIEvolu/dsh-token-tally",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 500
+  },
+  {
+   "name": "@iroha1145/dsh-modern-ui",
+   "version": "0.1.26",
+   "range": ">=0.2.1-rc.2 <0.3.0-0 || >=0.2.2-rc.1 <0.3.0-0",
+   "entry": "iroha1145/DSH-Modern-UI#modern-ui",
+   "category": "theme",
+   "rcPinned": null,
+   "weekly": 498
+  },
+  {
+   "name": "dsh-memory-hub",
+   "version": "0.8.1",
+   "range": ">=0.2.1-rc.5 <0.3.0-0 || >=0.2.2-0 <0.3.0-0",
+   "entry": "zhiwuli0228/dsh-memory-hub",
+   "category": "memory",
+   "rcPinned": null,
+   "weekly": 495
+  },
+  {
+   "name": "token-usage-statistic",
+   "version": "1.3.0",
+   "range": ">=0.2.1-rc.5 <0.3.0-0 || >=0.2.2-0 <0.3.0-0",
+   "entry": "zhiwuli0228/token-usage-statistic",
+   "category": "usage",
+   "rcPinned": null,
+   "weekly": 487
+  },
+  {
+   "name": "@ethanyoq/dsh-invoice-downloader",
+   "version": "0.2.1",
+   "range": "0.2.1-rc.5 || >=0.2.2-rc.1 <=0.2.2-rc.5 || 0.2.3-alpha.2",
+   "entry": "EthanYoQ/Invoice-Downloader#dsh-invoice-downloader",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 486
+  },
+  {
+   "name": "dsh-tongflow",
+   "version": "1.1.1",
+   "range": "^0.1.2-rc.0 || ^0.1.3-alpha.0 || ^0.1.5-alpha.0 || ^0.1.7-alpha.0 || ^0.2.0-rc.0 || ^0.2.1-alpha.0",
+   "entry": "tong-io/tongflow#dsh-tongflow",
+   "category": "workflow",
+   "rcPinned": null,
+   "weekly": 486
+  },
+  {
+   "name": "dsh-local-link",
+   "version": "1.2.7",
+   "range": "0.1.0-rc.8 || 0.1.1-rc.2 || 0.1.2-rc.1 || 0.1.5-rc.1 || 0.1.5-rc.2 || 0.1.7-rc.2 || 0.2.0-rc.2 || 0.2.1-alpha.2 || 0.2.1-rc.2 || 0.2.1-rc.5 || 0.2.2-rc.1 || 0.2.2-rc.5",
+   "entry": "donoteatme/dsh-local-link",
+   "category": "remote",
+   "rcPinned": [
+    "0.1.0-rc.8",
+    "0.1.1-rc.2",
+    "0.1.2-rc.1",
+    "0.1.5-rc.1",
+    "0.1.5-rc.2",
+    "0.1.7-rc.2",
+    "0.2.0-rc.2",
+    "0.2.1-rc.2",
+    "0.2.1-rc.5",
+    "0.2.2-rc.1",
+    "0.2.2-rc.5"
+   ],
+   "weekly": 478
+  },
+  {
+   "name": "dsh-sidepanel-web",
+   "version": "0.5.5",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "entry": "AleixRocal/dsh-sidepanel-web",
+   "category": "browser",
+   "rcPinned": null,
+   "weekly": 478
+  },
+  {
+   "name": "dsh-ai-gateway-provider",
+   "version": "0.7.4",
+   "range": ">=0.2.1-rc.1 <0.3.0-0",
+   "entry": "zenVibeCoding/dsh-ai-gateway-provider",
+   "category": "model",
+   "rcPinned": null,
+   "weekly": 476
+  },
+  {
+   "name": "dsh-update-guard",
+   "version": "0.5.6",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "entry": "jiuyuan-yi/dsh-update-guard",
+   "category": "dev",
+   "rcPinned": null,
+   "weekly": 474
+  },
+  {
+   "name": "dsh-opencode-routing",
+   "version": "2.12.1",
+   "range": "^0.2.0-rc.1",
+   "entry": "2869949486/dsh-opencode-routing",
+   "category": "usage",
+   "rcPinned": null,
+   "weekly": 467
+  },
+  {
+   "name": "@soffits/dsh-oidc",
+   "version": "0.3.0-alpha.14",
+   "range": ">=0.2.1-rc.1 <0.3.0-0",
+   "entry": "soffits/dsh-oidc",
+   "category": "identity",
+   "rcPinned": null,
+   "weekly": 465
+  },
+  {
+   "name": "muche-dsh-plugin",
+   "version": "0.8.16",
+   "range": "0.2.3-alpha.2",
+   "entry": "NEINC1/muche-dsh-plugin",
+   "category": "agi",
+   "rcPinned": null,
+   "weekly": 463
+  },
+  {
+   "name": "dsh-trip-agent",
+   "version": "1.0.1",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "entry": "Lukeluoluo/dsh-trip-agent",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 455
+  },
+  {
+   "name": "@kolmopdf/dsh-kolmopdf",
+   "version": "1.1.2",
+   "range": "^0.2.0-rc.1 || ^0.2.1-0 || ^0.2.2-0 || ^0.2.3-0 || ^0.2.4-0 || ^0.2.5-0",
+   "entry": "komoai2026/dsh-kolmopdf",
+   "category": "docs",
+   "rcPinned": null,
+   "weekly": 453
+  },
+  {
+   "name": "dsh-master",
+   "version": "0.2.7",
+   "range": ">=0.2.1-rc.5 <0.3.0-0",
+   "entry": "ZhuFrank/dsh-master-plugin#dsh-master",
+   "category": "workflow",
+   "rcPinned": null,
+   "weekly": 450
+  },
+  {
+   "name": "dsh-dream-wander",
+   "version": "0.1.4",
+   "range": ">=0.2.2-rc.3 <0.3.0-0",
+   "entry": "3297304308/dsh-dream-wander",
+   "category": "identity",
+   "rcPinned": null,
+   "weekly": 444
+  },
+  {
+   "name": "dsh-modern-web-guidance",
+   "version": "0.13.0",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "entry": "metapeka/dsh-modern-web-guidance",
+   "category": "skill",
+   "rcPinned": null,
+   "weekly": 444
+  },
+  {
+   "name": "dsh-aside-note",
+   "version": "1.2.2",
+   "range": ">=0.2.1-alpha.3 <0.3.0-0",
+   "entry": "Rayle8/dsh-aside-note",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 443
+  },
+  {
+   "name": "dsh-vsceditor",
+   "version": "0.5.10",
+   "range": ">=0.1.0-rc.1 <0.3.0-0",
+   "entry": "k-ying/dsh-vsceditor",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 442
+  },
+  {
+   "name": "dsh-cursor-dev",
+   "version": "0.12.15",
+   "range": "0.2.0-rc.1 || 0.2.0-rc.2 || 0.2.1-rc.1 || >=0.2.1-rc.2 <0.3.0-0",
+   "entry": "Dclef/dsh-cursor-dev",
+   "category": "dev",
+   "rcPinned": [
+    "0.2.0-rc.1",
+    "0.2.0-rc.2",
+    "0.2.1-rc.1"
+   ],
+   "weekly": 440
+  },
+  {
+   "name": "@stmol/dsh-prompt-lib",
+   "version": "1.0.2",
+   "range": ">=0.2.2-rc.5 <0.3.0-0",
+   "entry": "Stmol/dsh-prompt-lib",
+   "category": "session",
+   "rcPinned": null,
+   "weekly": 439
+  },
+  {
+   "name": "dsh-group-mode",
+   "version": "0.3.5",
+   "range": "0.2.2-rc.5",
+   "entry": "Carvyo/dsh-group-mode",
+   "category": "workflow",
+   "rcPinned": null,
+   "weekly": 438
+  },
+  {
+   "name": "dsh-cloudq",
+   "version": "0.5.0",
+   "range": ">=0.2.0-0 <0.3.0-0",
+   "entry": "TencentCloud/cloudq-for-dsh",
+   "category": "skill",
+   "rcPinned": null,
+   "weekly": 436
+  },
+  {
+   "name": "dsh-egress-ghost",
+   "version": "1.1.0",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "entry": "JAKE-art-111/egress-ghost",
+   "category": "security",
+   "rcPinned": null,
+   "weekly": 436
+  },
+  {
+   "name": "dsh-guidedog",
+   "version": "1.0.2",
+   "range": ">=0.2.2-rc.5 <0.3.0-0",
+   "entry": "clevali/dsh-guidedog",
+   "category": "vision",
+   "rcPinned": null,
+   "weekly": 436
+  },
+  {
+   "name": "dsh-offwork",
+   "version": "1.2.6",
+   "range": ">=0.2.1-rc.5 <0.3.0-0 || 0.3.0-rc.1",
+   "entry": "SnowBeatRain/dsh-offwork",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 431
+  },
+  {
+   "name": "dsh-user-message-timeline",
+   "version": "0.4.5",
+   "range": "^0.1.7-rc.2 || ^0.2.0-rc.1",
+   "entry": "huang-chunc/dsh-user-message-timeline",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 431
+  },
+  {
+   "name": "dsh-edt-projects",
+   "version": "0.17.0",
+   "range": ">=0.2.2-rc.5 <0.3",
+   "entry": "pravets/dsh-edt-projects#dsh-edt-projects",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 430
+  },
+  {
+   "name": "dsh-rules-manager",
+   "version": "1.7.0",
+   "range": ">=0.1.0-rc.3 <0.3.0-0",
+   "entry": "jilian-dsh/dsh-rules-manager#dsh-rules-manager",
+   "category": "dev",
+   "rcPinned": null,
+   "weekly": 428
+  },
+  {
+   "name": "@guowenzhang/dsh-mcp-manager",
+   "version": "1.7.4",
+   "range": ">=0.1.7-alpha.1 <0.3.0-0",
+   "entry": "zhang-guo-wen/dsh-mcp-manager",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 426
+  },
+  {
+   "name": "dsh-plugin-rollout-scout",
+   "version": "1.9.5",
+   "range": ">=0.2.0-rc.2 <0.3.0-0 || 0.2.1-rc.2 || 0.2.1-rc.5 || 0.2.2-rc.1 || 0.2.2-rc.3 || 0.2.2-rc.4 || 0.2.2-rc.5 || 0.2.3-alpha.1 || 0.2.3-alpha.2 || 0.2.3-alpha.3",
+   "entry": "SpookySandwich/dsh-plugin-rollout-scout",
+   "category": "model",
+   "rcPinned": [
+    "0.2.1-rc.2",
+    "0.2.1-rc.5",
+    "0.2.2-rc.1",
+    "0.2.2-rc.3",
+    "0.2.2-rc.4",
+    "0.2.2-rc.5"
+   ],
+   "weekly": 425
+  },
+  {
+   "name": "dsh-browserpaw",
+   "version": "5.2.0",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "entry": "GoldenLoaf24h/browserpaw#browserpaw-dsh",
+   "category": "browser",
+   "rcPinned": null,
+   "weekly": 423
+  },
+  {
+   "name": "dsh-ledger-watch",
+   "version": "0.3.1",
+   "range": ">=0.1.7-rc.2 <0.2.0-0 || >=0.2.0-rc.2 <0.3.0-0",
+   "entry": "OldManDing/dsh-ledger-watch",
+   "category": "memory",
+   "rcPinned": null,
+   "weekly": 421
+  },
+  {
+   "name": "dsh-handoff-compaction",
+   "version": "0.2.0-rc.10",
+   "range": "^0.1.1-rc.2 || ^0.1.2-rc.1 || ^0.1.5-rc.2 || ^0.1.7-alpha.2 || 0.2.0-rc.1 || 0.2.0-rc.2 || 0.2.1-alpha.1 || 0.2.1-alpha.2 || 0.2.1-alpha.3 || 0.2.1-alpha.4 || 0.2.1-alpha.5 || 0.2.1-rc.1 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.4 || 0.2.1-rc.5 || 0.2.2-alpha.2 || 0.2.2-alpha.3 || 0.2.2-rc.1",
+   "entry": "knighthongyu/dsh-handoff-compaction",
+   "category": "memory",
+   "rcPinned": [
+    "0.2.0-rc.1",
+    "0.2.0-rc.2",
+    "0.2.1-rc.1",
+    "0.2.1-rc.2",
+    "0.2.1-rc.3",
+    "0.2.1-rc.4",
+    "0.2.1-rc.5",
+    "0.2.2-rc.1"
+   ],
+   "weekly": 420
+  },
+  {
+   "name": "dsh-call-session",
+   "version": "0.1.12",
+   "range": ">=0.2.0-rc.2 <0.3.0-0",
+   "entry": "popu2do/dsh-call-session",
+   "category": "session",
+   "rcPinned": null,
+   "weekly": 419
+  },
+  {
+   "name": "dsh-plugin-heartbeat",
+   "version": "0.8.1",
+   "range": "^0.2.1-rc.5 || ^0.2.2-rc.2",
+   "entry": "LittleBlackTong/dsh-plugin-heartbeat",
+   "category": "workflow",
+   "rcPinned": null,
+   "weekly": 419
+  },
+  {
+   "name": "@tr1v3r/dsh-proxy",
+   "version": "0.2.6",
+   "range": ">=0.1.7-rc.1 <0.2.2-0 || 0.2.2-rc.1",
+   "entry": "tr1v3r/dsh-proxy",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 418
+  },
+  {
+   "name": "dsh-enter-newline",
+   "version": "1.6.0",
+   "range": ">=0.2.2-rc.5 <0.3.0-0",
+   "entry": "Librorum545/Enter_Newline",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 418
+  },
+  {
+   "name": "dsh-sidebar-row-menu",
+   "version": "1.13.2",
+   "range": ">=0.2.1-rc.5 <0.3.0-0",
+   "entry": "TLEWA/dsh-sidebar-row-menu",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 417
+  },
+  {
+   "name": "@2jumpsina/dsh-context-guard",
+   "version": "0.7.7",
+   "range": ">=0.1.6-alpha.2 <0.2.0 || >=0.2.0-0 <0.3.0-0",
+   "entry": "2JumpSinA/dsh-context-guard",
+   "category": "session",
+   "rcPinned": null,
+   "weekly": 414
+  },
+  {
+   "name": "dsh-image-router",
+   "version": "0.6.8",
+   "range": ">=0.1.5-rc.1 <0.3.0-0",
+   "entry": "zhiwuli0228/dsh-image-router",
+   "category": "vision",
+   "rcPinned": null,
+   "weekly": 412
+  },
+  {
+   "name": "dsh-markdown-xyy",
+   "version": "2.2.1",
+   "range": ">=0.1.6-alpha.2 <0.3.0-0",
+   "entry": "mengnanxyyyy/dsh-markdown-xyy",
+   "category": "theme",
+   "rcPinned": null,
+   "weekly": 412
+  },
+  {
+   "name": "dsh-prompt-coach",
+   "version": "0.4.29",
+   "range": ">=0.2.1-rc.2 <=0.2.1-rc.5 || 0.2.2-rc.1",
+   "entry": "dbcaskml183-dotcom/dsh-prelude",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 406
+  },
+  {
+   "name": "dsh-rainbow-activity",
+   "version": "1.5.7",
+   "range": ">=0.2.2-rc.4 <0.3.0-0",
+   "entry": "nzlov/dsh-rainbow-activity",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 403
+  },
+  {
+   "name": "dsh-modelops",
+   "version": "0.2.0",
+   "range": "0.2.2-rc.5",
+   "entry": "lishibin/dsh-modelops",
+   "category": "model",
+   "rcPinned": null,
+   "weekly": 401
+  },
+  {
+   "name": "dsh-plugin-healthcheck",
+   "version": "0.3.2",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "zjukop3/dsh-vertical-kit#dsh-plugin-healthcheck",
+   "category": "dev",
+   "rcPinned": null,
+   "weekly": 400
+  },
+  {
+   "name": "dsh-scholar-digest",
+   "version": "0.1.6",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "LiYang-cyber/dsh-scholar-digest",
+   "category": "skill",
+   "rcPinned": null,
+   "weekly": 400
+  },
+  {
+   "name": "dsh-context-zip",
+   "version": "0.1.10",
+   "range": ">=0.1.5-rc.2 <0.2.0-0 || >=0.2.0-rc.2 <0.3.0-0",
+   "entry": "brunhildzhou/dsh-context-zip#dsh-context-zip",
+   "category": "memory",
+   "rcPinned": null,
+   "weekly": 399
+  },
+  {
+   "name": "dsh-artcraft-plugin-gridcraft",
+   "version": "0.2.15",
+   "range": "^0.2.1-rc.3",
+   "entry": "lznnnnn1998/dsh-artcraft#plugin-gridcraft",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 398
+  },
+  {
+   "name": "dsh-sylvan-appearance",
+   "version": "0.1.1",
+   "range": ">=0.2.2-rc.3 <0.3.0-0 || 0.3.0-rc.2",
+   "entry": "tangyixiao/dsh-sylvan-appearance",
+   "category": "theme",
+   "rcPinned": null,
+   "weekly": 398
+  },
+  {
+   "name": "@wisdoverse/dsh-skills-manager",
+   "version": "1.0.10",
+   "range": ">=0.1.1-rc.2 <0.1.2 || >=0.1.2-alpha.3 <0.2.0-0 || >=0.1.3-alpha.1 <0.2.0-0 || 0.2.0-rc.2 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.5 || 0.2.2-rc.1 || 0.2.2-rc.3 || 0.2.2-rc.5 || 0.2.3-alpha.2",
+   "entry": "Wisdoverse/dsh-skills-manager-plugin",
+   "category": "skill",
+   "rcPinned": [
+    "0.2.0-rc.2",
+    "0.2.1-rc.2",
+    "0.2.1-rc.3",
+    "0.2.1-rc.5",
+    "0.2.2-rc.1",
+    "0.2.2-rc.3",
+    "0.2.2-rc.5"
+   ],
+   "weekly": 396
+  },
+  {
+   "name": "deepseek-harness-zhipu_plan_tools",
+   "version": "0.1.8",
+   "range": ">=0.2.0-rc.2 <0.3.0-0",
+   "entry": "magian1127/deepseek-harness-zhipu_plan_tools",
+   "category": "browser",
+   "rcPinned": null,
+   "weekly": 395
+  },
+  {
+   "name": "dsh-markitdown",
+   "version": "0.2.2",
+   "range": ">=0.1.5-rc.1 <0.3.0-0",
+   "entry": "jiekesu967/dsh-markitdown",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 393
+  },
+  {
+   "name": "dsh-doc-reader",
+   "version": "0.2.0",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "entry": "reg4916/dsh-doc-reader",
+   "category": "docs",
+   "rcPinned": null,
+   "weekly": 392
+  },
+  {
+   "name": "dsh-eva-skins",
+   "version": "2.1.6",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "entry": "Iris-change/dsh-eva-skins",
+   "category": "theme",
+   "rcPinned": null,
+   "weekly": 392
+  },
+  {
+   "name": "dsh-newapi-provider",
+   "version": "0.9.4",
+   "range": ">=0.2.1-rc.1 <0.3.0-0",
+   "entry": "zenVibeCoding/dsh-newapi-provider",
+   "category": "model",
+   "rcPinned": null,
+   "weekly": 392
+  },
+  {
+   "name": "dsh-relay-phone",
+   "version": "0.18.6",
+   "range": "^0.2.1-rc.2 || ^0.2.2-rc.1",
+   "entry": "ebhrz/dsh-relay#plugin",
+   "category": "remote",
+   "rcPinned": null,
+   "weekly": 392
+  },
+  {
+   "name": "dsh-session-gateway",
+   "version": "0.3.0",
+   "range": "^0.2.3-alpha.2",
+   "entry": "shallinta/dsh-session-gateway",
+   "category": "session",
+   "rcPinned": null,
+   "weekly": 392
+  },
+  {
+   "name": "@jayyuen66/dsh-quality-gate",
+   "version": "0.1.17",
+   "range": "^0.2.3-alpha.4",
+   "entry": "JayYuen666/dsh-quality-gate",
+   "category": "dev",
+   "rcPinned": null,
+   "weekly": 390
+  },
+  {
+   "name": "dsh-journal-calendar",
+   "version": "0.6.2",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "crease123/dsh-journal-calendar",
+   "category": "memory",
+   "rcPinned": null,
+   "weekly": 387
+  },
+  {
+   "name": "dsh-superagent-ptc",
+   "version": "0.1.12",
+   "range": ">=0.2.2-rc.5 <0.3.0-0",
+   "entry": "BioAIEvolu/dsh-superagent-ptc",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 386
+  },
+  {
+   "name": "@bittersmilezzz/dsh-notify",
+   "version": "0.4.5",
+   "range": "^0.2.1-rc.2",
+   "entry": "bitterSmilezzz/dsh-notify",
+   "category": "notify",
+   "rcPinned": null,
+   "weekly": 385
+  },
+  {
+   "name": "dsh-command-code-review",
+   "version": "0.6.0",
+   "range": "^0.2.2-rc.4",
+   "entry": "JasonFreeLab/dsh-command-code-review",
+   "category": "git",
+   "rcPinned": null,
+   "weekly": 379
+  },
+  {
+   "name": "dsh-lark-studio",
+   "version": "1.5.2",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "DeepLifeStudio/dsh-lark-studio",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 379
+  },
+  {
+   "name": "dsh-token-usage-board",
+   "version": "0.2.11",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "entry": "write31bug/dsh-token-usage-board",
+   "category": "usage",
+   "rcPinned": null,
+   "weekly": 379
+  },
+  {
+   "name": "dsh-zack-todocalendar",
+   "version": "0.5.2",
+   "range": ">=0.2.0-0 <0.2.1-0 || >=0.2.1-rc.1 <0.2.2-0 || >=0.2.2-rc.1 <0.3.0-0",
+   "entry": "fzjmaclearn/zack-calendar",
+   "category": "workflow",
+   "rcPinned": null,
+   "weekly": 379
+  },
+  {
+   "name": "dsh-openviking-su",
+   "version": "0.4.0",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "superpenshine/dsh-openviking-su",
+   "category": "memory",
+   "rcPinned": null,
+   "weekly": 378
+  },
+  {
+   "name": "dsh-oauth-login",
+   "version": "0.2.10",
+   "range": ">=0.2.0-rc.2 <0.2.2",
+   "entry": "aa2246740/dsh-oauth-login",
+   "category": "model",
+   "rcPinned": null,
+   "weekly": 374
+  },
+  {
+   "name": "dsh-moa-native",
+   "version": "4.6.5",
+   "range": ">=0.2.1-rc.3 <0.3.0-0",
+   "entry": "DDL095/dsh-moa-native",
+   "category": "agi",
+   "rcPinned": null,
+   "weekly": 373
+  },
+  {
+   "name": "@agentduel/agentduel-dsh",
+   "version": "0.1.6",
+   "range": "^0.2.1-rc.2",
+   "entry": "linconz/agentduel-dsh",
+   "category": "fun",
+   "rcPinned": null,
+   "weekly": 371
+  },
+  {
+   "name": "dsh-better-file-viewer",
+   "version": "0.1.22",
+   "range": ">=0.2.2-rc.5 <0.3.0-0 || 0.3.0-rc.1",
+   "entry": "chanyuenpang/dsh-better-file-viewer",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 371
+  },
+  {
+   "name": "dsh-context-graph",
+   "version": "0.17.1",
+   "range": ">=0.2.1-rc.1 <0.3.0-0",
+   "entry": "William20100221/dsh-context-graph",
+   "category": "memory",
+   "rcPinned": null,
+   "weekly": 371
+  },
+  {
+   "name": "dsh-unlimited-retry",
+   "version": "4.0.1",
+   "range": ">=0.2.3-0 <0.3.0-0",
+   "entry": "xalor888/dsh-unlimited-retry",
+   "category": "model",
+   "rcPinned": null,
+   "weekly": 368
+  },
+  {
+   "name": "dsh-artcraft-plugin-pdfcraft",
+   "version": "0.2.15",
+   "range": "^0.2.1-rc.3",
+   "entry": "lznnnnn1998/dsh-artcraft#plugin-pdfcraft",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 364
+  },
+  {
+   "name": "dsh-neu-theme",
+   "version": "0.2.0",
+   "range": "^0.2.0-rc.2",
+   "entry": "Lhy723/dsh-neu-theme",
+   "category": "theme",
+   "rcPinned": null,
+   "weekly": 364
+  },
+  {
+   "name": "dsh-deepseek-search",
+   "version": "0.1.1",
+   "range": "^0.2.1-rc.5",
+   "entry": "zou-hong-run/dsh-deepseek-search",
+   "category": "browser",
+   "rcPinned": null,
+   "weekly": 363
+  },
+  {
+   "name": "dsh-prompt-optimizer-button",
+   "version": "0.7.0",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "AZ-666316/dsh-prompt-optimizer-button",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 363
+  },
+  {
+   "name": "dsh-triage",
+   "version": "0.4.0",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "entry": "jjjjjjjjnnjnn/dsh-triage#dsh-triage",
+   "category": "dev",
+   "rcPinned": null,
+   "weekly": 363
+  },
+  {
+   "name": "dsh-vhcu",
+   "version": "1.1.3",
+   "range": ">=0.1.5-rc.1 <0.3.0-0",
+   "entry": "qiaozy-16/dsh-vhcu",
+   "category": "vision",
+   "rcPinned": null,
+   "weekly": 363
+  },
+  {
+   "name": "@bigbrain-work/dsh-plugin-shiliu-ai",
+   "version": "0.1.1",
+   "range": ">=0.2.2-rc.1 <=0.2.2",
+   "entry": "bigbrain-work/shiliu-ai#dsh-plugin-shiliu-ai",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 362
+  },
+  {
+   "name": "dsh-plugin-llm-balance",
+   "version": "0.4.3",
+   "range": "^0.2.0-rc.2",
+   "entry": "FengHuoLinShan/dsh-plugin-llm-balance",
+   "category": "usage",
+   "rcPinned": null,
+   "weekly": 362
+  },
+  {
+   "name": "dsh-reading",
+   "version": "0.13.0",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "entry": "hulibuld/dsh-reading",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 360
+  },
+  {
+   "name": "dsh-workspace-kit",
+   "version": "0.1.14",
+   "range": "^0.2.0",
+   "entry": "ice5kysl/dsh-workspace-kit",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 360
+  },
+  {
+   "name": "dsh-nonead-prompt-recall",
+   "version": "0.8.14",
+   "range": ">=0.2.1-rc.1 <0.3.0-0",
+   "entry": "NoneadChina/dsh-nonead-prompt-recall",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 359
+  },
+  {
+   "name": "dsh-riskproof",
+   "version": "0.8.0",
+   "range": ">=0.1.0-rc.7 <0.3.0-0",
+   "entry": "onlyqzq/dsh-riskproof",
+   "category": "security",
+   "rcPinned": null,
+   "weekly": 359
+  },
+  {
+   "name": "dsh-composer-snow",
+   "version": "1.1.0",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "hell13627/dsh-composer-snow",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 356
+  },
+  {
+   "name": "dsh-action-progress",
+   "version": "1.7.0",
+   "range": ">=0.2.2-rc.5 <0.3.0-0",
+   "entry": "AXTUT/dsh-action-progress",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 354
+  },
+  {
+   "name": "dsh-artcraft-plugin-cadcraft",
+   "version": "0.2.15",
+   "range": "^0.2.1-rc.3",
+   "entry": "lznnnnn1998/dsh-artcraft#plugin-cadcraft",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 354
+  },
+  {
+   "name": "justskill-design",
+   "version": "3.4.0",
+   "range": ">=0.2.1-rc.3 <0.3.0-0",
+   "entry": "justskill-ai/justskill-design",
+   "category": "skill",
+   "rcPinned": null,
+   "weekly": 354
+  },
+  {
+   "name": "dsh-nested-followups",
+   "version": "0.2.3",
+   "range": ">=0.1.0-rc.7 <0.1.1-0 || >=0.1.1-rc.1 <0.1.2-0 || >=0.1.2-alpha.1 <0.2.0-0 || >=0.2.0-rc.2 <0.3.0-0",
+   "entry": "sluminositys/dsh-nested-followups",
+   "category": "session",
+   "rcPinned": null,
+   "weekly": 352
+  },
+  {
+   "name": "@bittersmilezzz/dsh-model-selector",
+   "version": "0.4.3",
+   "range": "^0.2.1-rc.2",
+   "entry": "bitterSmilezzz/dsh-model-selector",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 349
+  },
+  {
+   "name": "@dreanzy/dsh-space-pack",
+   "version": "0.2.1",
+   "range": ">=0.2.2-rc.1 <0.2.3-0",
+   "entry": "dreanzy/dsh-plg#dsh-space-pack",
+   "category": "workflow",
+   "rcPinned": null,
+   "weekly": 349
+  },
+  {
+   "name": "dsh-theme-holo",
+   "version": "1.0.11",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "entry": "1015677515/dsh-theme-holo",
+   "category": "theme",
+   "rcPinned": null,
+   "weekly": 349
+  },
+  {
+   "name": "dsh-jump",
+   "version": "0.3.0",
+   "range": ">=0.2.0-rc.2 <0.3.0-0",
+   "entry": "Lionad-Morotar/dsh-jump",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 348
+  },
+  {
+   "name": "dsh-review-outbox",
+   "version": "0.1.11",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "zjukop3/dsh-review-outbox",
+   "category": "workflow",
+   "rcPinned": null,
+   "weekly": 346
+  },
+  {
+   "name": "deepseek-ducktor",
+   "version": "0.2.4",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "entry": "HKUSTDial/DeepSeek-Ducktor",
+   "category": "skill",
+   "rcPinned": null,
+   "weekly": 345
+  },
+  {
+   "name": "dsh-better-notice",
+   "version": "5.3.8",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "MeruSu/dsh-better-notice",
+   "category": "notify",
+   "rcPinned": null,
+   "weekly": 345
+  },
+  {
+   "name": "dsh-jot",
+   "version": "0.2.14",
+   "range": "^0.2.0-rc.2 || ^0.2.1-alpha.1",
+   "entry": "Totoro-qaq/dsh-jot",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 344
+  },
+  {
+   "name": "openpals",
+   "version": "0.2.9",
+   "range": ">=0.2.2-0 <0.3.0-0",
+   "entry": "chishan-ai/openpals",
+   "category": "workflow",
+   "rcPinned": null,
+   "weekly": 344
+  },
+  {
+   "name": "dsh-comfyui-rp",
+   "version": "0.2.15",
+   "range": ">=0.2.0 <0.3.0-0",
+   "entry": "bmhty123/dsh-comfyui-rp",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 343
+  },
+  {
+   "name": "dsh-herta",
+   "version": "0.1.11",
+   "range": ">=0.1.7-rc.1 <0.3.0-0",
+   "entry": "HerTa-st/Herta-dsh",
+   "category": "identity",
+   "rcPinned": null,
+   "weekly": 342
+  },
+  {
+   "name": "dsh-live-terminal",
+   "version": "1.3.2",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "entry": "Lancang-hzau/dsh-live-terminal",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 341
+  },
+  {
+   "name": "dsh-md-notes",
+   "version": "0.13.0",
+   "range": ">=0.1.5-rc.2 <0.1.6",
+   "entry": "XieZongChen/dsh-md-notes",
+   "category": "memory",
+   "rcPinned": null,
+   "weekly": 339
+  },
+  {
+   "name": "dsh-codex-pet",
+   "version": "0.3.1",
+   "range": "0.1.5-rc.2",
+   "entry": "skr311/dsh-codex-pet#dsh-codex-pet",
+   "category": "fun",
+   "rcPinned": null,
+   "weekly": 338
+  },
+  {
+   "name": "dsh-plugin-deploy",
+   "version": "0.2.2",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "entry": "Octo-o-o-o/dsh-plugin-deploy",
+   "category": "dev",
+   "rcPinned": null,
+   "weekly": 338
+  },
+  {
+   "name": "dsh-agent-foreman",
+   "version": "0.5.1",
+   "range": ">=0.2.1-rc.2 <0.3.0-0 || >=0.2.2-0 <0.3.0-0",
+   "entry": "Dclef/dsh-agent-foreman",
+   "category": "workflow",
+   "rcPinned": null,
+   "weekly": 336
+  },
+  {
+   "name": "dsh-quire",
+   "version": "0.2.0",
+   "range": "^0.2.3-alpha.3",
+   "entry": "Coldwings/dsh-quire",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 335
+  },
+  {
+   "name": "dsh-amphoreus",
+   "version": "0.5.2",
+   "range": "0.2.1-rc.2 || 0.2.1-rc.3",
+   "entry": "xi-kari/dsh-amphoreus",
+   "category": "skill",
+   "rcPinned": [
+    "0.2.1-rc.2",
+    "0.2.1-rc.3"
+   ],
+   "weekly": 334
+  },
+  {
+   "name": "dsh-fast-pdf",
+   "version": "0.3.2",
+   "range": ">=0.2.0-0 <0.3.0-0",
+   "entry": "Stewart222b/dsh-fast-pdf",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 334
+  },
+  {
+   "name": "dsh-kaomoji",
+   "version": "0.3.0",
+   "range": "0.2.0-rc.2 || 0.2.1-alpha.1 || 0.2.1-alpha.2 || 0.2.1-alpha.3 || 0.2.1-alpha.4 || 0.2.1-alpha.5 || 0.2.1-rc.1 || 0.2.1-rc.2 || 0.2.1-rc.3",
+   "entry": "TianJie52009/dsh-kaomoji",
+   "category": "fun",
+   "rcPinned": [
+    "0.2.0-rc.2",
+    "0.2.1-rc.1",
+    "0.2.1-rc.2",
+    "0.2.1-rc.3"
+   ],
+   "weekly": 334
+  },
+  {
+   "name": "dsh-note-to-learn",
+   "version": "0.1.11",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "shiyan688/dsh-note-to-learn",
+   "category": "docs",
+   "rcPinned": null,
+   "weekly": 334
+  },
+  {
+   "name": "dsh-soul-seed",
+   "version": "0.20.1",
+   "range": ">=0.2.1-rc.3 <0.3.0-0",
+   "entry": "DGcoin0415/dsh-soul-seed",
+   "category": "identity",
+   "rcPinned": null,
+   "weekly": 334
+  },
+  {
+   "name": "dsh-artcraft-plugin-filmcraft",
+   "version": "0.2.15",
+   "range": "^0.2.1-rc.3",
+   "entry": "lznnnnn1998/dsh-artcraft#plugin-filmcraft",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 332
+  },
+  {
+   "name": "dsh-rws-tarot",
+   "version": "0.4.1",
+   "range": ">=0.2.2-rc.1 <0.2.3",
+   "entry": "Firefox2100/dsh-rws-tarot#tarot",
+   "category": "fun",
+   "rcPinned": null,
+   "weekly": 332
+  },
+  {
+   "name": "dsh-env-manager-plugin",
+   "version": "0.2.0",
+   "range": ">=0.2.1-rc.5 <0.3.0-0 || >=0.2.2-0 <0.3.0-0",
+   "entry": "zhiwuli0228/dsh-env-manager",
+   "category": "dev",
+   "rcPinned": null,
+   "weekly": 331
+  },
+  {
+   "name": "dsh-html-annotate",
+   "version": "0.4.0",
+   "range": ">=0.2.0-0 <0.3.0-0",
+   "entry": "czxgg0630/dsh-html-annotate",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 330
+  },
+  {
+   "name": "dsh-paste-chip",
+   "version": "0.1.28",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "entry": "zengxiaolou/dsh-paste-chip",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 330
+  },
+  {
+   "name": "dsh-persona-hub",
+   "version": "0.6.1",
+   "range": ">=0.2.2-rc.5 <0.3.0-0",
+   "entry": "xkshct198570/dsh-persona-hub",
+   "category": "identity",
+   "rcPinned": null,
+   "weekly": 330
+  },
+  {
+   "name": "dsh-artcraft-plugin-deckcraft",
+   "version": "0.2.15",
+   "range": "^0.2.1-rc.3",
+   "entry": "lznnnnn1998/dsh-artcraft#plugin-deckcraft",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 329
+  },
+  {
+   "name": "dsh-tm-guard",
+   "version": "0.2.10",
+   "range": ">=0.1.0-rc.1 <0.1.0 || >=0.1.0 <0.1.2-0 || >=0.1.2-0 <0.2.0-0 || >=0.2.0-0 <0.3.0-0",
+   "entry": "ChaoJie0/dsh-tm-guard",
+   "category": "security",
+   "rcPinned": null,
+   "weekly": 328
+  },
+  {
+   "name": "dsh-annotation",
+   "version": "0.1.11",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "entry": "zengxiaolou/dsh-annotation",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 327
+  },
+  {
+   "name": "dsh-expert-hub",
+   "version": "0.4.1",
+   "range": ">=0.2.0-rc.2 <0.2.1-0 || >=0.2.1-0 <0.3.0-0",
+   "entry": "Aliboder/dsh-expert-hub",
+   "category": "skill",
+   "rcPinned": null,
+   "weekly": 327
+  },
+  {
+   "name": "dsh-syn-config",
+   "version": "0.8.14",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "Dreamaniax/dsh-syn-config",
+   "category": "workflow",
+   "rcPinned": null,
+   "weekly": 327
+  },
+  {
+   "name": "dsh-server-ops-agent",
+   "version": "0.3.0-beta.1",
+   "range": "0.2.2-rc.5",
+   "entry": "yanaoyong/dsh-server-ops-agent",
+   "category": "remote",
+   "rcPinned": null,
+   "weekly": 326
+  },
+  {
+   "name": "dsh-artcraft-plugin-lightcraft",
+   "version": "0.2.15",
+   "range": "^0.2.1-rc.3",
+   "entry": "lznnnnn1998/dsh-artcraft#plugin-lightcraft",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 325
+  },
+  {
+   "name": "dsh-artcraft-plugin-soundcraft",
+   "version": "0.2.15",
+   "range": "^0.2.1-rc.3",
+   "entry": "lznnnnn1998/dsh-artcraft#plugin-soundcraft",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 325
+  },
+  {
+   "name": "dsh-notch",
+   "version": "0.3.8",
+   "range": ">=0.2.1-rc.1 <0.2.2",
+   "entry": "aa2246740/dsh-notch",
+   "category": "notify",
+   "rcPinned": null,
+   "weekly": 325
+  },
+  {
+   "name": "dsh-mcp-firecrawl",
+   "version": "0.3.0",
+   "range": ">=0.1.5-rc.2 <0.3.0-0",
+   "entry": "PyModel/dsh-research-plugins#dsh-mcp-firecrawl",
+   "category": "browser",
+   "rcPinned": null,
+   "weekly": 324
+  },
+  {
+   "name": "@goodjin2/dsh-acp-agent",
+   "version": "0.3.2",
+   "range": ">=0.2.1-rc.2 <0.3",
+   "entry": "goodjin/dsh-acp-agent",
+   "category": "model",
+   "rcPinned": null,
+   "weekly": 322
+  },
+  {
+   "name": "dsh-artcraft-plugin-designcraft",
+   "version": "0.2.15",
+   "range": "^0.2.1-rc.3",
+   "entry": "lznnnnn1998/dsh-artcraft#plugin-designcraft",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 322
+  },
+  {
+   "name": "dsh-service-monitor",
+   "version": "1.0.7",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "entry": "xraywu/dsh-service-monitor",
+   "category": "usage",
+   "rcPinned": null,
+   "weekly": 322
+  },
+  {
+   "name": "xander-zaozao-xiaban",
+   "version": "2.11.0",
+   "range": "^0.2.2-rc.3",
+   "entry": "gx18391303625-afk/xander-zaozao-xiaban",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 322
+  },
+  {
+   "name": "dsh-artcraft-plugin-vectorcraft",
+   "version": "0.2.15",
+   "range": "^0.2.1-rc.3",
+   "entry": "lznnnnn1998/dsh-artcraft#plugin-vectorcraft",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 321
+  },
+  {
+   "name": "dsh-live-captions",
+   "version": "1.1.1",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "flashvayne/dsh-live-captions",
+   "category": "voice",
+   "rcPinned": null,
+   "weekly": 319
+  },
+  {
+   "name": "dsh-file-explorer-kit",
+   "version": "0.3.13",
+   "range": "^0.2.0",
+   "entry": "ice5kysl/dsh-file-explorer-kit",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 318
+  },
+  {
+   "name": "dsh-hover-dict",
+   "version": "1.4.0",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "entry": "hulibuld/dsh-hover-dict",
+   "category": "usage",
+   "rcPinned": null,
+   "weekly": 318
+  },
+  {
+   "name": "dsh-mcp-context7",
+   "version": "0.3.0",
+   "range": ">=0.1.5-rc.2 <0.3.0-0",
+   "entry": "PyModel/dsh-research-plugins#dsh-mcp-context7",
+   "category": "docs",
+   "rcPinned": null,
+   "weekly": 318
+  },
+  {
+   "name": "dsh-simple-wiki-memory",
+   "version": "0.4.0",
+   "range": ">=0.1.0-rc.7 <0.2.0-0 || >=0.2.0-rc.1 <0.3.0-0",
+   "entry": "rainow/dsh-simple-wiki-memory",
+   "category": "memory",
+   "rcPinned": null,
+   "weekly": 318
+  },
+  {
+   "name": "dsh-subagent-route",
+   "version": "1.0.3",
+   "range": ">=0.2.1-rc.1 <0.3.0-0",
+   "entry": "SpaceRelay/dsh-subagent-control#subagent-route",
+   "category": "model",
+   "rcPinned": null,
+   "weekly": 318
+  },
+  {
+   "name": "dsh-post-owner",
+   "version": "1.1.1",
+   "range": ">=0.2.0-rc.0 <0.3.0-0 || 0.3.0-rc.1",
+   "entry": "1Lany2a/dsh-post-owner#dsh-domain-bridge",
+   "category": "session",
+   "rcPinned": null,
+   "weekly": 317
+  },
+  {
+   "name": "@aryacode/dsh-plugin-arya-computer-use",
+   "version": "1.0.18",
+   "range": ">=0.2.1-rc.3 <0.3.0-0",
+   "entry": "KonnectSuite/dsh-arya-computer-use",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 316
+  },
+  {
+   "name": "dsh-artcraft-plugin-effectcraft",
+   "version": "0.2.15",
+   "range": "^0.2.1-rc.3",
+   "entry": "lznnnnn1998/dsh-artcraft#plugin-effectcraft",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 316
+  },
+  {
+   "name": "mont-forge-pipeline",
+   "version": "0.6.1",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "royrao2007/mont-forge-pipeline",
+   "category": "workflow",
+   "rcPinned": null,
+   "weekly": 316
+  },
+  {
+   "name": "dsh-better-setting-page",
+   "version": "0.1.10",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "MeruSu/dsh-better-setting-page",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 315
+  },
+  {
+   "name": "dsh-token-gauge",
+   "version": "1.1.1",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "entry": "liumiaozhi/dsh-token-gauge",
+   "category": "usage",
+   "rcPinned": null,
+   "weekly": 314
+  },
+  {
+   "name": "dsh-billing-badge",
+   "version": "0.1.4",
+   "range": "^0.2.0-0",
+   "entry": "devacc8/dsh-billing-badge",
+   "category": "usage",
+   "rcPinned": null,
+   "weekly": 312
+  },
+  {
+   "name": "dsh-prompt-easymanager",
+   "version": "0.3.9",
+   "range": ">=0.1.7-rc.2 <0.2.0-0 || >=0.2.0-rc.1 <0.2.1-0 || >=0.2.1-alpha.1 <0.3.0-0",
+   "entry": "XialerMoies/dsh-prompt-easymanager",
+   "category": "session",
+   "rcPinned": null,
+   "weekly": 312
+  },
+  {
+   "name": "pmp-dsh-tavern",
+   "version": "3.0.5",
+   "range": ">=0.2.1-rc.2 <0.2.2-0",
+   "entry": "Player-MINEPIG/dsh-tavern",
+   "category": "fun",
+   "rcPinned": null,
+   "weekly": 312
+  },
+  {
+   "name": "@alb233/dsh-error-monitor",
+   "version": "1.7.0",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "alb233/dsh-error-monitor",
+   "category": "session",
+   "rcPinned": null,
+   "weekly": 311
+  },
+  {
+   "name": "dsh-memory-shield",
+   "version": "0.1.16",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "entry": "Sacredbluedragon/dsh-memory-shield#dsh-memory-shield",
+   "category": "memory",
+   "rcPinned": null,
+   "weekly": 311
+  },
+  {
+   "name": "dsh-artcraft-plugin-photocraft",
+   "version": "0.2.15",
+   "range": "^0.2.1-rc.3",
+   "entry": "lznnnnn1998/dsh-artcraft#plugin-photocraft",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 310
+  },
+  {
+   "name": "dsh-inline-link-preview",
+   "version": "0.7.4",
+   "range": ">=0.2.2-rc.5 <0.2.4-0",
+   "entry": "mark-qtech/dsh-inline-link-preview",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 310
+  },
+  {
+   "name": "dsh-brain-viewer",
+   "version": "0.4.0",
+   "range": ">=0.2.0-rc.2 <0.3.0-0",
+   "entry": "vamyane/dsh-brain-viewer",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 309
+  },
+  {
+   "name": "dsh-wsl-expose",
+   "version": "1.8.0",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "jack-ranbo/dsh-wsl-expose",
+   "category": "wsl",
+   "rcPinned": null,
+   "weekly": 309
+  },
+  {
+   "name": "dsh-file-context-menu",
+   "version": "0.4.0",
+   "range": "^0.2.1-rc.1",
+   "entry": "Dusty-Dustin55/dsh-file-context-menu",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 308
+  },
+  {
+   "name": "dsh-smart-selection-translate",
+   "version": "0.1.2",
+   "range": "^0.2.0-rc.1",
+   "entry": "Sunshine334419520/smart-selection-translate",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 307
+  },
+  {
+   "name": "dsh-cache-helper",
+   "version": "0.3.3",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "entry": "ghang/dsh-cache-helper",
+   "category": "usage",
+   "rcPinned": null,
+   "weekly": 305
+  },
+  {
+   "name": "dsh-opencode-go-router",
+   "version": "0.7.1",
+   "range": ">=0.2.1-rc.5 <0.3.0-0",
+   "entry": "TLEWA/dsh-opencode-go-router",
+   "category": "model",
+   "rcPinned": null,
+   "weekly": 305
+  },
+  {
+   "name": "dsh-session-link",
+   "version": "0.2.5",
+   "range": "^0.1.7-rc.1 || ^0.2.0-rc.2",
+   "entry": "PwnKY/dsh-session-link",
+   "category": "session",
+   "rcPinned": null,
+   "weekly": 304
+  },
+  {
+   "name": "dsh-crabtodo",
+   "version": "0.2.5",
+   "range": "0.1.7-rc.1 || 0.1.7-rc.2 || 0.2.0-rc.1 || 0.2.0-rc.2 || 0.2.1-rc.1 || 0.2.1-rc.2",
+   "entry": "yixing233/dsh-crabtodo",
+   "category": "workflow",
+   "rcPinned": [
+    "0.1.7-rc.1",
+    "0.1.7-rc.2",
+    "0.2.0-rc.1",
+    "0.2.0-rc.2",
+    "0.2.1-rc.1",
+    "0.2.1-rc.2"
+   ],
+   "weekly": 303
+  },
+  {
+   "name": "dsh-deepseek-chat-panel",
+   "version": "0.2.0",
+   "range": ">=0.2.1-rc.1 <0.2.2-0 || >=0.2.2-rc.1 <0.2.3-0",
+   "entry": "KokoTa/dsh-deepseek-chat-panel",
+   "category": "browser",
+   "rcPinned": null,
+   "weekly": 303
+  },
+  {
+   "name": "dsh-session-md-export",
+   "version": "0.1.0",
+   "range": ">=0.2.1-rc.3 <0.3.0-0",
+   "entry": "yunfong/dsh-session-md-export",
+   "category": "session",
+   "rcPinned": null,
+   "weekly": 303
+  },
+  {
+   "name": "dsh-thanks-carl",
+   "version": "0.3.0",
+   "range": ">=0.2.1-0 <0.3.0-0",
+   "entry": "gongfpp/dsh-thanks-carl",
+   "category": "fun",
+   "rcPinned": null,
+   "weekly": 303
+  },
+  {
+   "name": "gord-dsh-worktree",
+   "version": "0.6.1",
+   "range": "^0.1.5-rc.1 || ^0.1.6-0 || ^0.1.7-0 || ^0.2.0-0 || ^0.2.1-0 || ^0.2.2-0",
+   "entry": "nightosong/gord-dsh-worktree",
+   "category": "git",
+   "rcPinned": null,
+   "weekly": 303
+  },
+  {
+   "name": "dsh-better-choice",
+   "version": "1.2.3",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "entry": "TLEWA/dsh-better-choice",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 302
+  },
+  {
+   "name": "dsh-depth-tool-gate",
+   "version": "0.20.0",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "DDL095/dsh-depth-tool-gate",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 301
+  },
+  {
+   "name": "pstack-dsh",
+   "version": "0.2.5",
+   "range": ">=0.2.1-rc.1 <0.2.2",
+   "entry": "aa2246740/pstack-dsh",
+   "category": "workflow",
+   "rcPinned": null,
+   "weekly": 300
+  },
+  {
+   "name": "@longbowzz/dsh-codegraph",
+   "version": "0.4.0",
+   "range": ">=0.2.0-0 <0.3.0-0",
+   "entry": "longbowzz/CodeGraph",
+   "category": "docs",
+   "rcPinned": null,
+   "weekly": 298
+  },
+  {
+   "name": "dsh-session-view",
+   "version": "0.12.39",
+   "range": ">=0.2.1-rc.1 <0.3.0-0",
+   "entry": "lidongbei/dsh-session-view",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 298
+  },
+  {
+   "name": "dsh-artcraft-plugin-wordcraft",
+   "version": "0.2.15",
+   "range": "^0.2.1-rc.3",
+   "entry": "lznnnnn1998/dsh-artcraft#plugin-wordcraft",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 297
+  },
+  {
+   "name": "dsh-roam-planner",
+   "version": "0.2.3",
+   "range": "^0.2.1-rc.2",
+   "entry": "AntonyLang/dsh-roam-planner",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 295
+  },
+  {
+   "name": "dsh-web-search-yuanbao",
+   "version": "0.2.2-rc.5",
+   "range": ">=0.2.1-rc.2 <=0.2.2-rc.5 || 0.2.2",
+   "entry": "WalterYOO/dsh-web-search-yuanbao",
+   "category": "browser",
+   "rcPinned": null,
+   "weekly": 294
+  },
+  {
+   "name": "dsh-gitlab-dap",
+   "version": "0.1.4",
+   "range": ">=0.2.2-rc.3 <=0.2.2-rc.5",
+   "entry": "jihulab-com/dsh-gitlab-dap",
+   "category": "git",
+   "rcPinned": null,
+   "weekly": 293
+  },
+  {
+   "name": "dsh-messaging-gateway",
+   "version": "0.2.5",
+   "range": ">=0.2.1-rc.1 <0.2.2",
+   "entry": "aa2246740/dsh-gateway",
+   "category": "notify",
+   "rcPinned": null,
+   "weekly": 293
+  },
+  {
+   "name": "dsh-session-rail",
+   "version": "0.1.16",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "entry": "zengxiaolou/dsh-session-rail",
+   "category": "session",
+   "rcPinned": null,
+   "weekly": 293
+  },
+  {
+   "name": "@apolenkov/dsh-provider-proxy",
+   "version": "0.3.0",
+   "range": "^0.2.1-rc.2",
+   "entry": "apolenkov/dsh-provider-proxy",
+   "category": "model",
+   "rcPinned": null,
+   "weekly": 292
+  },
+  {
+   "name": "dsh-plugin-onenote",
+   "version": "0.2.4",
+   "range": ">=0.2.0-rc.1 <0.2.1-0 || >=0.2.1-0 <0.3.0-0",
+   "entry": "hestudio-community/dsh-plugin-onenote",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 289
+  },
+  {
+   "name": "dsh-umbrella-theme",
+   "version": "1.0.2",
+   "range": ">=0.2.1-rc.1 <0.3.0-0",
+   "entry": "CloudSen/dsh-umbrella-theme",
+   "category": "theme",
+   "rcPinned": null,
+   "weekly": 289
+  },
+  {
+   "name": "dsh-tri-model",
+   "version": "1.0.6",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "entry": "starry-sky-blip/dsh-tri-model",
+   "category": "model",
+   "rcPinned": null,
+   "weekly": 288
+  },
+  {
+   "name": "@bangbang-03/dsh-memory",
+   "version": "0.10.0",
+   "range": ">=0.2.0-rc.2 <0.3.0-0",
+   "entry": "BangBang-03/dsh-memory",
+   "category": "memory",
+   "rcPinned": null,
+   "weekly": 287
+  },
+  {
+   "name": "@2019wakeup/dsh-reader",
+   "version": "0.16.6",
+   "range": ">=0.2.2-rc.5 <0.3.0-0",
+   "entry": "2019wakeup/dsh-reader#dsh-reader",
+   "category": "docs",
+   "rcPinned": null,
+   "weekly": 286
+  },
+  {
+   "name": "@sorooy/dsh-read-aloud",
+   "version": "0.5.1",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "sorooy/dsh-read-aloud",
+   "category": "voice",
+   "rcPinned": null,
+   "weekly": 285
+  },
+  {
+   "name": "dsh-plugin-opencode-usage",
+   "version": "0.1.3",
+   "range": ">=0.1.5-rc.1 <0.2.0-0 || >=0.2.0-rc.2 <0.2.1-0 || >=0.2.1-rc.1 <0.2.2-0",
+   "entry": "jiekesu967/dsh-plugin-opencode-usage",
+   "category": "usage",
+   "rcPinned": null,
+   "weekly": 285
+  },
+  {
+   "name": "dsh-video-clip",
+   "version": "0.1.1",
+   "range": ">=0.2.0-rc.2 <0.3.0-0",
+   "entry": "jhao0413/dsh-video-clip",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 285
+  },
+  {
+   "name": "dsh-artcraft-plugin-texturecraft",
+   "version": "0.2.15",
+   "range": "^0.2.1-rc.3",
+   "entry": "lznnnnn1998/dsh-artcraft#plugin-texturecraft",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 283
+  },
+  {
+   "name": "dsh-xiaoqi-pet",
+   "version": "1.5.4",
+   "range": ">=0.2.1-rc.1 <0.3.0-0",
+   "entry": "white-source/dsh-xiaoqi-pet",
+   "category": "fun",
+   "rcPinned": null,
+   "weekly": 283
+  },
+  {
+   "name": "dsh-api-free-image",
+   "version": "1.1.3",
+   "range": ">=0.2.1-rc.5 <0.3.0-0",
+   "entry": "APFSDS-Dog/dsh-api-free-image",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 282
+  },
+  {
+   "name": "dsh-attune",
+   "version": "0.5.0",
+   "range": ">=0.2.1-rc.1 <0.3.0-0",
+   "entry": "shiyan688/dsh-attune",
+   "category": "memory",
+   "rcPinned": null,
+   "weekly": 281
+  },
+  {
+   "name": "dsh-deepseek-theme-studio",
+   "version": "0.3.2",
+   "range": ">=0.2.3-0 <0.3.0-0",
+   "entry": "tuibe/dsh-deepseek-theme-studio",
+   "category": "theme",
+   "rcPinned": null,
+   "weekly": 281
+  },
+  {
+   "name": "dsh-annotate-browser",
+   "version": "0.2.8",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "entry": "zengxiaolou/dsh-annotate-browser",
+   "category": "browser",
+   "rcPinned": null,
+   "weekly": 280
+  },
+  {
+   "name": "dsh-bilingual",
+   "version": "0.1.3",
+   "range": ">=0.2.1-rc.1 <0.3.0-0",
+   "entry": "逐段翻译 · dsh-bilingual",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 280
+  },
+  {
+   "name": "dsh-glass-weather",
+   "version": "0.3.0",
+   "range": "^0.2.0-rc.2",
+   "entry": "w-j-y-wjy/dsh-glass-weather",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 280
+  },
+  {
+   "name": "dsh-icon-theme",
+   "version": "0.3.0",
+   "range": "0.2.1-rc.5 || 0.2.2-alpha.3",
+   "entry": "yzke/dsh-icon-theme",
+   "category": "theme",
+   "rcPinned": null,
+   "weekly": 278
+  },
+  {
+   "name": "dsh-bili-wallpaper",
+   "version": "0.3.4",
+   "range": "^0.2.0-rc.1",
+   "entry": "st21a1/dsh-bili-wallpaper",
+   "category": "theme",
+   "rcPinned": null,
+   "weekly": 277
+  },
+  {
+   "name": "dsh-billing-bar",
+   "version": "0.1.3",
+   "range": ">=0.2.0-rc.1 <0.2.2 || >=0.2.2-rc.1 <0.3.0-0",
+   "entry": "Daaaaxianer/dsh-billing-bar",
+   "category": "usage",
+   "rcPinned": null,
+   "weekly": 277
+  },
+  {
+   "name": "dsh-doc-router",
+   "version": "0.6.3",
+   "range": ">=0.2.0-rc.1 <0.3.0-0 || >=0.2.1-rc.1 <0.3.0-0",
+   "entry": "Dantwz7/dsh-doc-router",
+   "category": "docs",
+   "rcPinned": null,
+   "weekly": 277
+  },
+  {
+   "name": "dsh-drag-graft",
+   "version": "2.2.1",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "entry": "yoyococo1234/dsh-drag-graft",
+   "category": "session",
+   "rcPinned": null,
+   "weekly": 277
+  },
+  {
+   "name": "dsh-watch-phone",
+   "version": "0.1.9",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "entry": "CC2027MK2/dsh-watch-phone",
+   "category": "voice",
+   "rcPinned": null,
+   "weekly": 277
+  },
+  {
+   "name": "dsh-input-assistant",
+   "version": "0.1.5",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "entry": "Somnus678/dsh-input-assistant",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 276
+  },
+  {
+   "name": "tdsh-emoji",
+   "version": "0.3.0",
+   "range": "0.2.0-rc.2 || 0.2.1-alpha.1 || 0.2.1-alpha.2 || 0.2.1-alpha.3 || 0.2.1-alpha.4 || 0.2.1-alpha.5 || 0.2.1-rc.1 || 0.2.1-rc.2 || 0.2.1-rc.3",
+   "entry": "TianJie52009/Tdsh-emoji",
+   "category": "fun",
+   "rcPinned": [
+    "0.2.0-rc.2",
+    "0.2.1-rc.1",
+    "0.2.1-rc.2",
+    "0.2.1-rc.3"
+   ],
+   "weekly": 276
+  },
+  {
+   "name": "dsh-better-classifier",
+   "version": "0.2.2",
+   "range": "0.2.2-rc.2",
+   "entry": "MakerFlyFly/DSH-better-classifier",
+   "category": "session",
+   "rcPinned": null,
+   "weekly": 274
+  },
+  {
+   "name": "dsh-llm-pool",
+   "version": "0.2.0",
+   "range": ">=0.2.1-0 <0.3.0-0",
+   "entry": "lyingloong/dsh-llm-pool",
+   "category": "model",
+   "rcPinned": null,
+   "weekly": 274
+  },
+  {
+   "name": "dsh-compact-saviour",
+   "version": "0.2.9",
+   "range": ">=0.2.1-rc.1 <0.2.2",
+   "entry": "aa2246740/dsh-compact-saviour",
+   "category": "session",
+   "rcPinned": null,
+   "weekly": 273
+  },
+  {
+   "name": "dsh-projectless-session",
+   "version": "0.7.0",
+   "range": ">=0.2.0-rc.2 <0.3.0-0",
+   "entry": "jarvisluk/dsh-projectless-session",
+   "category": "session",
+   "rcPinned": null,
+   "weekly": 273
+  },
+  {
+   "name": "dsh-s1",
+   "version": "0.2.1",
+   "range": ">=0.1.0-rc.6 <0.3.0-0",
+   "entry": "superagents-lab/dsh-s1",
+   "category": "browser",
+   "rcPinned": null,
+   "weekly": 273
+  },
+  {
+   "name": "dsh-session-notifier",
+   "version": "1.0.3",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "entry": "CoCoCoDeDeDe/dsh-session-notifier",
+   "category": "notify",
+   "rcPinned": null,
+   "weekly": 273
+  },
+  {
+   "name": "dsh-token-viz",
+   "version": "1.1.3",
+   "range": ">=0.2.2-rc.5 <0.3.0-0 || 0.3.0-rc.2",
+   "entry": "SPLBridge/dsh-token-viz",
+   "category": "usage",
+   "rcPinned": null,
+   "weekly": 272
+  },
+  {
+   "name": "dsh-plugin-ui-zoom",
+   "version": "0.1.2",
+   "range": ">=0.2.0-rc.2 <0.3.0-0",
+   "entry": "1700563146/dsh-plugin-ui-zoom",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 271
+  },
+  {
+   "name": "dsh-plugin-wechat-dingtalk-bridge",
+   "version": "0.1.6",
+   "range": ">=0.2.1-rc.3 <0.3.0-0",
+   "entry": "gcggcg/dsh-plugin-wechat-dingtalk",
+   "category": "notify",
+   "rcPinned": null,
+   "weekly": 271
+  },
+  {
+   "name": "dsh-claude-code-delegate",
+   "version": "1.2.0",
+   "range": ">=0.2.1 <0.3.0-0",
+   "entry": "lidaqi001/dsh-claude-code-delegate",
+   "category": "workflow",
+   "rcPinned": null,
+   "weekly": 270
+  },
+  {
+   "name": "dsh-github-link",
+   "version": "0.4.6",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "entry": "zengxiaolou/dsh-github-link",
+   "category": "git",
+   "rcPinned": null,
+   "weekly": 270
+  },
+  {
+   "name": "dsh-achievement-helper",
+   "version": "0.2.2",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "entry": "ghang/dsh-achievement-helper",
+   "category": "fun",
+   "rcPinned": null,
+   "weekly": 268
+  },
+  {
+   "name": "dsh-command-context",
+   "version": "0.4.6",
+   "range": ">=0.2.1-rc.5 <0.3.0-0",
+   "entry": "Lovenndme/dsh-command-context",
+   "category": "usage",
+   "rcPinned": null,
+   "weekly": 268
+  },
+  {
+   "name": "@zyfgood/dsh-whale-girl",
+   "version": "0.3.0",
+   "range": ">=0.2.0-rc.2 <0.3.0-0",
+   "entry": "zyfgood/dsh-whale-girl",
+   "category": "fun",
+   "rcPinned": null,
+   "weekly": 267
+  },
+  {
+   "name": "dsh-pretty-cool",
+   "version": "1.4.15",
+   "range": "0.2.1-rc.2",
+   "entry": "taotao7/dsh-pretty-cool",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 267
+  },
+  {
+   "name": "yuezhiye-dsh-closet",
+   "version": "0.1.8",
+   "range": ">=0.2.0-0 <0.3.0-0 || >=0.2.1-0 <0.3.0-0 || >=0.2.2-0 <0.3.0-0 || >=0.2.3-0 <0.3.0-0 || >=0.2.4-0 <0.3.0-0 || >=0.2.5-0 <0.3.0-0 || >=0.2.6-0 <0.3.0-0 || >=0.2.7-0 <0.3.0-0 || >=0.2.8-0 <0.3.0-0 || >=0.2.9-0 <0.3.0-0",
+   "entry": "yuezhiye/dsh-closet",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 267
+  },
+  {
+   "name": "dsh-domain-proxy",
+   "version": "0.1.2",
+   "range": "0.2.1-rc.3 || 0.2.1-rc.5",
+   "entry": "heywalter/dsh-domain-proxy",
+   "category": "model",
+   "rcPinned": [
+    "0.2.1-rc.3",
+    "0.2.1-rc.5"
+   ],
+   "weekly": 266
+  },
+  {
+   "name": "dsh-device-mirror",
+   "version": "0.4.5",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "entry": "zengxiaolou/dsh-device-mirror",
+   "category": "dev",
+   "rcPinned": null,
+   "weekly": 265
+  },
+  {
+   "name": "dsh-better",
+   "version": "0.5.5",
+   "range": "0.1.2-rc.1",
+   "entry": "wackyju2-beep/dsh-better",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 264
+  },
+  {
+   "name": "dsh-workspace-optimize",
+   "version": "0.2.2",
+   "range": ">=0.2.0 <0.3.0-0",
+   "entry": "akilonewbility/dsh-workspace-optimize",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 264
+  },
+  {
+   "name": "dsh-jev-progress",
+   "version": "0.5.5",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "entry": "Han-1413141/dsh-jev-thinkout",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 263
+  },
+  {
+   "name": "dsh-artcraft-plugin-figcraft",
+   "version": "0.2.15",
+   "range": "^0.2.1-rc.3",
+   "entry": "lznnnnn1998/dsh-artcraft#plugin-figcraft",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 262
+  },
+  {
+   "name": "dsh-model-show",
+   "version": "1.1.0",
+   "range": ">=0.2.2-rc.1 <0.2.3-0",
+   "entry": "ken95573/dsh-model-show",
+   "category": "model",
+   "rcPinned": null,
+   "weekly": 262
+  },
+  {
+   "name": "dsh-tokeneconomizer",
+   "version": "0.1.0",
+   "range": "^0.2.1-rc.2",
+   "entry": "lksa09871234/dsh-tokeneconomizer",
+   "category": "usage",
+   "rcPinned": null,
+   "weekly": 261
+  },
+  {
+   "name": "dsh-dragndrop-attachments",
+   "version": "1.3.2",
+   "range": ">=0.2.0-rc.2 <0.2.2",
+   "entry": "aa2246740/dsh-dragndrop-attachments",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 260
+  },
+  {
+   "name": "dsh-workflow-orchestrator",
+   "version": "0.4.0",
+   "range": ">=0.2.2-rc.3 <0.3.0-0",
+   "entry": "czyt1988/dsh-workflow-orchestrator",
+   "category": "workflow",
+   "rcPinned": null,
+   "weekly": 260
+  },
+  {
+   "name": "dsh-qixin-insight-mcp-oauth",
+   "version": "1.1.1",
+   "range": ">=0.1.1-rc.2 <0.3.0-0",
+   "entry": "qixin-ai-data/dsh-qixin-insight-mcp-oauth",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 258
+  },
+  {
+   "name": "@cccuuuhhh/dsh-skill-groups",
+   "version": "0.1.7",
+   "range": ">=0.2.0-rc.2 <0.3.0-0",
+   "entry": "cccuuuhhh/dsh-skill-groups",
+   "category": "skill",
+   "rcPinned": null,
+   "weekly": 257
+  },
+  {
+   "name": "dsh-memj",
+   "version": "0.1.5",
+   "range": ">=0.1.5-rc.2 <0.1.6-0 || >=0.1.6-0 <0.1.7-0 || >=0.1.7-0 <0.2.0-0 || >=0.2.0-0 <0.2.1-0 || >=0.2.1-0 <0.3.0-0",
+   "entry": "jojoman2024/dsh-memj",
+   "category": "memory",
+   "rcPinned": null,
+   "weekly": 257
+  },
+  {
+   "name": "dsh-stock-panel",
+   "version": "0.2.0",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "paulwang123/dsh-stock-panel",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 257
+  },
+  {
+   "name": "dsh-ark-stronghold",
+   "version": "0.1.2",
+   "range": "^0.2.0-rc.2",
+   "entry": "HarcoChen/dsh-ArkStronghold",
+   "category": "fun",
+   "rcPinned": null,
+   "weekly": 256
+  },
+  {
+   "name": "dsh-model-groups",
+   "version": "0.3.11",
+   "range": "0.2.2-rc.1",
+   "entry": "betsunninda9-lgtm/dsh-model-groups",
+   "category": "model",
+   "rcPinned": null,
+   "weekly": 256
+  },
+  {
+   "name": "dsh-pajama-whale",
+   "version": "0.3.6",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "entry": "lubenkov/dsh-pajama-whale",
+   "category": "fun",
+   "rcPinned": null,
+   "weekly": 256
+  },
+  {
+   "name": "dsh-self-review",
+   "version": "0.4.2",
+   "range": "=0.2.1-rc.2",
+   "entry": "XiaoOu2024/dsh-self-review",
+   "category": "usage",
+   "rcPinned": null,
+   "weekly": 256
+  },
+  {
+   "name": "@aspen138/dsh-btw",
+   "version": "0.5.1",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "entry": "yhm138/dsh-btw",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 255
+  },
+  {
+   "name": "dsh-dumate-provider",
+   "version": "1.7.0",
+   "range": ">=0.1.7-rc.1 <0.2.0-0 || >=0.2.0-rc.1 <0.2.1-0 || >=0.2.1-rc.1 <0.2.2-0 || >=0.2.2-alpha.1 <0.2.3-0",
+   "entry": "JieZhiF/dsh-dumate-provider",
+   "category": "model",
+   "rcPinned": null,
+   "weekly": 255
+  },
+  {
+   "name": "dsh-qwenwork-connector",
+   "version": "0.2.1",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "entry": "REALOIYO/dsh-qwenwork-connector",
+   "category": "model",
+   "rcPinned": null,
+   "weekly": 254
+  },
+  {
+   "name": "deepclean-mydisk",
+   "version": "0.14.6",
+   "range": ">=0.2.1-rc.5 <0.3.0-0 || >=0.2.2-rc.1 <0.3.0-0",
+   "entry": "huangxiaoliang/deepclean-mydisk-plugin",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 253
+  },
+  {
+   "name": "dsh-notice-center",
+   "version": "1.4.2",
+   "range": ">=0.1.7-rc.2 <0.2.0-0",
+   "entry": "SCP-QQ/dsh-notice-center",
+   "category": "notify",
+   "rcPinned": null,
+   "weekly": 253
+  },
+  {
+   "name": "@zyfgood/dsh-mobile",
+   "version": "0.2.0",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "entry": "zyfgood/dsh-mobile",
+   "category": "remote",
+   "rcPinned": null,
+   "weekly": 252
+  },
+  {
+   "name": "dsh-theme-neo-brutalist",
+   "version": "0.1.0",
+   "range": ">=0.2.1-rc.1 <0.3.0-0",
+   "entry": "Jimxinfang/dsh-theme-neo-brutalist",
+   "category": "theme",
+   "rcPinned": null,
+   "weekly": 252
+  },
+  {
+   "name": "@codewei823/dsh-model-picker-2level",
+   "version": "0.2.0",
+   "range": "^0.2.1-rc.3",
+   "entry": "weiYe-exployer/dsh-model-picker-2level",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 251
+  },
+  {
+   "name": "@dshj/dsh-oauth",
+   "version": "0.1.2",
+   "range": "^0.2.3-alpha.2",
+   "entry": "DSHJJJ/dsh-oauth",
+   "category": "identity",
+   "rcPinned": null,
+   "weekly": 251
+  },
+  {
+   "name": "dsh-cookbook",
+   "version": "1.0.2",
+   "range": "^0.2.1-rc.3",
+   "entry": "sansff88-ops/dsh-cookbook",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 251
+  },
+  {
+   "name": "dsh-opencode-xdbridge",
+   "version": "0.1.0",
+   "range": ">=0.1.1-rc.1 <0.2.0",
+   "entry": "XDTrees/dsh-opencode-xdbridge",
+   "category": "model",
+   "rcPinned": null,
+   "weekly": 251
+  },
+  {
+   "name": "@goodjin2/dsh-superpowers",
+   "version": "0.3.1",
+   "range": ">=0.2.0-rc.2 <0.3",
+   "entry": "goodjin/dsh-superpowers",
+   "category": "skill",
+   "rcPinned": null,
+   "weekly": 250
+  },
+  {
+   "name": "dsh-skill-prompt-injector",
+   "version": "0.2.0",
+   "range": ">=0.2.1-rc.3 <0.2.2",
+   "entry": "Larliers/dsh-skill-prompt-injector",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 249
+  },
+  {
+   "name": "dsh-ambient-gallery",
+   "version": "1.0.0",
+   "range": ">=0.2.0-rc.2 <0.3.0-0",
+   "entry": "onlyinliu/dsh-ambient-gallery",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 248
+  },
+  {
+   "name": "dsh-hero-theme",
+   "version": "0.2.16",
+   "range": "^0.2.2-rc.1",
+   "entry": "Lhy723/dsh-hero-theme",
+   "category": "theme",
+   "rcPinned": null,
+   "weekly": 248
+  },
+  {
+   "name": "@tyr1105/dsh-buddy",
+   "version": "0.4.2",
+   "range": ">=0.2.1-rc.5 <0.3.0-0",
+   "entry": "tyr1105/dsh-buddy#dsh-buddy",
+   "category": "agi",
+   "rcPinned": null,
+   "weekly": 247
+  },
+  {
+   "name": "dsh-human-wait",
+   "version": "0.2.6",
+   "range": ">=0.2.1-rc.1 <0.3.0-0",
+   "entry": "SpaceRelay/dsh-subagent-control#human-wait",
+   "category": "dev",
+   "rcPinned": null,
+   "weekly": 247
+  },
+  {
+   "name": "focus-guard",
+   "version": "3.5.5",
+   "range": ">=0.1.0-rc.1 <0.2.0-0 || >=0.2.0-rc.1 <0.3.0-0",
+   "entry": "irisblackwood/focus-guard#core",
+   "category": "security",
+   "rcPinned": null,
+   "weekly": 247
+  },
+  {
+   "name": "dsh-plugin-sticky-wall",
+   "version": "1.8.0",
+   "range": ">=0.2.1-rc.4 <0.3.0-0",
+   "entry": "zmengle/dsh-plugin-sticky-wall",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 246
+  },
+  {
+   "name": "dsh-novel-shelf",
+   "version": "0.4.3",
+   "range": ">=0.2.0-0 <0.3.0-0 || >=0.2.1-0 <0.3.0-0",
+   "entry": "good-saltfish/dsh-novel-shelf",
+   "category": "fun",
+   "rcPinned": null,
+   "weekly": 245
+  },
+  {
+   "name": "dsh-matlab-workbench",
+   "version": "0.1.0-beta.2",
+   "range": "0.2.1-rc.2 || 0.2.1-rc.3",
+   "entry": "lemonxiny55/dsh-matlab-workbench",
+   "category": "dev",
+   "rcPinned": [
+    "0.2.1-rc.2",
+    "0.2.1-rc.3"
+   ],
+   "weekly": 244
+  },
+  {
+   "name": "dsh-plugin-starlight-protocol",
+   "version": "1.0.3",
+   "range": ">=0.2.1-rc.3 <0.3.0-0",
+   "entry": "milkly909-code/dsh-plugin-starlight-protocol",
+   "category": "theme",
+   "rcPinned": null,
+   "weekly": 244
+  },
+  {
+   "name": "dsh-theme-stripe-style",
+   "version": "0.1.0",
+   "range": ">=0.2.1-rc.1 <0.3.0-0",
+   "entry": "Jimxinfang/dsh-theme-stripe-style",
+   "category": "theme",
+   "rcPinned": null,
+   "weekly": 244
+  },
+  {
+   "name": "dsh-quota-card",
+   "version": "0.3.0",
+   "range": ">=0.2.2-0 <0.3.0-0",
+   "entry": "bangyu888-cmd/dsh-quota-card",
+   "category": "usage",
+   "rcPinned": null,
+   "weekly": 243
+  },
+  {
+   "name": "dsh-workspace-gate",
+   "version": "0.1.1",
+   "range": "^0.2.1-rc.2",
+   "entry": "M1r0er/dsh-workspace-gate",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 243
+  },
+  {
+   "name": "dsh-auto-click",
+   "version": "0.1.4",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "entry": "Analoty/dsh-auto-click",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 242
+  },
+  {
+   "name": "dsh-bug-gps",
+   "version": "1.0.0",
+   "range": "0.2.1-rc.5",
+   "entry": "lijiaqi-AI-Product-Manager/dsh-bug-gps",
+   "category": "browser",
+   "rcPinned": null,
+   "weekly": 242
+  },
+  {
+   "name": "dsh-recycle-bin",
+   "version": "1.4.1",
+   "range": "0.2.0-rc.1 || 0.2.0-rc.2 || 0.2.1-rc.1 || 0.2.1-rc.2",
+   "entry": "WangLemna/dsh-recycle-bin",
+   "category": "session",
+   "rcPinned": [
+    "0.2.0-rc.1",
+    "0.2.0-rc.2",
+    "0.2.1-rc.1",
+    "0.2.1-rc.2"
+   ],
+   "weekly": 242
+  },
+  {
+   "name": "@thebtf/dsh-cliproxyapi-provider",
+   "version": "0.5.6",
+   "range": ">=0.2.2-rc.3 <0.2.3-0 || >=0.2.3-alpha.2 <0.2.4-0",
+   "entry": "thebtf/dsh-cliproxyapi-provider",
+   "category": "model",
+   "rcPinned": null,
+   "weekly": 241
+  },
+  {
+   "name": "dsh-cua-drive",
+   "version": "0.2.2",
+   "range": ">=0.2.1-rc.1 <0.2.2",
+   "entry": "aa2246740/dsh-cuadrive-mac",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 241
+  },
+  {
+   "name": "dsh-plugin-update-checker",
+   "version": "0.1.8",
+   "range": ">=0.2.0-0 <0.3.0-0",
+   "entry": "windrover/dsh-plugin-update-checker",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 241
+  },
+  {
+   "name": "ultra-documents",
+   "version": "0.2.0",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "entry": "Libraqg/ultra-documents",
+   "category": "docs",
+   "rcPinned": null,
+   "weekly": 240
+  },
+  {
+   "name": "dsh-ask-first",
+   "version": "1.0.1",
+   "range": ">=0.1.7-rc.1 <0.2.0 || >=0.2.0-rc.1 <0.2.1 || >=0.2.1-rc.1 <0.2.2 || >=0.2.2-alpha.1 <0.3.0-0",
+   "entry": "BAIYE0303/dsh-ask-first",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 239
+  },
+  {
+   "name": "dsh-plugin-goal-map",
+   "version": "0.2.0-beta.2",
+   "range": "0.2.0-rc.2 || 0.2.1-rc.2",
+   "entry": "sensen-jo/dsh-plugin-goal-map",
+   "category": "session",
+   "rcPinned": [
+    "0.2.0-rc.2",
+    "0.2.1-rc.2"
+   ],
+   "weekly": 239
+  },
+  {
+   "name": "@adenxie/dsh-vercel",
+   "version": "0.4.1",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "entry": "AdenXie/dsh-vercel",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 238
+  },
+  {
+   "name": "dsh-settings-drag",
+   "version": "0.4.0",
+   "range": ">=0.2.0-rc.2 <0.3.0-0",
+   "entry": "yangzhenyu0817/dsh-settings-drag",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 238
+  },
+  {
+   "name": "dsh-visual-interactive-engine",
+   "version": "0.32.0",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "entry": "alccs/dsh-visual-intelligence-engine",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 238
+  },
+  {
+   "name": "@zengevent/dsh-effort-dial",
+   "version": "0.8.2",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "entry": "zengxiaolou/dsh-effort-dial",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 237
+  },
+  {
+   "name": "dsh-airpod-control",
+   "version": "0.3.0",
+   "range": ">=0.2.1-rc.1 <0.3.0-0",
+   "entry": "fishcg/dsh-airpod-control",
+   "category": "voice",
+   "rcPinned": null,
+   "weekly": 237
+  },
+  {
+   "name": "dsh-plugin-dshm",
+   "version": "0.1.5",
+   "range": "0.2.1-rc.3 || 0.2.1-rc.5 || 0.2.2-rc.1",
+   "entry": "JeremyCruzFang/dsh-plugin-dshm#bridge",
+   "category": "remote",
+   "rcPinned": [
+    "0.2.1-rc.3",
+    "0.2.1-rc.5",
+    "0.2.2-rc.1"
+   ],
+   "weekly": 236
+  },
+  {
+   "name": "dsh-plugin-star-radar",
+   "version": "3.2.0",
+   "range": ">=0.2.0-rc.1 <0.3.0-0 || >=0.2.1-0 <0.3.0-0",
+   "entry": "Moon-Cold-Sir/dsh-plugin-star-radar",
+   "category": "market",
+   "rcPinned": null,
+   "weekly": 236
+  },
+  {
+   "name": "dsh-preview-theme",
+   "version": "0.1.0",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "entry": "FelixJiashengFu/dsh-preview-theme",
+   "category": "theme",
+   "rcPinned": null,
+   "weekly": 235
+  },
+  {
+   "name": "@goodjin2/dsh-codex",
+   "version": "0.1.2",
+   "range": ">=0.2.1-rc.2 <0.3",
+   "entry": "goodjin/dsh-codex",
+   "category": "model",
+   "rcPinned": null,
+   "weekly": 234
+  },
+  {
+   "name": "dsh-trackpad-zoom",
+   "version": "0.1.1",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "Sunshine334419520/dsh-trackpad-zoom",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 234
+  },
+  {
+   "name": "dsh-checkpoint-dock",
+   "version": "0.2.4",
+   "range": ">=0.2.2-rc.1 <0.2.3-0",
+   "entry": "c10ck-p/dsh-checkpoint-dock",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 233
+  },
+  {
+   "name": "dsh-team-limits",
+   "version": "2.2.0",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "SpaceRelay/dsh-subagent-control#team-limits",
+   "category": "dev",
+   "rcPinned": null,
+   "weekly": 233
+  },
+  {
+   "name": "@cold777/dsh-takeover",
+   "version": "0.30.0",
+   "range": ">=0.2.0-rc.2 <0.2.1-0 || >=0.2.1-alpha.0 <0.3.0-0",
+   "entry": "IKEASven69/dsh-takeover",
+   "category": "session",
+   "rcPinned": null,
+   "weekly": 231
+  },
+  {
+   "name": "dsh-memory-observer",
+   "version": "0.1.0",
+   "range": "^0.2.1-rc.2",
+   "entry": "AntonyLang/dsh-memory-observer",
+   "category": "memory",
+   "rcPinned": null,
+   "weekly": 231
+  },
+  {
+   "name": "dsh-session-color",
+   "version": "0.1.1",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "entry": "yangzhenyu0817/dsh-session-color",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 231
+  },
+  {
+   "name": "dsh-skin-magiclab",
+   "version": "1.0.3",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "entry": "magiceric/dsh-skin-magiclab",
+   "category": "theme",
+   "rcPinned": null,
+   "weekly": 231
+  },
+  {
+   "name": "dsh-toolfold",
+   "version": "0.1.10",
+   "range": ">=0.1.2-rc.1 <0.1.3 || >=0.1.5-rc.1 <0.1.6",
+   "entry": "Minecraftbe/dsh-toolfold",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 231
+  },
+  {
+   "name": "dsh-mosaic",
+   "version": "1.1.3",
+   "range": ">=0.2.1-rc.1 <0.3.0-0",
+   "entry": "imwhatiam/dsh-mosaic",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 230
+  },
+  {
+   "name": "dsh-sensenzi-conversation-search",
+   "version": "0.2.0-beta.2",
+   "range": "0.2.1-rc.2",
+   "entry": "sensen-jo/dsh-conversation-search",
+   "category": "session",
+   "rcPinned": null,
+   "weekly": 230
+  },
+  {
+   "name": "uagent-sync-dsh",
+   "version": "3.0.0",
+   "range": "0.1.0-rc.6 || 0.2.1-rc.5",
+   "entry": "severin-ye/uagent-sync#packages/dsh",
+   "category": "workflow",
+   "rcPinned": [
+    "0.1.0-rc.6",
+    "0.2.1-rc.5"
+   ],
+   "weekly": 230
+  },
+  {
+   "name": "dsh-eplan",
+   "version": "0.16.4",
+   "range": ">=0.2.2-rc.3 <=0.2.2-rc.5",
+   "entry": "monta-6969/dsh-eplan",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 229
+  },
+  {
+   "name": "dsh-panellist",
+   "version": "0.2.0",
+   "range": ">=0.2.0-rc.2 <0.3.0-0",
+   "entry": "qwq1999/dsh-panellist",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 229
+  },
+  {
+   "name": "dsh-superagent-desktop",
+   "version": "0.1.3",
+   "range": "^0.2.1-alpha.2 || ^0.2.2-rc.1",
+   "entry": "jinghuaihuaxiang-star/dsh-superagent-desktop",
+   "category": "workflow",
+   "rcPinned": null,
+   "weekly": 229
+  },
+  {
+   "name": "dsh-ai-session-title",
+   "version": "0.4.6",
+   "range": "^0.2.1-rc.3",
+   "entry": "MaouXY/dsh-ai-session-title",
+   "category": "session",
+   "rcPinned": null,
+   "weekly": 228
+  },
+  {
+   "name": "dsh-session-console",
+   "version": "0.1.1",
+   "range": ">=0.2.0-rc.2 <0.3.0-0",
+   "entry": "onlyinliu/dsh-session-console",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 228
+  },
+  {
+   "name": "dsh-subscription-agents",
+   "version": "1.5.0",
+   "range": ">=0.2.2-rc.3 <0.3.0-0",
+   "entry": "adsqwui/dsh-subscription-agents",
+   "category": "model",
+   "rcPinned": null,
+   "weekly": 228
+  },
+  {
+   "name": "dsh-web-search-firecrawl",
+   "version": "0.1.6",
+   "range": ">=0.2.1-rc.1 <0.2.2",
+   "entry": "aa2246740/dsh-firecrawl",
+   "category": "browser",
+   "rcPinned": null,
+   "weekly": 228
+  },
+  {
+   "name": "@bitqyh/dsh-codex-bridge",
+   "version": "0.1.1",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "entry": "bitqyh/dsh-codex-bridge",
+   "category": "session",
+   "rcPinned": null,
+   "weekly": 227
+  },
+  {
+   "name": "@viogus/dsh-rtk",
+   "version": "0.2.5",
+   "range": ">=0.2.1-rc.1 <0.3.0-0",
+   "entry": "viogus/dsh-rtk",
+   "category": "dev",
+   "rcPinned": null,
+   "weekly": 227
+  },
+  {
+   "name": "dsh-agreement-check",
+   "version": "0.1.5",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "zjukop3/dsh-vertical-kit#dsh-agreement-check",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 227
+  },
+  {
+   "name": "dsh-plugin-update-entry",
+   "version": "1.0.5",
+   "range": "^0.2.2-rc.1",
+   "entry": "createjy/dsh-plugin-update-entry",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 227
+  },
+  {
+   "name": "dsh-web-annotator",
+   "version": "0.2.2",
+   "range": "0.2.1-alpha.2",
+   "entry": "cslkkl/dsh-web-annotator",
+   "category": "browser",
+   "rcPinned": null,
+   "weekly": 227
+  },
+  {
+   "name": "dsh-conversation-trash",
+   "version": "0.4.0",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "ASALULU/dsh-conversation-trash",
+   "category": "session",
+   "rcPinned": null,
+   "weekly": 226
+  },
+  {
+   "name": "dsh-plugin-rightbar-divider",
+   "version": "0.1.0",
+   "range": ">=0.2.0-rc.2 <0.3.0-0",
+   "entry": "1700563146/dsh-plugin-rightbar-divider",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 226
+  },
+  {
+   "name": "dsh-2-atoll-notice",
+   "version": "0.1.1",
+   "range": ">=0.2.1-rc.5 <0.3.0-0",
+   "entry": "chenvinc/dsh-2-atoll-notice",
+   "category": "notify",
+   "rcPinned": null,
+   "weekly": 225
+  },
+  {
+   "name": "dsh-packer",
+   "version": "0.7.2",
+   "range": ">=0.2.0-rc.2 <0.3.0-0",
+   "entry": "KLRSL/dsh-packer",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 224
+  },
+  {
+   "name": "dsh-plugin-workspace-browser",
+   "version": "0.1.17",
+   "range": ">=0.2.2-rc.3 <0.2.3-0",
+   "entry": "hestudio-community/dsh-plugin-workspace-browser",
+   "category": "browser",
+   "rcPinned": null,
+   "weekly": 224
+  },
+  {
+   "name": "dsh-billing-stats",
+   "version": "1.1.2",
+   "range": ">=0.2.0-rc.2 <0.2.1",
+   "entry": "SSHOOTING/dsh-billing-stats",
+   "category": "usage",
+   "rcPinned": null,
+   "weekly": 223
+  },
+  {
+   "name": "dsh-memory-layers",
+   "version": "1.2.1",
+   "range": ">=0.2.1-rc.1 <0.3.0-0",
+   "entry": "mllun/dsh-memory-layers",
+   "category": "memory",
+   "rcPinned": null,
+   "weekly": 223
+  },
+  {
+   "name": "dsh-artel",
+   "version": "0.15.0",
+   "range": "^0.2.2-rc.1",
+   "entry": "ksolodev/dsh-artel",
+   "category": "dev",
+   "rcPinned": null,
+   "weekly": 221
+  },
+  {
+   "name": "dsh-bar",
+   "version": "0.4.1",
+   "range": ">=0.2.1-rc.3 <0.3.0-0",
+   "entry": "reg4916/dsh-bar#plugin",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 221
+  },
+  {
+   "name": "dsh-inkvault",
+   "version": "0.3.1",
+   "range": ">=0.2.1-rc.2 <0.2.2",
+   "entry": "M1r0er/dsh-inkvault",
+   "category": "memory",
+   "rcPinned": null,
+   "weekly": 220
+  },
+  {
+   "name": "dsh-mqtt-tools",
+   "version": "0.3.15",
+   "range": ">=0.1.7-rc.2 <0.3.0-0",
+   "entry": "GodLike2020/dsh-mqtt-tools",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 220
+  },
+  {
+   "name": "dsh-huawei-connect",
+   "version": "1.3.4",
+   "range": ">=0.1.7-rc.1 <0.3.0-0",
+   "entry": "wang111928/dsh-huawei-connect",
+   "category": "model",
+   "rcPinned": null,
+   "weekly": 219
+  },
+  {
+   "name": "dsh-owlrunkit",
+   "version": "0.24.1",
+   "range": ">=0.2.1-rc.1 <0.3.0-0",
+   "entry": "yeemio/dsh-owlrunkit",
+   "category": "skill",
+   "rcPinned": null,
+   "weekly": 219
+  },
+  {
+   "name": "dsh-plugin-bulk-update",
+   "version": "0.1.9",
+   "range": ">=0.2.2-rc.2 <0.3.0-0",
+   "entry": "spheritier/dsh-plugin-bulk-update",
+   "category": "workflow",
+   "rcPinned": null,
+   "weekly": 219
+  },
+  {
+   "name": "dsh-rea-gp",
+   "version": "0.1.0",
+   "range": "^0.2.2-rc.1",
+   "entry": "MatriQ/rea-gp",
+   "category": "skill",
+   "rcPinned": null,
+   "weekly": 219
+  },
+  {
+   "name": "dsh-btw-marginalia",
+   "version": "0.2.2",
+   "range": ">=0.2.1-rc.1 <0.3.0-0",
+   "entry": "LTP414/dsh-btw-marginalia",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 218
+  },
+  {
+   "name": "dsh-first-principles",
+   "version": "0.3.1",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "entry": "fengt8291-lab/dsh-first-principles#plugin",
+   "category": "workflow",
+   "rcPinned": null,
+   "weekly": 218
+  },
+  {
+   "name": "dsh-hide-update-badge",
+   "version": "1.0.1",
+   "range": ">=0.2.1-rc.1 <0.3.0-0",
+   "entry": "Da0Mine/dsh-hide-update-badge",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 218
+  },
+  {
+   "name": "dsh-message-actions",
+   "version": "0.2.9",
+   "range": "^0.2.2-rc.1",
+   "entry": "aijacko/dsh-message-actions",
+   "category": "session",
+   "rcPinned": null,
+   "weekly": 218
+  },
+  {
+   "name": "dsh-nitro",
+   "version": "1.0.6",
+   "range": ">=0.0.1-rc.5 <0.0.2-0 || >=0.1.0-rc.2 <0.1.1-0 || >=0.1.1-rc.1 <0.1.2-0 || >=0.1.2-alpha.2 <0.1.3-0 || >=0.1.3-alpha.2 <0.1.4-0 || >=0.1.5-alpha.1 <0.1.6-0 || >=0.1.6-alpha.1 <0.1.7-0 || >=0.1.7-alpha.1 <0.1.8-0 || >=0.2.0-rc.1 <0.2.1-0 || >=0.2.1-alpha.1 <0.2.2-0 || >=0.2.2-alpha.2 <0.3.0-0",
+   "entry": "clockclock1/dsh-nitro",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 218
+  },
+  {
+   "name": "dsh-auto-handoff",
+   "version": "0.2.0",
+   "range": ">=0.0.1-0 <0.0.2-0 || >=0.1.0-0 <0.1.1-0 || >=0.1.1-0 <0.1.2-0 || >=0.1.2-0 <0.1.3-0 || >=0.1.3-0 <0.1.4-0 || >=0.1.5-0 <0.1.6-0 || >=0.1.6-0 <0.1.7-0 || >=0.1.7-0 <0.1.8-0 || >=0.2.0-0 <0.2.1-0 || >=0.2.1-0 <0.2.2-0",
+   "entry": "qingyou002/dsh-auto-handoff",
+   "category": "session",
+   "rcPinned": null,
+   "weekly": 217
+  },
+  {
+   "name": "dsh-custom-instructions",
+   "version": "0.1.0",
+   "range": ">=0.1.0-rc.7 <0.3.0-0",
+   "entry": "ztl0001/dsh-custom-instructions",
+   "category": "identity",
+   "rcPinned": null,
+   "weekly": 217
+  },
+  {
+   "name": "dsh-github-search",
+   "version": "1.0.0",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "entry": "Joshualover/dsh-github-search",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 217
+  },
+  {
+   "name": "dsh-stellar-effort",
+   "version": "1.1.6",
+   "range": ">=0.2.1-rc.3 <0.3.0-0",
+   "entry": "wangtheme-coder/dsh-stellar-effort",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 217
+  },
+  {
+   "name": "dsh-voice-talk",
+   "version": "0.2.3",
+   "range": "^0.1.0-rc.7 || ^0.1.5-rc.1",
+   "entry": "duoduoqian708/dsh-voice-talk",
+   "category": "voice",
+   "rcPinned": null,
+   "weekly": 217
+  },
+  {
+   "name": "dsh-environment-tray",
+   "version": "0.1.3",
+   "range": "^0.2.0-rc.2",
+   "entry": "songshuhuoban/dsh-environment-tray",
+   "category": "dev",
+   "rcPinned": null,
+   "weekly": 216
+  },
+  {
+   "name": "@vlln/dsh-share-link",
+   "version": "0.7.7",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "vlln/dsh-share-link",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 215
+  },
+  {
+   "name": "dsh-compact-panel",
+   "version": "0.5.3",
+   "range": ">=0.2.2-rc.3 <=0.2.2-rc.5",
+   "entry": "monta-6969/dsh-compact-panel",
+   "category": "session",
+   "rcPinned": null,
+   "weekly": 214
+  },
+  {
+   "name": "dsh-document-check",
+   "version": "0.1.12",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "zjukop3/dsh-vertical-kit#dsh-document-check",
+   "category": "docs",
+   "rcPinned": null,
+   "weekly": 214
+  },
+  {
+   "name": "dsh-kube",
+   "version": "2.0.0",
+   "range": "0.2.0-rc.2 || >=0.2.1-rc.1 <0.3.0-0",
+   "entry": "maplewf/dsh-kube",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 213
+  },
+  {
+   "name": "dsh-workspace-tints",
+   "version": "1.0.0",
+   "range": "^0.2.1-rc.5",
+   "entry": "Veduis/dsh-workspace-tints",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 213
+  },
+  {
+   "name": "codex-dsh-dispatch",
+   "version": "0.3.2",
+   "range": ">=0.2.2-rc.3 <0.3.0-0",
+   "entry": "KazeLiu/codex-dsh-dispatch",
+   "category": "workflow",
+   "rcPinned": null,
+   "weekly": 212
+  },
+  {
+   "name": "dsh-prompt-reforge",
+   "version": "0.3.0",
+   "range": ">=0.2.1-rc.1 <0.3.0-0 || >=0.2.2-0 <0.3.0-0",
+   "entry": "Cloud017/dsh-prompt-reforge",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 212
+  },
+  {
+   "name": "dsh-plugin-lrc",
+   "version": "0.2.1",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "entry": "zhibaiYingChuan/dsh-plugin-lrc",
+   "category": "memory",
+   "rcPinned": null,
+   "weekly": 211
+  },
+  {
+   "name": "dsh-session-location",
+   "version": "0.2.0",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "xinjiguaike/dsh-session-location",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 211
+  },
+  {
+   "name": "dsh-handy",
+   "version": "0.8.2",
+   "range": ">=0.2.1-rc.3 <0.2.3-0",
+   "entry": "dayutech/dsh-handy",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 210
+  },
+  {
+   "name": "dsh-invoice-check",
+   "version": "0.1.4",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "zjukop3/dsh-vertical-kit#dsh-invoice-check",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 210
+  },
+  {
+   "name": "dsh-loadout-manager",
+   "version": "1.3.0",
+   "range": ">=0.2.2-rc.2 <0.3.0-0",
+   "entry": "steindvart/dsh-loadout-manager",
+   "category": "skill",
+   "rcPinned": null,
+   "weekly": 210
+  },
+  {
+   "name": "dsh-orivii",
+   "version": "1.2.0",
+   "range": "^0.2.1-rc.2",
+   "entry": "ZekaiShi/Orivii",
+   "category": "agi",
+   "rcPinned": null,
+   "weekly": 210
+  },
+  {
+   "name": "dsh-tidal-memory",
+   "version": "1.0.3",
+   "range": "0.2.2-rc.5",
+   "entry": "WJPGKZ/dsh-tidal-memory",
+   "category": "memory",
+   "rcPinned": null,
+   "weekly": 210
+  },
+  {
+   "name": "dsh-bot-model-switch",
+   "version": "0.4.1",
+   "range": ">=0.2.1-0 <0.3.0-0 || >=0.2.2-alpha.2 <0.3.0-0",
+   "entry": "DamonKoy/dsh-bot-model-switch",
+   "category": "model",
+   "rcPinned": null,
+   "weekly": 209
+  },
+  {
+   "name": "dsh-jenkins-plugin",
+   "version": "0.2.0",
+   "range": ">=0.2.1-rc.3 <0.3.0-0",
+   "entry": "Endless-zby/dsh-jenkins-plugin",
+   "category": "dev",
+   "rcPinned": null,
+   "weekly": 209
+  },
+  {
+   "name": "dsh-cross-session-agent-pre",
+   "version": "0.2.0-rc.2.7",
+   "range": "0.2.0-rc.2",
+   "entry": "XiaoMa-PM/dsh-cross-session-agent-pre",
+   "category": "session",
+   "rcPinned": null,
+   "weekly": 208
+  },
+  {
+   "name": "dsh-friends",
+   "version": "0.1.0-alpha.12",
+   "range": "0.2.0-rc.2 || 0.2.1-rc.2 || 0.2.1-rc.5",
+   "entry": "techflag/dsh-friends",
+   "category": "identity",
+   "rcPinned": [
+    "0.2.0-rc.2",
+    "0.2.1-rc.2",
+    "0.2.1-rc.5"
+   ],
+   "weekly": 208
+  },
+  {
+   "name": "dsh-guard-degen",
+   "version": "0.1.1",
+   "range": ">=0.1.6-alpha.2 <0.3.0-0",
+   "entry": "chunqing286/dsh-guard-degen",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 208
+  },
+  {
+   "name": "dsh-lanxi-qq",
+   "version": "0.1.3",
+   "range": ">=0.1.5-rc.1 <0.1.6-0 || >=0.1.6-alpha.1 <0.1.7-0 || >=0.1.7-alpha.1 <0.2.0-0 || >=0.2.0-rc.1 <0.3.0-0 || >=0.2.1-0 <0.3.0-0",
+   "entry": "laomingren/dsh-lanxi-qq",
+   "category": "identity",
+   "rcPinned": null,
+   "weekly": 208
+  },
+  {
+   "name": "dsh-memory-curate",
+   "version": "0.4.3",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "juki001/dsh-memory-curate",
+   "category": "memory",
+   "rcPinned": null,
+   "weekly": 208
+  },
+  {
+   "name": "dsh-tvkt-vi",
+   "version": "0.5.2",
+   "range": "0.2.2-rc.2 || 0.2.2-rc.5",
+   "entry": "Hieupt1904/dsh-tvkt-vi",
+   "category": "docs",
+   "rcPinned": [
+    "0.2.2-rc.2",
+    "0.2.2-rc.5"
+   ],
+   "weekly": 207
+  },
+  {
+   "name": "dsh-lean-context",
+   "version": "0.1.2",
+   "range": "0.2.2-rc.1",
+   "entry": "LizzzMax/dsh-tool-index",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 206
+  },
+  {
+   "name": "dsh-pr-panel",
+   "version": "0.6.50",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "entry": "zengxiaolou/dsh-pr-panel",
+   "category": "git",
+   "rcPinned": null,
+   "weekly": 206
+  },
+  {
+   "name": "dsh-onebot-genji",
+   "version": "0.18.0",
+   "range": ">=0.1.5-rc.1 <0.1.6-0 || >=0.1.6-alpha.1 <0.1.7-0 || >=0.1.7-alpha.1 <0.2.0-0 || >=0.2.0-rc.1 <0.3.0-0 || >=0.2.1-0 <0.3.0-0 || >=0.2.2-0 <0.2.3-0",
+   "entry": "InsaneGenji/dsh-onebot-genji",
+   "category": "notify",
+   "rcPinned": null,
+   "weekly": 205
+  },
+  {
+   "name": "dsh-plugin-todos",
+   "version": "0.2.0",
+   "range": ">=0.2.1-rc.1 <0.3.0-0",
+   "entry": "zhihuz123/dsh-todos",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 204
+  },
+  {
+   "name": "dsh-cloud-backup",
+   "version": "0.1.145",
+   "range": ">=0.2.0-0 <0.3.0-0",
+   "entry": "Maxc100/dsh-cloud-backup",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 203
+  },
+  {
+   "name": "jacky-creator",
+   "version": "0.1.0-beta.9",
+   "range": "0.2.0-rc.2",
+   "entry": "Jackywxsz/DSH-Creator",
+   "category": "workflow",
+   "rcPinned": null,
+   "weekly": 203
+  },
+  {
+   "name": "dsh-file-tools",
+   "version": "0.3.0",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "li1378380/dsh-file-tools",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 202
+  },
+  {
+   "name": "dsh-openfin",
+   "version": "0.5.0",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "5777-wq/dsh-openfin",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 202
+  },
+  {
+   "name": "dsh-prompt-lab",
+   "version": "1.2.1",
+   "range": ">=0.2.2-rc.2 <0.2.2-rc.6",
+   "entry": "Eustia-Ast/dsh-prompt-lab",
+   "category": "session",
+   "rcPinned": null,
+   "weekly": 202
+  },
+  {
+   "name": "dsh-find-session",
+   "version": "0.1.4",
+   "range": ">=0.2.1-rc.1 <0.3.0-0",
+   "entry": "SpaceRelay/dsh-subagent-control#dsh-find-session",
+   "category": "session",
+   "rcPinned": null,
+   "weekly": 201
+  },
+  {
+   "name": "dsh-skin-rotation",
+   "version": "2.0.1",
+   "range": ">=0.2.0-rc.2 <0.3.0-0",
+   "entry": "luoyuejun9/dsh-skin-rotation",
+   "category": "theme",
+   "rcPinned": null,
+   "weekly": 201
+  },
+  {
+   "name": "dsh-plugin-drag-reference",
+   "version": "0.1.3",
+   "range": ">=0.2.1-rc.5 <0.3.0-0",
+   "entry": "GandalfGao/dsh-plugin-drag-reference",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 200
+  },
+  {
+   "name": "dsh-session-butler",
+   "version": "0.3.0",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "entry": "leoriczhao/dsh-session-butler",
+   "category": "session",
+   "rcPinned": null,
+   "weekly": 200
+  },
+  {
+   "name": "@zyfgood/dsh-web-search-tavily",
+   "version": "0.2.0",
+   "range": ">=0.2.0-rc.2 <0.3.0-0",
+   "entry": "zyfgood/dsh-web-search-tavily",
+   "category": "browser",
+   "rcPinned": null,
+   "weekly": 199
+  },
+  {
+   "name": "dsh-browser-automation",
+   "version": "0.3.0",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "entry": "damijun/dsh-browser-automation",
+   "category": "browser",
+   "rcPinned": null,
+   "weekly": 199
+  },
+  {
+   "name": "dsh-feiyu-memgate",
+   "version": "0.5.2",
+   "range": ">=0.2.0-rc.1 <0.2.1-0 || >=0.2.1-alpha.1 <0.2.2-0 || >=0.2.2-alpha.1 <0.2.3-0",
+   "entry": "N0rmal-114/feiyu-memgate#dsh-feiyu-memgate",
+   "category": "memory",
+   "rcPinned": null,
+   "weekly": 199
+  },
+  {
+   "name": "dsh-nanny-calendar",
+   "version": "1.0.1",
+   "range": ">=0.2.1-rc.1 <0.3.0-0 || >=0.2.2-rc.1 <0.3.0-0",
+   "entry": "wangsrGit119/dsh-nanny-calendar",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 199
+  },
+  {
+   "name": "dsh-plan-checkup",
+   "version": "0.1.1",
+   "range": ">=0.2.0-rc.2 <0.3.0-0",
+   "entry": "Bear0117/dsh-plan-checkup",
+   "category": "workflow",
+   "rcPinned": null,
+   "weekly": 199
+  },
+  {
+   "name": "dsh-mcp-link",
+   "version": "0.1.1",
+   "range": "^0.2.0-rc.2",
+   "entry": "zdkcomeon/dsh-mcp-link",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 198
+  },
+  {
+   "name": "dsh-morning-paper",
+   "version": "0.1.1",
+   "range": ">=0.1.2-alpha.1 <0.2.0-0",
+   "entry": "damlys99/dsh-morning-paper",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 197
+  },
+  {
+   "name": "dsh-pixel-world",
+   "version": "0.6.1",
+   "range": ">=0.2.2-rc.5 <0.2.4-0",
+   "entry": "mark-qtech/dsh-pixel-world",
+   "category": "fun",
+   "rcPinned": null,
+   "weekly": 197
+  },
+  {
+   "name": "dsh-quickshot",
+   "version": "0.2.3",
+   "range": ">=0.2.0-rc.2 <0.3.0-0",
+   "entry": "zhaoqiminggg/dsh-quickshot",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 195
+  },
+  {
+   "name": "dsh-rea-mcp",
+   "version": "1.0.0",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "entry": "sheilacraig/dsh-rea-mcp",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 195
+  },
+  {
+   "name": "dsh-whale-voyage",
+   "version": "0.1.3",
+   "range": ">=0.2.1-rc.5 <0.3.0-0",
+   "entry": "ViolaTan55/dsh-whale-voyage",
+   "category": "fun",
+   "rcPinned": null,
+   "weekly": 195
+  },
+  {
+   "name": "dsh-plugin-wallpaper-machine",
+   "version": "0.1.1",
+   "range": "^0.2.0-rc.1",
+   "entry": "AyanamReiIV/dsh-plugin-wallpaper-machine",
+   "category": "theme",
+   "rcPinned": null,
+   "weekly": 194
+  },
+  {
+   "name": "dsh-qianwen",
+   "version": "0.1.2",
+   "range": ">=0.2.2-rc.5 <0.3.0-0",
+   "entry": "moqiaoduo/dsh-qianwen",
+   "category": "model",
+   "rcPinned": null,
+   "weekly": 194
+  },
+  {
+   "name": "dsh-snap-line",
+   "version": "1.4.0",
+   "range": "^0.2.0",
+   "entry": "LMhuo/dsh-snap-line",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 193
+  },
+  {
+   "name": "dsh-tablelint",
+   "version": "0.2.2",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "zjukop3/dsh-verify-kit#dsh-tablelint",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 193
+  },
+  {
+   "name": "dsh-retry",
+   "version": "1.2.0",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "TyroneXie/dsh-retry",
+   "category": "session",
+   "rcPinned": null,
+   "weekly": 192
+  },
+  {
+   "name": "worklog-dsh",
+   "version": "0.5.2",
+   "range": "0.2.2-rc.5",
+   "entry": "floohubAI/worklog#dsh",
+   "category": "workflow",
+   "rcPinned": null,
+   "weekly": 192
+  },
+  {
+   "name": "dsh-context-window-picker",
+   "version": "0.1.0",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "entry": "luyiheng1111/dsh-context-window-picker",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 191
+  },
+  {
+   "name": "dsh-onboarding-check",
+   "version": "0.3.8",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "zjukop3/dsh-vertical-kit#dsh-onboarding-check",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 191
+  },
+  {
+   "name": "dsh-plugin-artifacts",
+   "version": "2.1.1",
+   "range": ">=0.2.1-rc.4 <0.3.0-0 || >=2.0.0-0 <3.0.0-0",
+   "entry": "zmengle/dsh-plugin-artifacts",
+   "category": "session",
+   "rcPinned": null,
+   "weekly": 191
+  },
+  {
+   "name": "dsh-turn-time",
+   "version": "1.0.3",
+   "range": ">=0.2.0 <0.2.2-0 || >=0.2.2-0 <0.3.0-0",
+   "entry": "monkey6501/dsh-turn-time",
+   "category": "usage",
+   "rcPinned": null,
+   "weekly": 191
+  },
+  {
+   "name": "dsh-prompt-assembler",
+   "version": "1.1.2",
+   "range": ">=0.2.1-rc.2 <0.2.2-0",
+   "entry": "Player-MINEPIG/dsh-prompt-assembler",
+   "category": "session",
+   "rcPinned": null,
+   "weekly": 190
+  },
+  {
+   "name": "dsh-quit-idle-fix",
+   "version": "0.1.0",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "entry": "shuaichewang/dsh-quit-idle-fix",
+   "category": "dev",
+   "rcPinned": null,
+   "weekly": 190
+  },
+  {
+   "name": "dsh-plugin-deepsearch",
+   "version": "0.2.0",
+   "range": ">=0.1.7-rc.1 <0.2.0 || >=0.2.0-rc.1 <0.3.0-0",
+   "entry": "SeaViod/dsh-plugin-deepsearch",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 189
+  },
+  {
+   "name": "dsh-session-smart-rename",
+   "version": "0.3.4",
+   "range": ">=0.2.2-0 <0.3.0-0",
+   "entry": "SonettoGu14/dsh-session-smart-rename",
+   "category": "session",
+   "rcPinned": null,
+   "weekly": 189
+  },
+  {
+   "name": "dsh-coding-next-preset",
+   "version": "0.7.3",
+   "range": ">=0.2.2-rc.3 <=0.2.2-rc.5",
+   "entry": "monta-6969/dsh-coding-next-preset",
+   "category": "workflow",
+   "rcPinned": null,
+   "weekly": 188
+  },
+  {
+   "name": "dsh-queue-reorder",
+   "version": "0.1.1",
+   "range": ">=0.1.2-alpha.1 <0.2.0-0",
+   "entry": "damlys99/dsh-queue-reorder",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 188
+  },
+  {
+   "name": "dsh-session-path-export",
+   "version": "1.1.3",
+   "range": ">=0.2.2-rc.3 <=0.2.2-rc.5",
+   "entry": "monta-6969/dsh-session-path-export",
+   "category": "session",
+   "rcPinned": null,
+   "weekly": 188
+  },
+  {
+   "name": "dsh-api-doc-check",
+   "version": "0.1.5",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "zjukop3/dsh-vertical-kit#dsh-api-doc-check",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 187
+  },
+  {
+   "name": "dsh-gesture-control",
+   "version": "0.1.9",
+   "range": ">=0.2.1-rc.2 <0.2.2-0 || >=0.2.2-rc.1 <0.2.3-0",
+   "entry": "AXTUT/dsh-gesture-control",
+   "category": "vision",
+   "rcPinned": null,
+   "weekly": 186
+  },
+  {
+   "name": "dsh-coding-time",
+   "version": "0.1.2",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "entry": "Dclef/dsh-coding-time",
+   "category": "usage",
+   "rcPinned": null,
+   "weekly": 185
+  },
+  {
+   "name": "dsh-mutipleagent",
+   "version": "0.4.1",
+   "range": "^0.2.2-rc.1",
+   "entry": "lkuliuying/dsh-mutipleagent",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 185
+  },
+  {
+   "name": "dshgo-vmbridge",
+   "version": "1.0.0",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "entry": "xqe-bkflda/dshgo-vmbridge",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 185
+  },
+  {
+   "name": "dsh-btw-sidecar",
+   "version": "0.2.0",
+   "range": ">=0.2.3-alpha.2 <0.3.0-0",
+   "entry": "frederico-kluser/dsh-plugin-btw",
+   "category": "session",
+   "rcPinned": null,
+   "weekly": 184
+  },
+  {
+   "name": "dsh-salary-flap",
+   "version": "1.0.0",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "entry": "hulibuld/dsh-salary-flap",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 184
+  },
+  {
+   "name": "dsh-warp-prism",
+   "version": "0.8.0",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "kamasylvia/dsh-warp-prism",
+   "category": "workflow",
+   "rcPinned": null,
+   "weekly": 184
+  },
+  {
+   "name": "dsh-composer-assistant",
+   "version": "0.4.1",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "entry": "Mr-Elk/dsh-composer-assistant",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 183
+  },
+  {
+   "name": "dsh-adr-check",
+   "version": "0.2.4",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "zjukop3/dsh-vertical-kit#dsh-adr-check",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 182
+  },
+  {
+   "name": "dsh-look",
+   "version": "0.1.1",
+   "range": "0.2.0-rc.2",
+   "entry": "mengxiaoxian/lookover#dsh-look",
+   "category": "vision",
+   "rcPinned": null,
+   "weekly": 182
+  },
+  {
+   "name": "dsh-outline-lint",
+   "version": "0.1.6",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "zjukop3/dsh-verify-kit#dsh-outline-lint",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 182
+  },
+  {
+   "name": "dsh-vercel-agent-browser",
+   "version": "0.1.2",
+   "range": "^0.2.2-rc.1",
+   "entry": "xiaoyuqinA/dsh-vercel-agent-browser",
+   "category": "browser",
+   "rcPinned": null,
+   "weekly": 182
+  },
+  {
+   "name": "dsh-expmem",
+   "version": "0.1.1",
+   "range": "0.2.0-rc.2",
+   "entry": "mengxiaoxian/lookover#dsh-expmem",
+   "category": "memory",
+   "rcPinned": null,
+   "weekly": 181
+  },
+  {
+   "name": "dsh-prompt-library",
+   "version": "1.0.0",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "Super-QAQ/dsh-prompt-library",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 181
+  },
+  {
+   "name": "dsh-resume-check",
+   "version": "0.1.7",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "zjukop3/dsh-vertical-kit#dsh-resume-check",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 181
+  },
+  {
+   "name": "dsh-cache-monitor",
+   "version": "0.1.2",
+   "range": "0.2.2-rc.5",
+   "entry": "DataLakeAI/dsh-cache-monitor",
+   "category": "usage",
+   "rcPinned": null,
+   "weekly": 180
+  },
+  {
+   "name": "dsh-plugin-entry-check",
+   "version": "0.1.5",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "zjukop3/dsh-vertical-kit#dsh-plugin-entry-check",
+   "category": "dev",
+   "rcPinned": null,
+   "weekly": 180
+  },
+  {
+   "name": "dsh-qq-minigame",
+   "version": "0.1.2",
+   "range": ">=0.2.0-rc.1 <0.3.0-0 || >=0.2.1-0 <0.3.0-0 || >=0.2.2-0 <0.2.3-0",
+   "entry": "shishiyao/dsh-qq-minigame",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 180
+  },
+  {
+   "name": "dsh-umbrella-hive-theme",
+   "version": "1.1.0",
+   "range": ">=0.2.1-rc.1 <0.3.0-0",
+   "entry": "CloudSen/dsh-umbrella-hive-theme",
+   "category": "theme",
+   "rcPinned": null,
+   "weekly": 180
+  },
+  {
+   "name": "dsh-auto-todo",
+   "version": "0.1.2",
+   "range": "0.2.2-rc.5 || 0.2.3-alpha.2",
+   "entry": "hellonil/dsh-auto-todo",
+   "category": "workflow",
+   "rcPinned": null,
+   "weekly": 179
+  },
+  {
+   "name": "dsh-side-conversation",
+   "version": "0.1.0",
+   "range": ">=0.2.1-rc.1 <0.3.0-0",
+   "entry": "vaniawang/dsh-side-conversation",
+   "category": "session",
+   "rcPinned": null,
+   "weekly": 179
+  },
+  {
+   "name": "dsh-skill-frontend-atlas",
+   "version": "0.8.0",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "42ans/frontend-skill-atlas#plugin",
+   "category": "skill",
+   "rcPinned": null,
+   "weekly": 179
+  },
+  {
+   "name": "dsh-tool-deny",
+   "version": "0.1.2",
+   "range": ">=0.2.1-rc.1 <0.3.0-0",
+   "entry": "hhuangpanda/dsh-tool-deny",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 179
+  },
+  {
+   "name": "@yornni/dsh-session-delete",
+   "version": "1.0.2",
+   "range": ">=0.2.2-0 <0.3.0-0",
+   "entry": "Yornii/dsh-session-delete",
+   "category": "session",
+   "rcPinned": null,
+   "weekly": 178
+  },
+  {
+   "name": "dsh-app-controls",
+   "version": "0.6.0",
+   "range": "^0.2.2-rc.1",
+   "entry": "MiraculousGu/dsh-app-controls",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 178
+  },
+  {
+   "name": "dsh-codex-migration",
+   "version": "0.4.1-beta.11",
+   "range": ">=0.2.2-rc.1 <0.2.3-0",
+   "entry": "macroguo-ghy/dsh-codex-migration",
+   "category": "session",
+   "rcPinned": null,
+   "weekly": 178
+  },
+  {
+   "name": "dsh-harness-ui",
+   "version": "0.1.2",
+   "range": ">=0.1.6-alpha.2 <0.2.0",
+   "entry": "jianjianzhu/dsh-harness-ui",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 178
+  },
+  {
+   "name": "dsh-visual",
+   "version": "0.1.1",
+   "range": ">=0.1.0-rc.1 <0.2.0-0 || >=0.2.0-rc.1 <0.3.0-0 || >=0.2.1-rc.1 <0.3.0-0",
+   "entry": "MjxUpUp/dsh-visual",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 178
+  },
+  {
+   "name": "dsh-codex-session-pin",
+   "version": "1.0.2",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "entry": "yhm138/dsh-codex-session-pin",
+   "category": "session",
+   "rcPinned": null,
+   "weekly": 177
+  },
+  {
+   "name": "dsh-threadlight",
+   "version": "0.1.0",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "entry": "Blank-not-black/dsh-threadlight",
+   "category": "docs",
+   "rcPinned": null,
+   "weekly": 177
+  },
+  {
+   "name": "dsh-ace-music",
+   "version": "0.2.0",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "entry": "Gladess1102/dsh-ace-music",
+   "category": "voice",
+   "rcPinned": null,
+   "weekly": 176
+  },
+  {
+   "name": "dsh-github-copilot-accounts",
+   "version": "0.3.8-dsh-0.2.2-rc.3",
+   "range": "^0.2.2-rc.1",
+   "entry": "JacobCodeShow/dsh-github-copilot-accounts",
+   "category": "usage",
+   "rcPinned": null,
+   "weekly": 176
+  },
+  {
+   "name": "dsh-meeting-notes-check",
+   "version": "0.1.6",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "zjukop3/dsh-vertical-kit#dsh-meeting-notes-check",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 176
+  },
+  {
+   "name": "dsh-plugin-agentos",
+   "version": "0.22.0",
+   "range": ">=0.2.1-rc.3 <0.2.2-0 || >=0.2.2-rc.0 <0.2.3-0",
+   "entry": "Pasumao/dsh-plugin-agentos",
+   "category": "model",
+   "rcPinned": null,
+   "weekly": 176
+  },
+  {
+   "name": "dsh-pr-description-check",
+   "version": "0.2.3",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "zjukop3/dsh-vertical-kit#dsh-pr-description-check",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 176
+  },
+  {
+   "name": "dsh-soul-memory",
+   "version": "0.4.34",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "entry": "china-cdw/dsh-soul-memory",
+   "category": "memory",
+   "rcPinned": null,
+   "weekly": 176
+  },
+  {
+   "name": "dsh-disk-panel",
+   "version": "0.1.1",
+   "range": "^0.2.2-rc.1",
+   "entry": "guyue55/dsh-disk-panel",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 175
+  },
+  {
+   "name": "dsh-listing-check",
+   "version": "0.2.2",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "zjukop3/dsh-vertical-kit#dsh-listing-check",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 175
+  },
+  {
+   "name": "dsh-notch-focus",
+   "version": "0.1.5",
+   "range": ">=0.2.1-rc.1 <0.2.2",
+   "entry": "aa2246740/dsh-notch#dsh-notch-focus",
+   "category": "notify",
+   "rcPinned": null,
+   "weekly": 175
+  },
+  {
+   "name": "dsh-task-console",
+   "version": "0.24.0",
+   "range": ">=0.1.5-rc.1 <0.2.0-0",
+   "entry": "He2way/dsh-task-console",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 175
+  },
+  {
+   "name": "dsh-bocha-web-search-plugin",
+   "version": "0.2.3",
+   "range": "0.2.0-rc.2 || 0.2.2-rc.5",
+   "entry": "kezan31/dsh-bocha-web-search-plugin",
+   "category": "tools",
+   "rcPinned": [
+    "0.2.0-rc.2",
+    "0.2.2-rc.5"
+   ],
+   "weekly": 174
+  },
+  {
+   "name": "dsh-pane-find",
+   "version": "0.1.1",
+   "range": ">=0.2.2-rc.5 <0.3.0-0",
+   "entry": "BioAIEvolu/dsh-pane-find",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 174
+  },
+  {
+   "name": "wishos-plan-book",
+   "version": "0.2.1",
+   "range": ">=0.2.1-rc.2 <0.2.2-0 || >=0.2.2-rc.1 <0.3.0-0",
+   "entry": "ZiMing-X/wishos-plan-book",
+   "category": "skill",
+   "rcPinned": null,
+   "weekly": 174
+  },
+  {
+   "name": "@gnanesh/dsh-menubar",
+   "version": "0.1.8",
+   "range": "^0.2.1-rc.2",
+   "entry": "GnaneshKunal/dsh-menubar#plugin",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 173
+  },
+  {
+   "name": "dsh-dragon-control",
+   "version": "0.5.4",
+   "range": ">=0.2.0-rc.2 <0.2.2-0",
+   "entry": "wangtheme-coder/dsh-dragon-control",
+   "category": "browser",
+   "rcPinned": null,
+   "weekly": 173
+  },
+  {
+   "name": "dsh-handover-check",
+   "version": "0.2.7",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "zjukop3/dsh-vertical-kit#dsh-handover-check",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 173
+  },
+  {
+   "name": "dsh-personal-model-picker",
+   "version": "1.1.7",
+   "range": ">=0.2.0-rc.2 <0.3.0-0",
+   "entry": "JuYueYe/dsh-personal-model-picker",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 173
+  },
+  {
+   "name": "dsh-plugin-balance-usage",
+   "version": "1.0.1",
+   "range": ">=0.2.2-rc.1 <0.3.0-0 || >=0.2.3-rc.1 <0.3.0-0 || >=0.2.4-rc.1 <0.3.0-0",
+   "entry": "kasshuang/dsh-plugin-balance-usage",
+   "category": "usage",
+   "rcPinned": null,
+   "weekly": 173
+  },
+  {
+   "name": "dsh-plugin-codemap",
+   "version": "0.12.1",
+   "range": ">=0.2.1-rc.5 <0.3.0-0",
+   "entry": "cheng200606/dsh-plugin-codemap",
+   "category": "docs",
+   "rcPinned": null,
+   "weekly": 173
+  },
+  {
+   "name": "dsh-bundle-cursor-acp",
+   "version": "0.1.1",
+   "range": ">=0.2.0-rc.1 <0.2.1-0 || >=0.2.1-0 <0.3.0-0",
+   "entry": "Dclef/dsh-cursor-acp",
+   "category": "model",
+   "rcPinned": null,
+   "weekly": 172
+  },
+  {
+   "name": "dsh-codex-claude-pipeline",
+   "version": "1.0.1",
+   "range": ">=0.2.1 <0.3.0-0",
+   "entry": "lidaqi001/dsh-codex-claude-pipeline",
+   "category": "workflow",
+   "rcPinned": null,
+   "weekly": 172
+  },
+  {
+   "name": "dsh-crash-guard",
+   "version": "1.0.2",
+   "range": ">=0.2.0-rc.2 <0.3.0-0",
+   "entry": "zxzc114514/dsh-crash-guard",
+   "category": "dev",
+   "rcPinned": null,
+   "weekly": 172
+  },
+  {
+   "name": "dsh-voice-realtime",
+   "version": "0.1.0",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "entry": "NMDwhy66154/dsh-voice-realtime",
+   "category": "voice",
+   "rcPinned": null,
+   "weekly": 172
+  },
+  {
+   "name": "dsh-tutorflow",
+   "version": "0.2.1",
+   "range": ">=0.2.0-0 <0.3.0-0",
+   "entry": "Z06528/dsh-tutorflow",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 171
+  },
+  {
+   "name": "dsh-image-formats",
+   "version": "0.1.1",
+   "range": ">=0.2.1-rc.5 <0.3.0-0",
+   "entry": "TLEWA/dsh-image-formats",
+   "category": "vision",
+   "rcPinned": null,
+   "weekly": 170
+  },
+  {
+   "name": "dsh-second-look",
+   "version": "0.1.6",
+   "range": ">=0.2.1-rc.5 <0.3.0-0",
+   "entry": "MaRi23333/dsh-second-look",
+   "category": "security",
+   "rcPinned": null,
+   "weekly": 170
+  },
+  {
+   "name": "@scottlc/dsh-columbina-theme",
+   "version": "0.1.2",
+   "range": ">=0.2.0 <0.3.0-0 || >=0.2.2-rc.1 <0.3.0-0",
+   "entry": "scottlc211/dsh-columbina-theme",
+   "category": "theme",
+   "rcPinned": null,
+   "weekly": 169
+  },
+  {
+   "name": "dsh-todo-progress",
+   "version": "1.2.3",
+   "range": "0.2.1-rc.5 || >=0.2.2-rc.1 <0.3.0-0",
+   "entry": "Oak-liuhj/dsh-todo-progress",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 168
+  },
+  {
+   "name": "dsh-windows-screenshot",
+   "version": "1.0.3",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "KevinMKRL/dsh-windows-screenshot",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 168
+  },
+  {
+   "name": "dsh-citelint",
+   "version": "0.1.5",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "zjukop3/dsh-verify-kit#dsh-citelint",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 167
+  },
+  {
+   "name": "dsh-diy-workflow",
+   "version": "0.2.2",
+   "range": "0.2.2-rc.1",
+   "entry": "TianjunChi/dsh-workflow-library",
+   "category": "workflow",
+   "rcPinned": null,
+   "weekly": 167
+  },
+  {
+   "name": "dsh-env-example-check",
+   "version": "0.2.3",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "zjukop3/dsh-vertical-kit#dsh-env-example-check",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 167
+  },
+  {
+   "name": "dsh-find-any",
+   "version": "1.0.0",
+   "range": ">=0.1.5-rc.2 <0.3.0-0",
+   "entry": "creed04369/dsh-find-any",
+   "category": "market",
+   "rcPinned": null,
+   "weekly": 167
+  },
+  {
+   "name": "dsh-karpathy-guidelines",
+   "version": "1.0.0",
+   "range": "^0.2.2-rc.3",
+   "entry": "echo-ix/dsh-andrej-karpathy",
+   "category": "skill",
+   "rcPinned": null,
+   "weekly": 167
+  },
+  {
+   "name": "dsh-release-notes-check",
+   "version": "0.3.3",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "zjukop3/dsh-vertical-kit#dsh-release-notes-check",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 167
+  },
+  {
+   "name": "dsh-batch-review",
+   "version": "1.1.3",
+   "range": ">=0.2.1-rc.3 <0.2.2 || >=0.2.2-rc.1 <=0.2.2 || >=0.2.3-alpha.1 <=0.2.3",
+   "entry": "palx666/dsh-batch-review",
+   "category": "workflow",
+   "rcPinned": null,
+   "weekly": 166
+  },
+  {
+   "name": "dsh-numberlint",
+   "version": "0.1.4",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "zjukop3/dsh-verify-kit#dsh-numberlint",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 165
+  },
+  {
+   "name": "dsh-presets-plan-native-act-ptc",
+   "version": "0.1.4",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "Oyyyyyy-y/dsh-presets-plan-native-act-ptc",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 165
+  },
+  {
+   "name": "dsh-workspace-tidy",
+   "version": "0.1.1",
+   "range": ">=0.2.2-0 <0.3.0-0",
+   "entry": "dengwei84/dsh-workspace-tidy",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 165
+  },
+  {
+   "name": "dsh-year-report",
+   "version": "0.1.1",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "ViolaTan55/dsh-year-report",
+   "category": "usage",
+   "rcPinned": null,
+   "weekly": 165
+  },
+  {
+   "name": "dsh-session-rollover",
+   "version": "1.2.1",
+   "range": "0.2.1-rc.5 || >=0.2.2-rc.1 <0.3.0-0",
+   "entry": "Oak-liuhj/dsh-session-rollover",
+   "category": "session",
+   "rcPinned": null,
+   "weekly": 164
+  },
+  {
+   "name": "dsh-type-tune",
+   "version": "0.1.0",
+   "range": ">=0.1.7-rc.2 <0.2.0-0",
+   "entry": "AWL-MC2/DSH-Plugin_awl",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 164
+  },
+  {
+   "name": "dsh-ops-runbook-check",
+   "version": "0.2.5",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "zjukop3/dsh-vertical-kit#dsh-ops-runbook-check",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 163
+  },
+  {
+   "name": "dsh-skill-runner",
+   "version": "0.1.6",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "chenghuaian0721/dsh-skill-runner",
+   "category": "skill",
+   "rcPinned": null,
+   "weekly": 163
+  },
+  {
+   "name": "dsh-trading-workbench",
+   "version": "0.1.0",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "Clusm/dsh-trading-workbench",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 163
+  },
+  {
+   "name": "dsh-conflict-doctor",
+   "version": "0.2.0",
+   "range": ">=0.1.0-rc.6 <0.3.0-0 || >=0.2.0-rc.1 <0.3.0-0",
+   "entry": "ven314/dsh-conflict-doctor",
+   "category": "dev",
+   "rcPinned": null,
+   "weekly": 162
+  },
+  {
+   "name": "dsh-prompt-gate",
+   "version": "0.1.1",
+   "range": ">=0.2.2-alpha.2 <0.3.0-0",
+   "entry": "tbx709/dsh-prompt-gate",
+   "category": "workflow",
+   "rcPinned": null,
+   "weekly": 161
+  },
+  {
+   "name": "dsh-security-advisory-check",
+   "version": "0.1.4",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "zjukop3/dsh-vertical-kit#dsh-security-advisory-check",
+   "category": "security",
+   "rcPinned": null,
+   "weekly": 161
+  },
+  {
+   "name": "dsh-commit-msg-check",
+   "version": "0.3.3",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "zjukop3/dsh-vertical-kit#dsh-commit-msg-check",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 160
+  },
+  {
+   "name": "dsh-deephub-share",
+   "version": "0.0.21",
+   "range": "^0.2.0-rc.2",
+   "entry": "Voellin/dsh-deephub-share#dsh-deephub-share",
+   "category": "session",
+   "rcPinned": null,
+   "weekly": 160
+  },
+  {
+   "name": "dsh-deepseek-exa-hybrid-search",
+   "version": "1.1.3",
+   "range": ">=0.2.1-rc.4 <0.3.0-0",
+   "entry": "zztdandan/dsh-deepseek-exa-hybrid-search",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 160
+  },
+  {
+   "name": "dsh-deepsight",
+   "version": "0.6.1",
+   "range": "^0.2.2-rc.3",
+   "entry": "deeparchi-ai/dsh-deepsight",
+   "category": "skill",
+   "rcPinned": null,
+   "weekly": 160
+  },
+  {
+   "name": "dsh-expense-claim-check",
+   "version": "0.1.3",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "zjukop3/dsh-vertical-kit#dsh-expense-claim-check",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 159
+  },
+  {
+   "name": "dsh-ai-wiki",
+   "version": "0.1.2",
+   "range": "0.2.2-rc.5",
+   "entry": "pravets/dsh-ai-wiki",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 158
+  },
+  {
+   "name": "dsh-hide-workspaces",
+   "version": "1.0.1",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "Super-QAQ/dsh-hide-workspaces",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 158
+  },
+  {
+   "name": "dsh-test-report-check",
+   "version": "0.1.7",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "zjukop3/dsh-vertical-kit#dsh-test-report-check",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 158
+  },
+  {
+   "name": "dshgo-ego-remote",
+   "version": "0.1.1",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "entry": "xqe-bkflda/dshgo-ego-remote",
+   "category": "browser",
+   "rcPinned": null,
+   "weekly": 158
+  },
+  {
+   "name": "@hl3207/dsh-movie",
+   "version": "0.4.1",
+   "range": ">=0.2.1-0 <0.3.0-0 || >=0.2.2-0 <0.3.0-0",
+   "entry": "hl3207/dsh-movie",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 157
+  },
+  {
+   "name": "dsh-better-trajectory",
+   "version": "0.3.6",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "vlln/dsh-better-trajectory",
+   "category": "session",
+   "rcPinned": null,
+   "weekly": 157
+  },
+  {
+   "name": "dsh-state-notifier",
+   "version": "0.7.0",
+   "range": ">=0.2.0-rc.2 <0.3.0-0 || >=0.2.1-0 <0.3.0-0 || >=0.2.2-0 <0.3.0-0",
+   "entry": "HOPE-LGNF/dsh-state-notifier",
+   "category": "notify",
+   "rcPinned": null,
+   "weekly": 157
+  },
+  {
+   "name": "dsh-allow",
+   "version": "0.4.0",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "entry": "PerryLink/dsh-os#allow",
+   "category": "security",
+   "rcPinned": null,
+   "weekly": 156
+  },
+  {
+   "name": "dsh-license-check",
+   "version": "0.2.3",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "zjukop3/dsh-vertical-kit#dsh-license-check",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 156
+  },
+  {
+   "name": "dsh-spec-doc-check",
+   "version": "0.1.5",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "zjukop3/dsh-vertical-kit#dsh-spec-doc-check",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 156
+  },
+  {
+   "name": "dsh-conversation-completion-reminder",
+   "version": "1.0.1",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "beqikaer/dsh-conversation-completion-reminder",
+   "category": "notify",
+   "rcPinned": null,
+   "weekly": 155
+  },
+  {
+   "name": "dsh-daicat-pet",
+   "version": "0.1.0",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "entry": "Roilkl/dsh-daicat-pet",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 155
+  },
+  {
+   "name": "dsh-pwa-icon",
+   "version": "1.1.2",
+   "range": ">=0.2.2-rc.2 <0.3.0-0",
+   "entry": "feng-yifan/dsh-plugins#dsh-pwa-icon",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 155
+  },
+  {
+   "name": "dsh-brief-session-title",
+   "version": "0.2.2",
+   "range": ">=0.2.1-0 <0.3.0-0",
+   "entry": "Relethe/dsh-brief-session-title",
+   "category": "session",
+   "rcPinned": null,
+   "weekly": 154
+  },
+  {
+   "name": "dsh-agent-history-import",
+   "version": "1.0.1",
+   "range": ">=0.2.2-rc.3 <0.3.0-0",
+   "entry": "sirius2alpha/dsh-agent-history-import",
+   "category": "session",
+   "rcPinned": null,
+   "weekly": 153
+  },
+  {
+   "name": "dsh-browser-favorites",
+   "version": "0.1.0",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "entry": "GMLZYQZS/dsh-browser-favorites",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 153
+  },
+  {
+   "name": "dsh-decisions-board",
+   "version": "0.4.0",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "Sandwich-git/dsh-decisions-board",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 153
+  },
+  {
+   "name": "dsh-image-rescue",
+   "version": "0.1.0",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "entry": "yhm138/dsh-image-rescue",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 153
+  },
+  {
+   "name": "dsh-incident-report-check",
+   "version": "0.1.4",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "zjukop3/dsh-vertical-kit#dsh-incident-report-check",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 153
+  },
+  {
+   "name": "dsh-output-budget",
+   "version": "0.2.2",
+   "range": "^0.2.3-alpha.2",
+   "entry": "YOMXXX/dsh-output-budget",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 153
+  },
+  {
+   "name": "dsh-agent-hints",
+   "version": "0.4.0",
+   "range": "0.2.2-rc.1",
+   "entry": "evan7ang/dsh-agent-hints",
+   "category": "model",
+   "rcPinned": null,
+   "weekly": 152
+  },
+  {
+   "name": "dsh-migration-guide-check",
+   "version": "0.1.5",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "zjukop3/dsh-vertical-kit#dsh-migration-guide-check",
+   "category": "docs",
+   "rcPinned": null,
+   "weekly": 152
+  },
+  {
+   "name": "dsh-real-whale-pet",
+   "version": "1.0.0",
+   "range": ">=0.2.1-rc.1 <0.3.0-0",
+   "entry": "ligap123/dsh-real-whale-pet",
+   "category": "fun",
+   "rcPinned": null,
+   "weekly": 152
+  },
+  {
+   "name": "dsh-windows-mcp-lite",
+   "version": "1.0.0",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "entry": "sheilacraig/dsh-windows-mcp-lite",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 152
+  },
+  {
+   "name": "dsh-ccode",
+   "version": "1.1.0",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "entry": "serein772/dsh-ccode",
+   "category": "model",
+   "rcPinned": null,
+   "weekly": 151
+  },
+  {
+   "name": "dsh-stay-calm",
+   "version": "1.0.0",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "entry": "hosinonisiki/dsh-stay-calm",
+   "category": "fun",
+   "rcPinned": null,
+   "weekly": 151
+  },
+  {
+   "name": "dsh-wage-pet",
+   "version": "1.0.1",
+   "range": ">=0.2.0-rc.1 <0.3.0-0 || >=0.2.1-rc.1 <0.3.0-0 || >=0.2.2-rc.1 <0.3.0-0 || >=0.2.3-rc.1 <0.3.0-0",
+   "entry": "liujinyang035-ops/dsh-wage-pet",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 151
+  },
+  {
+   "name": "@captainyufei/dsh-dock",
+   "version": "0.3.17",
+   "range": "0.2.1-rc.5 || >=0.2.2-rc.1 <0.2.3-0",
+   "entry": "captainyufei/dsh-dock",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 150
+  },
+  {
+   "name": "dsh-checkpoints",
+   "version": "2.1.1",
+   "range": "^0.2.1-rc.3",
+   "entry": "tower666/dsh-checkpoints",
+   "category": "session",
+   "rcPinned": null,
+   "weekly": 150
+  },
+  {
+   "name": "plugin-patch-keeper",
+   "version": "0.1.0",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "entry": "Newgolem-gg/plugin-patch-keeper",
+   "category": "dev",
+   "rcPinned": null,
+   "weekly": 150
+  },
+  {
+   "name": "rss-pal-dsh",
+   "version": "0.1.2",
+   "range": ">=0.2.1-rc.5 <0.3.0-0",
+   "entry": "morefreeze/dsh-plugin-rss-pal",
+   "category": "docs",
+   "rcPinned": null,
+   "weekly": 150
+  },
+  {
+   "name": "@goodjin2/dsh-auto-resume",
+   "version": "0.1.0",
+   "range": ">=0.2.1-rc.2 <0.3",
+   "entry": "goodjin/dsh-auto-resume",
+   "category": "session",
+   "rcPinned": null,
+   "weekly": 149
+  },
+  {
+   "name": "dsh-little-widgets",
+   "version": "0.7.2",
+   "range": ">=0.2.2-rc.3 <0.3.0-0",
+   "entry": "Howell5/dsh-little-widgets",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 149
+  },
+  {
+   "name": "dsh-my-computer",
+   "version": "0.2.0",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "ymf2317-tech/dsh-my-computer",
+   "category": "remote",
+   "rcPinned": null,
+   "weekly": 149
+  },
+  {
+   "name": "dsh-outbound",
+   "version": "0.1.1",
+   "range": ">=0.2.1-rc.2 <0.3.0-0 || >=0.2.2-rc.1 <0.3.0-0 || >=0.2.3-rc.1 <0.3.0-0 || >=0.2.4-rc.1 <0.3.0-0",
+   "entry": "shu-224224/dsh-outbound",
+   "category": "security",
+   "rcPinned": null,
+   "weekly": 149
+  },
+  {
+   "name": "dsh-plugin-mcp-switch",
+   "version": "1.0.0",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "entry": "yoyococo1234/dsh-plugin-mcp-switch",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 149
+  },
+  {
+   "name": "dsh-structured-output",
+   "version": "1.2.9",
+   "range": "0.2.2-rc.5",
+   "entry": "superltmajor-pixel/dsh-structured-output",
+   "category": "identity",
+   "rcPinned": null,
+   "weekly": 149
+  },
+  {
+   "name": "dsh-voice-input-ru",
+   "version": "0.1.1",
+   "range": ">=0.2.1-rc.1 <0.3.0-0",
+   "entry": "VToropov1337/dsh-voice-input-ru",
+   "category": "voice",
+   "rcPinned": null,
+   "weekly": 149
+  },
+  {
+   "name": "dsh-weekly-report-check",
+   "version": "0.1.5",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "zjukop3/dsh-vertical-kit#dsh-weekly-report-check",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 149
+  },
+  {
+   "name": "dsh-bilibili_video-study_buddy",
+   "version": "0.1.5",
+   "range": ">=0.2.0-rc.2 <0.3.0-0",
+   "entry": "aaarookie/dsh-bilibili_video-study_buddy#plugin",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 148
+  },
+  {
+   "name": "dsh-error-lessons",
+   "version": "0.1.5",
+   "range": ">=0.2.2-rc.1 <0.2.3-0",
+   "entry": "EdmundZhangzy/dsh-error-lessons",
+   "category": "memory",
+   "rcPinned": null,
+   "weekly": 147
+  },
+  {
+   "name": "dsh-hashcheck",
+   "version": "0.1.5",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "zjukop3/dsh-verify-kit#dsh-hashcheck",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 147
+  },
+  {
+   "name": "dsh-image-scope",
+   "version": "0.0.1",
+   "range": ">=0.2.1-rc.5 <0.3.0-0 || >=0.2.2-rc.1 <0.3.0-0",
+   "entry": "olivine13/dsh-image-scope",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 147
+  },
+  {
+   "name": "dsh-jp-vocab",
+   "version": "1.2.0",
+   "range": "^0.2.2-rc.1",
+   "entry": "chuuu4536-gh/dsh-jp-vocab",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 146
+  },
+  {
+   "name": "dsh-latex-live",
+   "version": "1.1.0",
+   "range": "0.2.2-rc.5",
+   "entry": "paranoidPhantom/dsh-latex-live",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 146
+  },
+  {
+   "name": "dsh-dockerfile-check",
+   "version": "0.1.3",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "zjukop3/dsh-vertical-kit#dsh-dockerfile-check",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 145
+  },
+  {
+   "name": "dsh-work-eta",
+   "version": "1.0.0",
+   "range": ">=0.2.2-rc.3 <0.3.0-0",
+   "entry": "caobanheitu/dsh-work-eta",
+   "category": "workflow",
+   "rcPinned": null,
+   "weekly": 145
+  },
+  {
+   "name": "@jidekaixin2dian/dsh-run-receipt",
+   "version": "0.1.0-beta.2",
+   "range": ">=0.2.2-rc.1 <0.2.3",
+   "entry": "jidekaixin2dian/dsh-run-receipt",
+   "category": "workflow",
+   "rcPinned": null,
+   "weekly": 143
+  },
+  {
+   "name": "dsh-go-caveman",
+   "version": "0.1.1",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "entry": "wangtianyi00001-pixel/dsh-go-caveman",
+   "category": "usage",
+   "rcPinned": null,
+   "weekly": 143
+  },
+  {
+   "name": "dsh-pomodoro-box",
+   "version": "1.2.4",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "entry": "WU55UY/dsh-pomodoro-box",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 143
+  },
+  {
+   "name": "dsh-privacy-notice-check",
+   "version": "0.1.5",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "zjukop3/dsh-vertical-kit#dsh-privacy-notice-check",
+   "category": "docs",
+   "rcPinned": null,
+   "weekly": 143
+  },
+  {
+   "name": "dsh-session-retitle",
+   "version": "1.0.0",
+   "range": ">=0.2.2-rc.3 <0.3.0-0",
+   "entry": "sirius2alpha/dsh-session-retitle",
+   "category": "session",
+   "rcPinned": null,
+   "weekly": 143
+  },
+  {
+   "name": "dsh-bug-report-check",
+   "version": "0.1.4",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "zjukop3/dsh-vertical-kit#dsh-bug-report-check",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 142
+  },
+  {
+   "name": "dsh-littlestar-anything-voice",
+   "version": "1.12.8",
+   "range": ">=0.1.7-rc.1 <0.3.0-0",
+   "entry": "小星辰任意语音",
+   "category": "voice",
+   "rcPinned": null,
+   "weekly": 142
+  },
+  {
+   "name": "dsh-session-rehome",
+   "version": "0.2.0",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "entry": "byChen47/dsh-session-rehome",
+   "category": "session",
+   "rcPinned": null,
+   "weekly": 140
+  },
+  {
+   "name": "dsh-event-fix",
+   "version": "0.3.2",
+   "range": ">=0.2.0-rc.2 <0.2.1",
+   "entry": "SSHOOTING/dsh-event-fix",
+   "category": "usage",
+   "rcPinned": null,
+   "weekly": 139
+  },
+  {
+   "name": "dsh-plugin-zhixing-ark-video-script",
+   "version": "1.1.0",
+   "range": ">=0.2.2-rc.2 <0.3.0-0",
+   "entry": "geyaovip/zhixing-ark-dsh-plugins#product-video-script",
+   "category": "skill",
+   "rcPinned": null,
+   "weekly": 138
+  },
+  {
+   "name": "dsh-conversation-branch",
+   "version": "0.1.0",
+   "range": ">=0.2.1-rc.3 <0.3.0-0",
+   "entry": "saulgoodman174/dsh-conversation-branch",
+   "category": "session",
+   "rcPinned": null,
+   "weekly": 137
+  },
+  {
+   "name": "dsh-go-codegraph",
+   "version": "0.1.2",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "entry": "wangtianyi00001-pixel/dsh-go-codegraph",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 137
+  },
+  {
+   "name": "@chenhao6682108/dsh-skill-xiaohongshu-publish",
+   "version": "0.1.1",
+   "range": ">=0.1.2-rc.1 <0.2.0",
+   "entry": "chenhao6682108/dsh-skill-xiaohongshu-publish",
+   "category": "skill",
+   "rcPinned": null,
+   "weekly": 136
+  },
+  {
+   "name": "dsh-plugin-brand-custom",
+   "version": "0.1.0",
+   "range": ">=0.1.7-rc.1 <0.1.8-0 || >=0.2.0-rc.1 <0.3.0-0",
+   "entry": "lzpway-jpg/dsh-plugin-brand-custom",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 136
+  },
+  {
+   "name": "dsh-insurance-advisor",
+   "version": "0.1.0",
+   "range": ">=0.2.1-rc.1 <0.3.0-0",
+   "entry": "MagicTangOps/dsh-insurance-advisor",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 135
+  },
+  {
+   "name": "dsh-incremental",
+   "version": "0.1.0",
+   "range": "0.1.0-rc.6 || 0.2.2-rc.2",
+   "entry": "hg1048596-pixel/dsh-incremental",
+   "category": "dev",
+   "rcPinned": [
+    "0.1.0-rc.6",
+    "0.2.2-rc.2"
+   ],
+   "weekly": 134
+  },
+  {
+   "name": "dsh-heat-panel",
+   "version": "0.1.1",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "entry": "wangtianyi00001-pixel/dsh-heat-panel",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 132
+  },
+  {
+   "name": "dsh-perf-report-check",
+   "version": "0.1.2",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "zjukop3/dsh-vertical-kit#dsh-perf-report-check",
+   "category": "docs",
+   "rcPinned": null,
+   "weekly": 132
+  },
+  {
+   "name": "dsh-session-digest",
+   "version": "0.1.0",
+   "range": ">=0.2.2-0 <0.3.0-0",
+   "entry": "dengwei84/dsh-session-digest",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 130
+  },
+  {
+   "name": "dsh-task-sidebar",
+   "version": "0.10.6",
+   "range": "0.2.2-rc.5",
+   "entry": "superltmajor-pixel/dsh-task-sidebar",
+   "category": "session",
+   "rcPinned": null,
+   "weekly": 130
+  },
+  {
+   "name": "dsh-workspaces-scroll",
+   "version": "0.1.3",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "Jimmm-Yuuu/dsh-workspaces-scroll",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 130
+  },
+  {
+   "name": "gemus-dsh-plugin",
+   "version": "0.2.13",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "Gemus-AI/gemus-dsh-plugin",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 130
+  },
+  {
+   "name": "dsh-history-window",
+   "version": "1.0.0",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "ku4nc4/dsh-history-window",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 129
+  },
+  {
+   "name": "dsh-research-kit",
+   "version": "0.3.0",
+   "range": ">=0.1.7-0 <0.1.8-0 || >=0.2.0-0 <0.2.3-0",
+   "entry": "fsrmqi/dsh-research-kit",
+   "category": "workflow",
+   "rcPinned": null,
+   "weekly": 129
+  },
+  {
+   "name": "dsh-artcraft-preview-panel",
+   "version": "0.1.6",
+   "range": "^0.2.1-rc.3",
+   "entry": "lznnnnn1998/dsh-artcraft#preview-panel",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 128
+  },
+  {
+   "name": "@wuxiaomu/dsh-quick-reply",
+   "version": "1.0.0",
+   "range": ">=0.1.0-rc.6 <0.3.0-0",
+   "entry": "WuXiaoMuer/dsh-quick-reply",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 127
+  },
+  {
+   "name": "dsh-radeon-capacity",
+   "version": "0.1.2",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "entry": "lcy362/dsh-radeon-capacity",
+   "category": "model",
+   "rcPinned": null,
+   "weekly": 127
+  },
+  {
+   "name": "dsh-study-tools",
+   "version": "0.2.6",
+   "range": "0.2.2-rc.5",
+   "entry": "AXTUT/dsh-study-tools",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 126
+  },
+  {
+   "name": "dsh-contributing-check",
+   "version": "0.1.2",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "zjukop3/dsh-vertical-kit#dsh-contributing-check",
+   "category": "docs",
+   "rcPinned": null,
+   "weekly": 124
+  },
+  {
+   "name": "dsh-model-capability-sync",
+   "version": "0.2.1",
+   "range": "^0.2.1-rc.2",
+   "entry": "zyi07/dsh-model-capability-sync",
+   "category": "model",
+   "rcPinned": null,
+   "weekly": 123
+  },
+  {
+   "name": "dsh-plugin-sync-github",
+   "version": "1.0.0",
+   "range": ">=0.2.1-rc.2 <0.3.0-0 || >=0.2.2-rc.1 <0.3.0-0",
+   "entry": "shihangya/plugin-sync",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 120
+  },
+  {
+   "name": "dsh-plugin-zhixing-ark-crm",
+   "version": "1.2.0",
+   "range": ">=0.2.2-rc.2 <0.3.0-0",
+   "entry": "geyaovip/zhixing-ark-dsh-plugins#crm",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 119
+  },
+  {
+   "name": "dsh-plugin-zhixing-ark-erp",
+   "version": "1.2.0",
+   "range": ">=0.2.2-rc.2 <0.3.0-0",
+   "entry": "geyaovip/zhixing-ark-dsh-plugins#erp",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 119
+  },
+  {
+   "name": "dsh-latex-input",
+   "version": "0.1.3",
+   "range": "0.2.2-rc.5",
+   "entry": "AXTUT/dsh-latex-input",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 117
+  },
+  {
+   "name": "dsh-plugin-zhixing-ark-mes",
+   "version": "1.2.0",
+   "range": ">=0.2.2-rc.2 <0.3.0-0",
+   "entry": "geyaovip/zhixing-ark-dsh-plugins#mes",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 117
+  },
+  {
+   "name": "dsh-scoped-rules",
+   "version": "1.0.1",
+   "range": "^0.2.2-rc.5",
+   "entry": "YohannHommet/dsh-scoped-rules",
+   "category": "memory",
+   "rcPinned": null,
+   "weekly": 117
+  },
+  {
+   "name": "dsh-turn-toc",
+   "version": "0.1.1",
+   "range": ">=0.2.2-0 <0.3.0-0",
+   "entry": "nightzas/dsh-turn-toc",
+   "category": "session",
+   "rcPinned": null,
+   "weekly": 117
+  },
+  {
+   "name": "dsh-token-burn",
+   "version": "0.1.2",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "entry": "bingo5718/dsh-token-burn",
+   "category": "usage",
+   "rcPinned": null,
+   "weekly": 116
+  },
+  {
+   "name": "dsh-approval-pop",
+   "version": "0.3.0",
+   "range": "^0.2.2-rc.5",
+   "entry": "silverglowGalike/dsh-approval-popup",
+   "category": "security",
+   "rcPinned": null,
+   "weekly": 115
+  },
+  {
+   "name": "dsh-header-dock",
+   "version": "0.2.2",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "ymf2317-tech/dsh-header-dock",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 115
+  },
+  {
+   "name": "dsh-linko",
+   "version": "0.1.0-alpha.2",
+   "range": "0.2.2-rc.5 || 0.2.3-alpha.3",
+   "entry": "GuoMonth/dsh-linko#node",
+   "category": "workflow",
+   "rcPinned": null,
+   "weekly": 115
+  },
+  {
+   "name": "dsh-memory-map",
+   "version": "0.1.0",
+   "range": ">=0.2.2-rc.1 <0.2.3-0",
+   "entry": "li1378380/dsh-memory-map",
+   "category": "memory",
+   "rcPinned": null,
+   "weekly": 114
+  },
+  {
+   "name": "dsh-rtl-flow",
+   "version": "0.3.0",
+   "range": "0.2.2-rc.1",
+   "entry": "wanghao815/dsh-rtl-flow",
+   "category": "workflow",
+   "rcPinned": null,
+   "weekly": 114
+  },
+  {
+   "name": "dsh-plugin-zhixing-ark-geo",
+   "version": "1.2.0",
+   "range": ">=0.2.2-rc.2 <0.3.0-0",
+   "entry": "geyaovip/zhixing-ark-dsh-plugins#geo",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 113
+  },
+  {
+   "name": "dsh-sidebar-wallet",
+   "version": "0.2.8",
+   "range": ">=0.2.1-rc.1 <0.3.0-0",
+   "entry": "chipcats/dsh-sidebar-wallet",
+   "category": "usage",
+   "rcPinned": null,
+   "weekly": 110
+  },
+  {
+   "name": "dsh-obsidian-memory",
+   "version": "1.0.1",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "entry": "maburykh-gif/dsh-plugins#obsidian-memory",
+   "category": "memory",
+   "rcPinned": null,
+   "weekly": 109
+  },
+  {
+   "name": "dsh-plugin-zsxq",
+   "version": "0.1.0",
+   "range": ">=0.2.0-rc.2 <0.2.1-0 || >=0.2.1-rc.1 <0.3.0-0",
+   "entry": "zhangcaiqian/dsh-plugin-zsxq",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 109
+  },
+  {
+   "name": "dsh-reverse-plugin",
+   "version": "0.8.0",
+   "range": "^0.2.1-rc.3",
+   "entry": "zhizhuodemao/ai-reverse-resources#reverse-plugin",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 109
+  },
+  {
+   "name": "dsh-skill-zsxq",
+   "version": "0.1.0",
+   "range": ">=0.2.0-rc.2 <0.2.1-0 || >=0.2.1-rc.1 <0.3.0-0",
+   "entry": "zhangcaiqian/zsxq-skill",
+   "category": "skill",
+   "rcPinned": null,
+   "weekly": 108
+  },
+  {
+   "name": "dsh-plugin-zhixing-ark-manufacturing",
+   "version": "1.2.0",
+   "range": ">=0.2.2-rc.2 <0.3.0-0",
+   "entry": "geyaovip/zhixing-ark-dsh-plugins#manufacturing",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 107
+  },
+  {
+   "name": "dsh-gme-test-generator",
+   "version": "0.2.0",
+   "range": ">=0.1.2-alpha.1 <0.2.0-0",
+   "entry": "nuaaweixinye/dsh-gme-test-generator",
+   "category": "workflow",
+   "rcPinned": null,
+   "weekly": 106
+  },
+  {
+   "name": "dsh-gov-audit",
+   "version": "0.1.0",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "entry": "wangtianyi00001-pixel/dsh-gov-audit",
+   "category": "security",
+   "rcPinned": null,
+   "weekly": 106
+  },
+  {
+   "name": "lara-dsh",
+   "version": "0.0.2",
+   "range": ">=0.2.2-rc.2 <0.2.3",
+   "entry": "pygent-ai/lara-dsh#dsh-lara",
+   "category": "agi",
+   "rcPinned": null,
+   "weekly": 105
+  },
+  {
+   "name": "dsh-conversation-artifacts",
+   "version": "0.1.0",
+   "range": ">=0.2.1-0 <0.3.0-0 || >=0.2.2-0 <0.3.0-0",
+   "entry": "weufuluo/dsh-conversation-artifacts",
+   "category": "session",
+   "rcPinned": null,
+   "weekly": 103
+  },
+  {
+   "name": "dsh-provider-label",
+   "version": "1.0.0",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "steindvart/dsh-provider-label",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 103
+  },
+  {
+   "name": "dshgo-dir-share",
+   "version": "1.0.0",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "entry": "xqe-bkflda/dshgo-dir-share",
+   "category": "remote",
+   "rcPinned": null,
+   "weekly": 102
+  },
+  {
+   "name": "dsh-plugin-logicmargin",
+   "version": "0.9.19",
+   "range": "0.2.2-rc.1",
+   "entry": "SunneeYang/LogicMargin#deepseek-harness",
+   "category": "workflow",
+   "rcPinned": null,
+   "weekly": 100
+  },
+  {
+   "name": "dsh-replay-reset",
+   "version": "0.1.3",
+   "range": "0.2.2-rc.1",
+   "entry": "PopCorey/dsh-replay-reset",
+   "category": "session",
+   "rcPinned": null,
+   "weekly": 97
+  },
+  {
+   "name": "@starnighter/dsh-rollback",
+   "version": "1.0.0",
+   "range": ">=0.2.2-rc.5 <0.3.0-0",
+   "entry": "starnighter/dsh-rollback",
+   "category": "session",
+   "rcPinned": null,
+   "weekly": 93
+  },
+  {
+   "name": "@dsh-llsa/web-collab",
+   "version": "0.2.2",
+   "range": "0.2.2-rc.1",
+   "entry": "TaoruiLiu19/DSH-LLSA#web-collab",
+   "category": "workflow",
+   "rcPinned": null,
+   "weekly": 92
+  },
+  {
+   "name": "dsh-skills-space",
+   "version": "0.2.2",
+   "range": ">=0.2.2-rc.1 <0.2.3-0",
+   "entry": "arch3rPro/Skills-Space#dsh-skills-space",
+   "category": "skill",
+   "rcPinned": null,
+   "weekly": 87
+  },
+  {
+   "name": "dsh-session-brief",
+   "version": "0.2.0",
+   "range": "^0.2.3-alpha.2",
+   "entry": "YOMXXX/dsh-session-brief",
+   "category": "session",
+   "rcPinned": null,
+   "weekly": 84
+  },
+  {
+   "name": "@dotv/dsh-canvas",
+   "version": "0.1.2",
+   "range": ">=0.2.1-rc.1 <0.3.0-0",
+   "entry": "dotv-ai/connectors#deepseek-harness",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 82
+  },
+  {
+   "name": "dsh-project-starter",
+   "version": "1.0.0",
+   "range": "0.2.2-rc.5",
+   "entry": "ChaseRabbit/project-starter#dsh",
+   "category": "skill",
+   "rcPinned": null,
+   "weekly": 81
+  },
+  {
+   "name": "dsh-incognito-mode",
+   "version": "1.1.1",
+   "range": "^0.2.2-rc.1",
+   "entry": "maburykh-gif/dsh-plugins#incognito-mode",
+   "category": "security",
+   "rcPinned": null,
+   "weekly": 77
+  },
+  {
+   "name": "dsh-plugin-package-check",
+   "version": "0.1.0",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "zjukop3/dsh-vertical-kit#dsh-plugin-package-check",
+   "category": "dev",
+   "rcPinned": null,
+   "weekly": 75
+  },
+  {
+   "name": "dsh-plugin-sim",
+   "version": "0.2.1",
+   "range": ">=0.2.1-rc.3 <0.3.0-0",
+   "entry": "EasonMWS/dsh-sim",
+   "category": "memory",
+   "rcPinned": null,
+   "weekly": 74
+  },
+  {
+   "name": "dsh-plugin-polish",
+   "version": "0.1.1",
+   "range": ">=0.2.0-rc.2 <0.2.1",
+   "entry": "SSHOOTING/dsh-polish",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": 73
+  },
+  {
+   "name": "dsh-english-notes-wall",
+   "version": "1.18.1",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "wincharm001/english-notes-wall#english-notes-wall",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 72
+  },
+  {
+   "name": "dsh-tavily-mcp",
+   "version": "0.1.2",
+   "range": ">=0.2.1-rc.2 <0.3.0-0 || >=0.2.2-0 <0.3.0-0",
+   "entry": "NingYuanLee/dsh-tavily-mcp",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": 0
+  },
+  {
+   "name": "@hanxu131/dsh-zotero",
+   "version": "0.2.3",
+   "range": ">=0.2.3-alpha.2 <0.3.0-0",
+   "entry": "ECHOUniverse/dsh-zoteroplugin",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@hellonil/dsh-rollback",
+   "version": "0.1.1",
+   "range": "0.2.2-rc.5 || 0.2.3-alpha.2",
+   "entry": "hellonil/dsh-rollback",
+   "category": "session",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@hellonil/dsh-whiteboard",
+   "version": "0.1.1",
+   "range": "0.2.2-rc.5 || 0.2.3-alpha.2",
+   "entry": "hellonil/dsh-whiteboard",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@hermitkit/dsh-hermitkit-channel-connector",
+   "version": "0.3.10",
+   "range": ">=0.2.0-0 <0.2.1-0 || >=0.2.1-0 <0.2.2-0 || >=0.2.2-0 <0.2.3-0 || >=0.2.3-0 <0.2.4-0",
+   "entry": "HermitKit/dsh-hermitkit-channel-connector",
+   "category": "remote",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@hhuangpanda/dsh-automation",
+   "version": "0.3.40",
+   "range": "0.1.7-rc.2 || 0.2.0-rc.1 || 0.2.0-rc.2 || >=0.2.1-rc.1 <0.2.1 || >=0.2.2-rc.1 <0.2.2 || >=0.2.3-alpha.1 <0.2.3",
+   "entry": "hhuangpanda/dsh-automation",
+   "category": "workflow",
+   "rcPinned": [
+    "0.1.7-rc.2",
+    "0.2.0-rc.1",
+    "0.2.0-rc.2"
+   ],
+   "weekly": null
+  },
+  {
+   "name": "@huanhuan123/dsh-prompt-optimizer",
+   "version": "1.2.3",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "entry": "qwh15622336051/dsh-prompt-optimizer",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@hui-xu-ai/dsh-wensu",
+   "version": "0.20.4",
+   "range": "0.3.0-rc.1",
+   "entry": "hui-xu-ai/wensu#dsh-wensu",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@huiliyi37/dsh-tianshu-tui",
+   "version": "1.0.0-rc.10",
+   "range": ">=0.2.2-rc.3 <0.3.0-0",
+   "entry": "huiliyi37/dsh-tianshu-tui",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@huliux/dsh-asr-plugin",
+   "version": "0.1.7",
+   "range": "0.2.0-rc.2 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.5 || >=0.2.2-rc.1 <0.2.3-0 || 0.3.0-rc.1",
+   "entry": "huliux/dsh-asr-plugin",
+   "category": "voice",
+   "rcPinned": [
+    "0.2.0-rc.2",
+    "0.2.1-rc.2",
+    "0.2.1-rc.3",
+    "0.2.1-rc.5",
+    "0.3.0-rc.1"
+   ],
+   "weekly": null
+  },
+  {
+   "name": "@huoweifang/dsh-ops-pro",
+   "version": "1.1.1",
+   "range": ">=0.2.2-rc.1 <0.2.3-0",
+   "entry": "IsaacHuo/dsh-ops-pro",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@ictrek/dsh-tool-audio-transcription",
+   "version": "0.1.2",
+   "range": "0.2.2-rc.1",
+   "entry": "ictrektech/V-yovoice#tool-audio-transcription",
+   "category": "voice",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@iggylove/dsh-docs",
+   "version": "1.1.0",
+   "range": ">=0.2.2-0 <0.3.0-0",
+   "entry": "iggypcnfsky/dsh-docs",
+   "category": "docs",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@iggylove/dsh-sheets",
+   "version": "1.0.0",
+   "range": ">=0.2.2-0 <0.3.0-0",
+   "entry": "iggypcnfsky/dsh-sheets",
+   "category": "docs",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@infcel/dsh-prompt-optimizer",
+   "version": "1.1.3",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "entry": "infcel/dsh-prompt-optimizer",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@isdou/dsh-journal",
+   "version": "0.1.4",
+   "range": "0.2.2-rc.3",
+   "entry": "isdou/dsh-journal",
+   "category": "session",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@ising-tech/isingq-dsh-plugin",
+   "version": "0.9.1",
+   "range": ">=0.1.0-rc.7 <0.3.0-0",
+   "entry": "ising-tech/isingq-toolkit#dsh-plugin",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@istarry/dsh-edit-regen",
+   "version": "0.1.11",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "entry": "iStarryDust/dsh-edit-regen",
+   "category": "session",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@istarry/dsh-ui-liquid-glass",
+   "version": "0.1.8",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "entry": "iStarryDust/dsh-ui-liquid-glass",
+   "category": "theme",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@jayyuen66/dsh-danger-guard",
+   "version": "0.1.26",
+   "range": "^0.2.3-alpha.4",
+   "entry": "JayYuen666/dsh-danger-guard",
+   "category": "security",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@jayyuen66/dsh-dir-prep-organize",
+   "version": "0.1.19",
+   "range": "^0.2.3-alpha.4",
+   "entry": "JayYuen666/dsh-dir-prep-organize",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@jayyuen66/dsh-lesson-loop",
+   "version": "0.1.20",
+   "range": "^0.2.3-alpha.4",
+   "entry": "JayYuen666/dsh-lesson-loop",
+   "category": "memory",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@jayyuen66/dsh-ocr-review",
+   "version": "0.1.26",
+   "range": "^0.2.3-alpha.4",
+   "entry": "JayYuen666/dsh-ocr-review",
+   "category": "git",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@jayyuen66/dsh-session-rescue",
+   "version": "0.1.21",
+   "range": "^0.2.3-alpha.4",
+   "entry": "JayYuen666/dsh-session-rescue",
+   "category": "session",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@jayyuen66/dsh-zvec-grep",
+   "version": "0.1.25",
+   "range": "^0.2.3-alpha.4",
+   "entry": "JayYuen666/dsh-zvec-grep",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@jcs130/dsh-minecraft-agent",
+   "version": "0.3.0-rc.26",
+   "range": "^0.2.0-rc.2 || ^0.2.1-rc.2",
+   "entry": "jcs130/dsh-minecraft-agent",
+   "category": "fun",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@jhcai11/oh-my-dsh",
+   "version": "0.1.9",
+   "range": "^0.2.1-rc.5",
+   "entry": "SeveNOlogy7/oh-my-dsh",
+   "category": "workflow",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@jianlong-ww/dsh-explorer-editor",
+   "version": "0.1.2",
+   "range": "^0.2.1-rc.5",
+   "entry": "jianlong-ww/dsh-explorer-editor",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@jidekaixin2dian/dsh-recall-search",
+   "version": "0.1.0",
+   "range": "0.2.3-alpha.2",
+   "entry": "jidekaixin2dian/dsh-recall-search",
+   "category": "session",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@jiyr0119/dsh-plugin-starter",
+   "version": "0.6.0",
+   "range": ">=0.2.2-rc.5 <0.3.0-0",
+   "entry": "Jiyr0119/dsh-plugin-starter",
+   "category": "dev",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@jossionliu/workbench",
+   "version": "0.8.5",
+   "range": ">=0.2.1-rc.0 <0.3.0-0",
+   "entry": "天工（dsh-tiangong）",
+   "category": "workflow",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@jwbo6/dsh-rea",
+   "version": "7.0.0",
+   "range": "^0.1.5-rc.3 || ^0.2.0-rc.2 || ^0.2.1-rc.1 || ^0.2.2-rc.1 || ^0.2.3-alpha.2",
+   "entry": "JeremyWangCY/dsh-rea",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@kiritoko1029/dsh-multi-agent",
+   "version": "0.14.0",
+   "range": "0.2.2-rc.5",
+   "entry": "kiritoko1029/dsh-multi-agent",
+   "category": "workflow",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@kirkchinese/dsh-citeciter",
+   "version": "0.9.0-beta.14",
+   "range": ">=0.2.0-rc.2 <0.2.3-0",
+   "entry": "kirkchinese/CiteCiter#citeciter",
+   "category": "session",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@kutebai/dsh-keelwatch",
+   "version": "0.4.3",
+   "range": ">=0.2.1-0 <0.3.0-0",
+   "entry": "kute/dsh-keelwatch",
+   "category": "dev",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@kyoukisu/dsh-rich-ui",
+   "version": "0.6.2",
+   "range": "^0.2.0-rc.1 || ^0.2.1-rc.1",
+   "entry": "kyoukisu/dsh-rich-ui",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@leaf233/dsh-model-gateway",
+   "version": "1.2.2",
+   "range": "0.1.2-rc.1 || ^0.1.5-rc.2 || ^0.1.6-alpha.1 || ^0.1.7-alpha.1 || ^0.2.0-rc.1",
+   "entry": "Leafyezi233/dsh-model-gateway",
+   "category": "model",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@libraqg/dsh-memories",
+   "version": "0.1.0",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "Libraqg/dsh-memories",
+   "category": "memory",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@littlepress/dsh",
+   "version": "1.2.0",
+   "range": "0.2.2-rc.3 || 0.2.2-rc.5 || 0.2.3-alpha.3",
+   "entry": "BinaryTape/LittlePress#dsh",
+   "category": "ui",
+   "rcPinned": [
+    "0.2.2-rc.3",
+    "0.2.2-rc.5"
+   ],
+   "weekly": null
+  },
+  {
+   "name": "@liuyu-f/dsh-plugin-session-cascade-delete",
+   "version": "1.0.9",
+   "range": ">=0.2.0-rc.0 <0.3.0-0",
+   "entry": "liuyu-f/dsh-plugin-session-cascade-delete",
+   "category": "session",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@lostgost/dsh-timezone-set",
+   "version": "0.5.3",
+   "range": "^0.2.2-rc.5 || 0.3.0-rc.1 || 0.3.0-rc.2",
+   "entry": "lostgost888/dsh-timezone-set",
+   "category": "ui",
+   "rcPinned": [
+    "0.3.0-rc.1",
+    "0.3.0-rc.2"
+   ],
+   "weekly": null
+  },
+  {
+   "name": "@loveandbeepbrother/dsh-galatea",
+   "version": "0.1.0-preview.6",
+   "range": ">=0.2.2-rc.5 <0.3.0-0",
+   "entry": "loveandbeepbrother/dsh-galatea#framework",
+   "category": "memory",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@loveandbeepbrother/dsh-galatea-agent-sdk",
+   "version": "0.1.0-preview.6",
+   "range": ">=0.2.2-rc.5 <0.3.0-0",
+   "entry": "loveandbeepbrother/dsh-galatea#agent-sdk",
+   "category": "model",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@loveandbeepbrother/dsh-galatea-channels",
+   "version": "0.1.0-preview.6",
+   "range": ">=0.2.2-rc.5 <0.3.0-0",
+   "entry": "loveandbeepbrother/dsh-galatea#message-channels",
+   "category": "remote",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@loveandbeepbrother/dsh-galatea-cli",
+   "version": "0.1.0-preview.6",
+   "range": ">=0.2.2-rc.5 <0.3.0-0",
+   "entry": "loveandbeepbrother/dsh-galatea#cli",
+   "category": "model",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@loveandbeepbrother/dsh-galatea-delegate",
+   "version": "0.1.0-preview.6",
+   "range": ">=0.2.2-rc.5 <0.3.0-0",
+   "entry": "loveandbeepbrother/dsh-galatea#delegate",
+   "category": "workflow",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@loveandbeepbrother/dsh-galatea-project-tasks",
+   "version": "0.1.0-preview.6",
+   "range": ">=0.2.2-rc.5 <0.3.0-0",
+   "entry": "loveandbeepbrother/dsh-galatea#project-tasks",
+   "category": "workflow",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@loveandbeepbrother/dsh-galatea-team",
+   "version": "0.1.0-preview.6",
+   "range": ">=0.2.2-rc.5 <0.3.0-0",
+   "entry": "loveandbeepbrother/dsh-galatea#team",
+   "category": "workflow",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@loveandbeepbrother/dsh-tts-service",
+   "version": "0.1.0",
+   "range": ">=0.2.1-rc.3 <0.3.0-0",
+   "entry": "loveandbeepbrother/dsh-tts-service",
+   "category": "voice",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@lovedolove/veyra",
+   "version": "0.9.5",
+   "range": ">=0.1.2-rc.1 <0.3.0-0",
+   "entry": "LoveDoLove/Veyra",
+   "category": "memory",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@lovenndme/dsh-skill-panel",
+   "version": "0.1.3",
+   "range": ">=0.2.1-rc.5 <0.3.0-0",
+   "entry": "Lovenndme/dsh-skill-panel",
+   "category": "skill",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@lovenndme/dsh-workspace-memory",
+   "version": "0.8.5",
+   "range": ">=0.2.1-rc.5 <0.3.0-0",
+   "entry": "Lovenndme/dsh-workspace-memory",
+   "category": "memory",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@mjc030225/dsh-prompt-polish",
+   "version": "0.1.6",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "mjc030225/dsh-prompt-polish",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@mogragsigma/dsh-dual-host-plugin",
+   "version": "2.0.1",
+   "range": ">=0.2.1-rc.5 <0.2.2-0 || >=0.2.2-rc.1 <0.2.3-0",
+   "entry": "mogragsigma/dsh-dual-host-plugin",
+   "category": "workflow",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@mokuyoaxis/agent-guard",
+   "version": "0.3.8",
+   "range": "0.1.5-rc.1 || 0.2.0-rc.2 || 0.2.1-alpha.4 || 0.2.2-rc.5 || 0.3.0-alpha.1",
+   "entry": "agent-guard-for-dsh",
+   "category": "security",
+   "rcPinned": [
+    "0.1.5-rc.1",
+    "0.2.0-rc.2",
+    "0.2.2-rc.5"
+   ],
+   "weekly": null
+  },
+  {
+   "name": "@mokuyoaxis/dsh-iris",
+   "version": "0.3.6",
+   "range": "0.1.2-rc.1 || 0.1.5-rc.1 || 0.1.5-rc.2 || 0.1.5-rc.3 || 0.1.7-rc.1 || 0.1.7-rc.2 || 0.2.0-rc.1 || 0.2.0-rc.2 || 0.2.1-alpha.1 || 0.2.1-alpha.2 || 0.2.1-alpha.3 || 0.2.1-alpha.4 || 0.2.1-alpha.5 || 0.2.1-rc.1 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.4 || 0.2.1-rc.5 || 0.2.2-alpha.2 || 0.2.2-alpha.3 || 0.2.2-rc.1 || 0.2.2-rc.2 || 0.2.2-rc.3 || 0.2.2-rc.4 || 0.2.2-rc.5",
+   "entry": "mokuyoaxis/dsh-iris",
+   "category": "tools",
+   "rcPinned": [
+    "0.1.2-rc.1",
+    "0.1.5-rc.1",
+    "0.1.5-rc.2",
+    "0.1.5-rc.3",
+    "0.1.7-rc.1",
+    "0.1.7-rc.2",
+    "0.2.0-rc.1",
+    "0.2.0-rc.2",
+    "0.2.1-rc.1",
+    "0.2.1-rc.2",
+    "0.2.1-rc.3",
+    "0.2.1-rc.4",
+    "0.2.1-rc.5",
+    "0.2.2-rc.1",
+    "0.2.2-rc.2",
+    "0.2.2-rc.3",
+    "0.2.2-rc.4",
+    "0.2.2-rc.5"
+   ],
+   "weekly": null
+  },
+  {
+   "name": "@morsewayne/dsh-agy-acp",
+   "version": "2.6.2",
+   "range": "^0.2.3-alpha.4",
+   "entry": "MorseWayne/dsh-agy-acp",
+   "category": "model",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@morsewayne/dsh-permission",
+   "version": "0.2.0",
+   "range": "0.2.3-alpha.3",
+   "entry": "MorseWayne/dsh-permission",
+   "category": "security",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@mpd-dsh/mpd",
+   "version": "0.22.0",
+   "range": ">=0.2.1-rc.5 <0.3.0-0 || 0.3.0-alpha.1 || 0.3.0-rc.1",
+   "entry": "HaroldZ32/My-Power-Dsh",
+   "category": "workflow",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@nanchengyezi/dsh-envdoctor",
+   "version": "0.2.3",
+   "range": ">=0.2.1-rc.1 <0.2.2-0",
+   "entry": "Nannanyeye/dsh-envdoctor",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@nanoshiki/dsh-anki",
+   "version": "2.3.2",
+   "range": "^0.2.1-rc.2",
+   "entry": "NanoShiki/dsh-anki",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@neptune810/dsh-model-router",
+   "version": "1.1.2",
+   "range": ">=0.1.7-rc.2 <0.2.0",
+   "entry": "Neptune810/dsh-model-router",
+   "category": "model",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@nicematrix/omnifire-dsh-plugin",
+   "version": "0.1.1",
+   "range": ">=0.2.3-alpha.1 <0.3.0-0",
+   "entry": "NiceMatrix-Technologies/omnifire-dsh-plugin",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@nzlov/dsh-acp",
+   "version": "0.2.2",
+   "range": "0.2.2-rc.5 || 0.3.0-rc.1 || 0.3.0-rc.2",
+   "entry": "nzlov/dsh-acp",
+   "category": "model",
+   "rcPinned": [
+    "0.2.2-rc.5",
+    "0.3.0-rc.1",
+    "0.3.0-rc.2"
+   ],
+   "weekly": null
+  },
+  {
+   "name": "@one-dragon/dsh-rules-manager",
+   "version": "0.3.1",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "one-dragon/dsh-rules-manager",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@opsingularity/dsh-turn-recycle",
+   "version": "2.2.4",
+   "range": ">=0.2.1-rc.5 <0.3.0-0",
+   "entry": "Op-Singularity/dsh-turn-recycle",
+   "category": "session",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@oxmumu3/dot-dsh-management",
+   "version": "0.6.0-preview.25",
+   "range": "0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.4 || 0.2.1-rc.5 || 0.2.2-rc.1",
+   "entry": "oxmumu3/dot-dsh-connector#dot-dsh-management",
+   "category": "remote",
+   "rcPinned": [
+    "0.2.1-rc.2",
+    "0.2.1-rc.3",
+    "0.2.1-rc.4",
+    "0.2.1-rc.5",
+    "0.2.2-rc.1"
+   ],
+   "weekly": null
+  },
+  {
+   "name": "@oxmumu3/dsh-delivery-receipts",
+   "version": "0.1.3-preview.3",
+   "range": "0.2.0-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.4 || 0.2.1-rc.5 || 0.2.2-rc.1",
+   "entry": "oxmumu3/dsh-workproof#dsh-delivery-receipts",
+   "category": "workflow",
+   "rcPinned": [
+    "0.2.0-rc.2",
+    "0.2.1-rc.3",
+    "0.2.1-rc.4",
+    "0.2.1-rc.5",
+    "0.2.2-rc.1"
+   ],
+   "weekly": null
+  },
+  {
+   "name": "@oxmumu3/dsh-evidence-ledger",
+   "version": "0.1.3-preview.3",
+   "range": "0.2.0-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.4 || 0.2.1-rc.5 || 0.2.2-rc.1",
+   "entry": "oxmumu3/dsh-workproof#dsh-evidence-ledger",
+   "category": "workflow",
+   "rcPinned": [
+    "0.2.0-rc.2",
+    "0.2.1-rc.3",
+    "0.2.1-rc.4",
+    "0.2.1-rc.5",
+    "0.2.2-rc.1"
+   ],
+   "weekly": null
+  },
+  {
+   "name": "@oxmumu3/dsh-family-assistant",
+   "version": "0.2.13",
+   "range": "0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.4 || 0.2.1-rc.5 || 0.2.2-rc.1 || 0.2.2-rc.2 || 0.2.2-rc.3 || 0.2.2-rc.4 || 0.2.2-rc.5 || 0.2.3-alpha.2 || 0.2.3-alpha.3 || 0.3.0-rc.1 || 0.3.0-rc.2",
+   "entry": "oxmumu3/dsh-family-assistant",
+   "category": "workflow",
+   "rcPinned": [
+    "0.2.1-rc.2",
+    "0.2.1-rc.3",
+    "0.2.1-rc.4",
+    "0.2.1-rc.5",
+    "0.2.2-rc.1",
+    "0.2.2-rc.2",
+    "0.2.2-rc.3",
+    "0.2.2-rc.4",
+    "0.2.2-rc.5",
+    "0.3.0-rc.1",
+    "0.3.0-rc.2"
+   ],
+   "weekly": null
+  },
+  {
+   "name": "@oxmumu3/dsh-plugin-finder",
+   "version": "0.17.1",
+   "range": "0.2.1-rc.5 || 0.2.2-rc.1 || 0.2.2-rc.2 || 0.2.2-rc.3 || 0.2.2-rc.4 || 0.2.2-rc.5 || 0.2.3-alpha.2 || 0.2.3-alpha.3 || 0.3.0-rc.1 || 0.3.0-rc.2",
+   "entry": "oxmumu3/dsh-plugin-finder",
+   "category": "market",
+   "rcPinned": [
+    "0.2.1-rc.5",
+    "0.2.2-rc.1",
+    "0.2.2-rc.2",
+    "0.2.2-rc.3",
+    "0.2.2-rc.4",
+    "0.2.2-rc.5",
+    "0.3.0-rc.1",
+    "0.3.0-rc.2"
+   ],
+   "weekly": null
+  },
+  {
+   "name": "@oxmumu3/dsh-project-companion",
+   "version": "0.45.17",
+   "range": "0.2.0-rc.2 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.4 || 0.2.1-rc.5 || 0.2.2-rc.1 || 0.2.2-rc.2 || 0.2.2-rc.3 || 0.2.2-rc.4 || 0.2.2-rc.5 || 0.2.3-alpha.2 || 0.2.3-alpha.3 || 0.3.0-rc.1 || 0.3.0-rc.2",
+   "entry": "oxmumu3/dsh-project-companion",
+   "category": "workflow",
+   "rcPinned": [
+    "0.2.0-rc.2",
+    "0.2.1-rc.2",
+    "0.2.1-rc.3",
+    "0.2.1-rc.4",
+    "0.2.1-rc.5",
+    "0.2.2-rc.1",
+    "0.2.2-rc.2",
+    "0.2.2-rc.3",
+    "0.2.2-rc.4",
+    "0.2.2-rc.5",
+    "0.3.0-rc.1",
+    "0.3.0-rc.2"
+   ],
+   "weekly": null
+  },
+  {
+   "name": "@pymodel/dsh-tavily",
+   "version": "0.4.0",
+   "range": ">=0.1.5-rc.2 <0.3.0-0",
+   "entry": "PyModel/dsh-research-plugins#dsh-tavily",
+   "category": "browser",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@qianhaoq/dsh-dota2ai",
+   "version": "0.2.208",
+   "range": ">=0.2.1-rc.3 <0.3.0-0",
+   "entry": "qianhaoq/dota2.ai#dsh",
+   "category": "fun",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@qwqbig/dsh-archive-delete",
+   "version": "0.0.10",
+   "range": "0.2.1-rc.3 || 0.2.1-rc.5 || 0.2.2-rc.3 || 0.2.2-rc.5 || 0.3.0-rc.1",
+   "entry": "QwQBiG/dsh-archive-delete",
+   "category": "session",
+   "rcPinned": [
+    "0.2.1-rc.3",
+    "0.2.1-rc.5",
+    "0.2.2-rc.3",
+    "0.2.2-rc.5",
+    "0.3.0-rc.1"
+   ],
+   "weekly": null
+  },
+  {
+   "name": "@rainybox/dsh-computer-control",
+   "version": "0.1.0",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "RegularsYr7/dsh-computer-control",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@rainybox/dsh-session-delete",
+   "version": "1.1.0",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "RegularsYr7/dsh-session-delete",
+   "category": "session",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@rainybox/dsh-session-repair",
+   "version": "0.1.0",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "RegularsYr7/dsh-session-repair",
+   "category": "session",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@rainybox/dsh-vision-relay",
+   "version": "0.1.1",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "RegularsYr7/dsh-vision-relay",
+   "category": "vision",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@recued/dsh-officeroutines",
+   "version": "0.1.1",
+   "range": "^0.2.2-rc.5",
+   "entry": "recued/office-routines#dsh",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@refkit/dsh-plugin",
+   "version": "0.3.2",
+   "range": "^0.1.7-rc.2 || ^0.2.1-rc.2",
+   "entry": "refkitjs/dsh-plugin",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@riceawa/dsh-lan-gateway",
+   "version": "0.8.2",
+   "range": "^0.2.0-rc.1 || ^0.2.1-rc.1 || ^0.2.2-rc.1 || ^0.2.3-alpha.2",
+   "entry": "rice-awa/dsh-lan-gateway",
+   "category": "remote",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@rivus/dsh-estela",
+   "version": "0.4.0",
+   "range": ">=0.2.2-rc.5 <0.3.0-0",
+   "entry": "PerfectPan/estela#dsh-plugin",
+   "category": "session",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@rs-dsh/dsh-automations",
+   "version": "0.1.1",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "entry": "romany-saad/dsh-plugins#dsh-automations",
+   "category": "workflow",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@rs-dsh/dsh-cockpit",
+   "version": "0.3.3",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "entry": "romany-saad/dsh-plugins#dsh-cockpit",
+   "category": "workflow",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@rs-dsh/dsh-drafts",
+   "version": "0.1.2",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "entry": "romany-saad/dsh-plugins#dsh-drafts",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@rs-dsh/dsh-quote",
+   "version": "0.3.4",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "entry": "romany-saad/dsh-plugins#dsh-quote",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@rs-dsh/dsh-threads",
+   "version": "0.5.0",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "entry": "romany-saad/dsh-plugins#dsh-threads",
+   "category": "session",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@ryuu-64/dsh-session-tools",
+   "version": "0.11.2",
+   "range": "0.2.0-rc.2 || 0.2.1-rc.2 || 0.2.2-rc.1 || 0.2.2-rc.3 || 0.2.2-rc.5 || 0.3.0-rc.1 || 0.3.0-rc.2",
+   "entry": "Ryuu-64/dsh-session-tools",
+   "category": "session",
+   "rcPinned": [
+    "0.2.0-rc.2",
+    "0.2.1-rc.2",
+    "0.2.2-rc.1",
+    "0.2.2-rc.3",
+    "0.2.2-rc.5",
+    "0.3.0-rc.1",
+    "0.3.0-rc.2"
+   ],
+   "weekly": null
+  },
+  {
+   "name": "@serein1178/dsh-quick-shot",
+   "version": "1.0.5",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "entry": "serein772/dsh-quick-shot",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@serein1178/dsh-todo-board",
+   "version": "1.2.3",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "entry": "serein772/dsh-todo-board",
+   "category": "workflow",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@sh1robana/dsh-plugin-message-edit",
+   "version": "0.3.5",
+   "range": "0.2.0-rc.2 || 0.2.1-rc.1 || 0.2.1-rc.2 || 0.2.1-rc.5 || 0.2.2-rc.5 || 0.3.0-rc.2",
+   "entry": "sh1robana/dsh-plugin-message-edit",
+   "category": "session",
+   "rcPinned": [
+    "0.2.0-rc.2",
+    "0.2.1-rc.1",
+    "0.2.1-rc.2",
+    "0.2.1-rc.5",
+    "0.2.2-rc.5",
+    "0.3.0-rc.2"
+   ],
+   "weekly": null
+  },
+  {
+   "name": "@shuind/dsh-codex-connect",
+   "version": "0.2.11",
+   "range": ">=0.3.0-rc.1 <=0.3.0-rc.2",
+   "entry": "shuind/dsh-codex-connect",
+   "category": "model",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@shuind/dsh-codex-harness",
+   "version": "0.3.11",
+   "range": ">=0.3.0-rc.1 <=0.3.0-rc.2",
+   "entry": "shuind/dsh-codex-harness",
+   "category": "model",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@sieuno/dsh-native-collab",
+   "version": "0.5.0",
+   "range": "=0.3.0-rc.1",
+   "entry": "Sieuno/dsh-native-collab",
+   "category": "workflow",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@spinejit/dsh-spinejit",
+   "version": "0.1.5",
+   "range": "^0.2.1-rc.2 || ^0.2.2-0 || ^0.2.3-0 || ^0.2.4-0 || ^0.2.5-0 || ^0.2.6-0 || ^0.2.7-0 || ^0.2.8-0 || ^0.2.9-0",
+   "entry": "GhabiX/spine-plugin#dsh",
+   "category": "session",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@starpickerr/dsh-alcor-secretary",
+   "version": "0.1.194",
+   "range": "0.2.2-alpha.3 || 0.2.2-rc.1 || 0.2.2-rc.2 || 0.2.2-rc.3 || 0.2.2-rc.5 || 0.3.0-rc.1 || 0.3.0-rc.2",
+   "entry": "starpickerr/dsh-alcor-secretary#dsh-alcor-secretary",
+   "category": "workflow",
+   "rcPinned": [
+    "0.2.2-rc.1",
+    "0.2.2-rc.2",
+    "0.2.2-rc.3",
+    "0.2.2-rc.5",
+    "0.3.0-rc.1",
+    "0.3.0-rc.2"
+   ],
+   "weekly": null
+  },
+  {
+   "name": "@swimmwatch/dsh-tool-search",
+   "version": "1.0.0",
+   "range": "0.2.1-rc.2",
+   "entry": "swimmwatch/dsh-tool-search",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@takboo/dsh-session-bin",
+   "version": "0.3.2",
+   "range": "0.2.2-rc.3",
+   "entry": "takboo/dsh-session-bin",
+   "category": "session",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@tianbuyu-wwx/dsh-formatforge",
+   "version": "3.0.0",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "entry": "Tianbuyu-wwx/DSH-FormatForge#dsh-formatforge",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@tnnevol/dsh-codex-auth",
+   "version": "10.0.1",
+   "range": "0.3.0-rc.2",
+   "entry": "FNOSP/fnos-dsh#dsh-codex-auth-plugin",
+   "category": "identity",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@tnnevol/dsh-fnos",
+   "version": "10.0.1",
+   "range": "0.3.0-rc.2",
+   "entry": "FNOSP/fnos-dsh#dsh-fnos-plugin",
+   "category": "dev",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@tnnevol/dsh-semi-ui-showcase",
+   "version": "10.0.1",
+   "range": "0.3.0-rc.2",
+   "entry": "FNOSP/fnos-dsh#dsh-semi-ui-showcase-plugin",
+   "category": "dev",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@trmquang93/dsh-claude-code-account",
+   "version": "1.3.0",
+   "range": "^0.2.2-rc.2",
+   "entry": "trmquang93/dsh-claude-code-account",
+   "category": "model",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@undertale11121/dsh-phone-bridge",
+   "version": "0.6.20",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "entry": "undertale11121/dsh-phone-bridge",
+   "category": "remote",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@venshell/dsh-workbuddy-connect",
+   "version": "0.8.4",
+   "range": ">=0.2.1-rc.3 <0.3.0-0",
+   "entry": "Venshell/dsh-workbuddy-connect",
+   "category": "model",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@vlln/dsh-loop",
+   "version": "0.8.0",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "vlln/dsh-loop",
+   "category": "workflow",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@wangxiaocuo/dsh-composer-prefill",
+   "version": "0.4.4",
+   "range": ">=0.2.2-rc.1 <0.2.3-0",
+   "entry": "wangxiaocuo/dsh-composer-prefill",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@wangxiaocuo/dsh-session-trash",
+   "version": "0.8.6",
+   "range": ">=0.2.2-rc.1 <0.2.3-0",
+   "entry": "wangxiaocuo/dsh-session-trash",
+   "category": "session",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@whiteplusms/dsh-redis",
+   "version": "0.1.3",
+   "range": "0.2.2-rc.1 || 0.2.2-rc.5",
+   "entry": "WhitePlusMS/dsh-redis",
+   "category": "tools",
+   "rcPinned": [
+    "0.2.2-rc.1",
+    "0.2.2-rc.5"
+   ],
+   "weekly": null
+  },
+  {
+   "name": "@wisdoverse/dsh-inline-media-viewer",
+   "version": "1.0.16",
+   "range": ">=0.1.7-rc.2 <=0.2.2-rc.5 || 0.2.3-alpha.2",
+   "entry": "Wisdoverse/dsh-inline-media-viewer-plugin",
+   "category": "session",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@wssdll/dsh-chat-preset",
+   "version": "1.3.5",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "wssdll/dsh-chat-preset",
+   "category": "identity",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@wufeng0105/dsh-plugin-kit",
+   "version": "0.4.0",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "wufeng0105/dsh-plugin-kit",
+   "category": "dev",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@wufeng0105/dsh-tool-keeper",
+   "version": "0.8.1",
+   "range": ">=0.2.2-rc.2 <0.3.0-0",
+   "entry": "wufeng0105/dsh-tool-keeper",
+   "category": "tools",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@xiao-53/dsh-mindmap",
+   "version": "0.4.9",
+   "range": ">=0.2.2-alpha.3 <0.3.0-0",
+   "entry": "Xiao-53/dsh-mindmap",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@xmoon76/dsh-pi-tui",
+   "version": "0.6.0",
+   "range": ">=0.2.2-rc.3 <0.2.3-0",
+   "entry": "XMoon/dsh-pi-tui",
+   "category": "ui",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@yangdcm/dsh-expert-team",
+   "version": "1.8.0",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "entry": "yangdcm/dsh-expert-team",
+   "category": "workflow",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@yiliang114/dsh-session-deck",
+   "version": "0.1.10",
+   "range": "0.2.1-rc.2",
+   "entry": "yiliang114/dsh-session-deck",
+   "category": "session",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@yornni/dsh-session-unfold",
+   "version": "0.14.1",
+   "range": ">=0.2.2-0 <0.3.0-0",
+   "entry": "Yornii/dsh-session-unfold",
+   "category": "session",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@zoria-lind/dsh-ecolink-adapter",
+   "version": "1.1.1",
+   "range": "0.2.2-rc.1",
+   "entry": "Zoria-Lind/dsh-ecolink#adapter",
+   "category": "memory",
+   "rcPinned": null,
+   "weekly": null
+  },
+  {
+   "name": "@zyfgood/dsh-feishu-bot",
+   "version": "0.9.0",
+   "range": ">=0.2.0-rc.2 <0.3.0-0",
+   "entry": "zyfgood/dsh-feishu-bot",
+   "category": "remote",
+   "rcPinned": null,
+   "weekly": null
+  }
+ ]
+}

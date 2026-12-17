@@ -450,3 +450,32 @@ Two defects that only showed up this way, both fixed in `7a7766e`:
 And one number worth keeping: **the per-package scan dropped from 191 to 177 in six hours.** Fourteen packages were
 fixed by their authors between two runs of the same command. That is the strongest evidence that this belongs in a
 schedule rather than in a report — a static document about "which plugins are broken" is obsolete within a day.
+
+## Two denominators, and why they were being mixed
+
+This file quotes 837 and 177 in different places. They are not the same measurement, and putting them side by side
+without saying so was misleading:
+
+| | universe | how it is built |
+|---|---|---|
+| `scripts/check-engines.mjs`, `matrix.mjs`, `forecast.mjs`, `report-catalog.mjs` | **8,400 entries** in the published catalog | reads `dsh-plugin-catalog/index.json` |
+| `gather.mjs` → `audit.mjs` → `report.mjs` | 2,519 npm packages | npm search, 250 per query, four keyword passes |
+
+They overlap in **1,603** names. The catalog has 6,797 entries the npm search never returns; the npm scan has 916
+packages the catalog does not list. So the npm path covers about 19% of the catalog — fine for tracking a trend,
+wrong for answering "whose plugin has the most users and cannot install". `report-catalog.mjs` exists for the second
+question, and its denominator is the catalog's.
+
+Measured with the full denominator, `0.3.0-rc.3`:
+
+```
+837 refused of 3,956 declared      (21.2%)
+717 of them resolve a weekly download count
+combined weekly downloads: 573,846
+  dsh-remote 152,346 · dsh-agent-compare 84,920 · dsh-ops 41,687
+  dsh-auto-archive-cleaner 16,733 · dsh-world 7,697
+```
+
+That is the number to quote rather than the entry count: not "837 entries are incompatible" but "packages with
+573,846 weekly downloads are refused at install time today". (A large share of those downloads is automated —
+`dsh-remote` at 152k/week is not 152k people — so treat it as the size of the install surface, not an audience.)
