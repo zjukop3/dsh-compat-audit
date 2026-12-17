@@ -223,3 +223,27 @@ Two corrections to the picture above, in the interest of not overstating it:
 
 That is also why this belongs in a pipeline rather than in a one-off report: the answer changes whenever an author
 publishes or a harness `rc` ships, and both happen several times a week.
+
+## Why the engines verdict is not the whole answer
+
+A package can be installable and still not work. Found on my own package, the hard way:
+
+```
+$ dsh plugin --profile probe add dsh-plugin-healthcheck@0.3.4     # installs, exit 0
+$ dsh --profile probe --no-open --port 5993
+dsh: warning: 1 entry did not activate
+plugin-healthcheck (dsh-plugin-healthcheck): TypeError: tool "plugin_healthcheck" must declare
+  output { schema, render, presentationMeta? }
+```
+
+`0.3.0` also changed the tool contract: `ctx.tools.register()` now requires
+`output: { schema, render, presentationMeta? }`, and a definition without it throws — the plugin installs, the
+page serves, and the tool silently never exists. The only trace is one line in the startup log.
+
+Fixed in `0.3.5` (verified: same profile, no warning, `http=401`). Two things follow for this repo's scope:
+
+1. **`engines.dsh` only answers "can it be installed".** A compatibility column built on it will say "fine" about
+   a plugin whose tools fail to register. Any catalog-level compatibility claim has to say which question it
+   answers.
+2. **The refusal is the honest half.** For 837 entries the runtime refuses up front; for an entry that passes, the
+   failure surfaces later and quietly. That asymmetry is worth knowing before treating "installable" as "works".

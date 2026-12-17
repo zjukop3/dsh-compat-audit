@@ -1,0 +1,22 @@
+[
+ "dsh-remote",
+ "dsh-agent-compare",
+ "dsh-ops",
+ "dsh-auto-archive-cleaner",
+ "@qianhaoq/dsh-dota2ai",
+ "@lincyaw/dsh",
+ "@bananasoldier01/dsh-tidychat",
+ "@hui-xu-ai/dsh-wensu",
+ "dsh-consult-advisor",
+ "@huaqiu/dsh-pcb-initial-placement",
+ "dsh-tg-bridge",
+ "@huaqiu/hardware-engineering",
+ "dsh-super-kanban",
+ "@south-windyeshen/dsh-crew",
+ "memory-eternal",
+ "@polza-ai/dsh-plugin-polza",
+ "dsh-github-copilot",
+ "dsh-island-go",
+ "dsh-folia",
+ "dsh-go-token-usage"
+]

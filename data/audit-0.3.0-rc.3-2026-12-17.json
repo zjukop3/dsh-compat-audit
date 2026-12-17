@@ -1,328 +1,238 @@
 {
  "target": "0.3.0-rc.3",
- "at": "2026-12-17T03:23:45.593Z",
- "total": 32,
- "rejected": 0,
+ "at": "2026-12-17T03:41:58.769Z",
+ "total": 20,
+ "rejected": 20,
  "rows": [
   {
-   "name": "dsh-adr-check",
-   "version": "0.2.5",
-   "range": ">=0.2.2-rc.1 || >=0.3.0-0 <0.4.0-0",
-   "installable": true,
-   "reason": "satisfied",
+   "name": "@bananasoldier01/dsh-tidychat",
+   "version": "0.4.0",
+   "range": ">=0.2.0-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
    "fragile": null,
-   "repository": "git+https://github.com/zjukop3/dsh-vertical-kit.git",
-   "description": "Architecture decision record hygiene: a status, the context that forced a choice, the decision itself, consequences that include the cost, and the alternatives "
+   "repository": "git+https://github.com/BananaSoldier01/dsh-tidychat.git",
+   "description": "DSH Web 会话时间线整理：已完成轮次自动折叠（只留最终结论）+ 过程/结论分隔线 + 边缘导航消息轨（左右贴边、横线/圆点）+ 智能加载更早历史。0.4.0+ 适配 DSH 0.2.x；0.1.0-rc.7 ~ 0.1.6 请用 0.3.1。0.1.2+ 可用「接管官方消息轨」开关替代官方右缘 TurnNavig"
   },
   {
-   "name": "dsh-agreement-check",
-   "version": "0.1.6",
-   "range": ">=0.2.2-rc.1 || >=0.3.0-0 <0.4.0-0",
-   "installable": true,
-   "reason": "satisfied",
+   "name": "@huaqiu/dsh-pcb-initial-placement",
+   "version": "0.8.15",
+   "range": "^0.2.2-rc.1",
+   "installable": false,
+   "reason": "not-satisfied",
    "fragile": null,
-   "repository": "git+https://github.com/zjukop3/dsh-vertical-kit.git",
-   "description": "Contract structure checks for Chinese agreements: parties, date, amount consistency (uppercase vs digits), signature blocks, dispute resolution, breach clauses."
+   "repository": null,
+   "description": "Huaqiu PCB initial-placement skill for DeepSeek Harness, shipped as a standalone DSH skill plugin."
   },
   {
-   "name": "dsh-api-doc-check",
-   "version": "0.1.6",
-   "range": ">=0.2.2-rc.1 || >=0.3.0-0 <0.4.0-0",
-   "installable": true,
-   "reason": "satisfied",
+   "name": "@huaqiu/hardware-engineering",
+   "version": "0.8.15",
+   "range": "^0.2.2-rc.1",
+   "installable": false,
+   "reason": "not-satisfied",
    "fragile": null,
-   "repository": "git+https://github.com/zjukop3/dsh-vertical-kit.git",
-   "description": "API documentation hygiene from markdown: every endpoint with a method and a path, a request or response example, the auth model stated once, and a documented er"
+   "repository": null,
+   "description": "Huaqiu Hardware Engineering product bundle: the DSH plugin set that ships with the installation and activates as one profile bundle."
   },
   {
-   "name": "dsh-bug-report-check",
-   "version": "0.1.5",
-   "range": ">=0.2.2-rc.1 || >=0.3.0-0 <0.4.0-0",
-   "installable": true,
-   "reason": "satisfied",
+   "name": "@hui-xu-ai/dsh-wensu",
+   "version": "0.20.4",
+   "range": "0.3.0-rc.1",
+   "installable": false,
+   "reason": "not-satisfied",
    "fragile": null,
-   "repository": "git+https://github.com/zjukop3/dsh-vertical-kit.git",
-   "description": "Bug-report hygiene from markdown: a one-line title, the environment, numbered reproduction steps, and the expected-vs-actual pair that makes a bug a bug."
+   "repository": "git+https://github.com/hui-xu-ai/wensu.git",
+   "description": "DSH bundle that mounts the wensu (文溯) MCP server over stdio: CNKI and Web of Science search with impact factors, plus full-text reading of the paper in the brow"
   },
   {
-   "name": "dsh-check-suite",
-   "version": "0.1.21",
-   "range": ">=0.2.2-rc.1 || >=0.3.0-0 <0.4.0-0",
-   "installable": true,
-   "reason": "satisfied",
+   "name": "@lincyaw/dsh",
+   "version": "0.2.0-rc.198",
+   "range": "0.3.0-rc.1",
+   "installable": false,
+   "reason": "not-satisfied",
    "fragile": null,
-   "repository": "git+https://github.com/zjukop3/dsh-vertical-kit.git",
-   "description": "One install for 34 document and delivery checks: commit messages, PR descriptions, release notes, ADRs, runbooks, handovers, invoices, expense claims, resumes, "
+   "repository": "git+https://github.com/Lincyaw/presmium.git",
+   "description": "Presmium's bundle for DeepSeek Harness: the workbench of presmium studio, its host side (Presmium's tools, approvals, document context, skills and routes) and i"
   },
   {
-   "name": "dsh-commit-msg-check",
-   "version": "0.3.4",
-   "range": ">=0.2.2-rc.1 || >=0.3.0-0 <0.4.0-0",
-   "installable": true,
-   "reason": "satisfied",
-   "fragile": null,
-   "repository": "git+https://github.com/zjukop3/dsh-vertical-kit.git",
-   "description": "Commit-message hygiene from a single message: a type prefix from a known set, a subject that fits a git log line, no trailing period, a blank line before the bo"
-  },
-  {
-   "name": "dsh-contributing-check",
-   "version": "0.1.3",
-   "range": ">=0.2.2-rc.1 || >=0.3.0-0 <0.4.0-0",
-   "installable": true,
-   "reason": "satisfied",
-   "fragile": null,
-   "repository": "git+https://github.com/zjukop3/dsh-vertical-kit.git",
-   "description": "CONTRIBUTING-guide hygiene from markdown: a working dev setup, a test command that actually runs, what a pull request is expected to look like, the style the co"
-  },
-  {
-   "name": "dsh-dockerfile-check",
-   "version": "0.1.4",
-   "range": ">=0.2.2-rc.1 || >=0.3.0-0 <0.4.0-0",
-   "installable": true,
-   "reason": "satisfied",
-   "fragile": null,
-   "repository": "git+https://github.com/zjukop3/dsh-vertical-kit.git",
-   "description": "Dockerfile hygiene: pinned base images, a non-root USER, no secrets baked into layers, COPY instead of ADD for plain copies, and package-manager cleanup."
-  },
-  {
-   "name": "dsh-document-check",
-   "version": "0.1.13",
-   "range": ">=0.2.2-rc.1 || >=0.3.0-0 <0.4.0-0",
-   "installable": true,
-   "reason": "satisfied",
-   "fragile": null,
-   "repository": "git+https://github.com/zjukop3/dsh-vertical-kit.git",
-   "description": "One agent tool, 31 document checks: the model verifies a document it produced against a genre's structural rules before delivering it, and gets findings with ru"
-  },
-  {
-   "name": "dsh-env-example-check",
-   "version": "0.2.4",
-   "range": ">=0.2.2-rc.1 || >=0.3.0-0 <0.4.0-0",
-   "installable": true,
-   "reason": "satisfied",
-   "fragile": null,
-   "repository": "git+https://github.com/zjukop3/dsh-vertical-kit.git",
-   "description": "Env example hygiene: every key carries a placeholder rather than a real value, no committed credential, no duplicate key, and the file says what each key is for"
-  },
-  {
-   "name": "dsh-expense-claim-check",
-   "version": "0.1.4",
-   "range": ">=0.2.2-rc.1 || >=0.3.0-0 <0.4.0-0",
-   "installable": true,
-   "reason": "satisfied",
-   "fragile": null,
-   "repository": "git+https://github.com/zjukop3/dsh-vertical-kit.git",
-   "description": "Expense-claim hygiene: who is claiming, the period, the line items and whether they add up to the stated total, duplicate invoice numbers, what each expense was"
-  },
-  {
-   "name": "dsh-handover-check",
-   "version": "0.2.8",
-   "range": ">=0.2.2-rc.1 || >=0.3.0-0 <0.4.0-0",
-   "installable": true,
-   "reason": "satisfied",
-   "fragile": null,
-   "repository": "git+https://github.com/zjukop3/dsh-vertical-kit.git",
-   "description": "Handover-document hygiene: who is leaving, who takes over, when it is effective, what is listed, which accounts and permissions move, what is unfinished, and th"
-  },
-  {
-   "name": "dsh-incident-report-check",
-   "version": "0.1.5",
-   "range": ">=0.2.2-rc.1 || >=0.3.0-0 <0.4.0-0",
-   "installable": true,
-   "reason": "satisfied",
-   "fragile": null,
-   "repository": "git+https://github.com/zjukop3/dsh-vertical-kit.git",
-   "description": "Incident postmortem hygiene from markdown: a timestamped timeline, a stated impact and duration, a root cause rather than a symptom, and every follow-up carryin"
-  },
-  {
-   "name": "dsh-invoice-check",
-   "version": "0.1.5",
-   "range": ">=0.2.2-rc.1 || >=0.3.0-0 <0.4.0-0",
-   "installable": true,
-   "reason": "satisfied",
-   "fragile": null,
-   "repository": "git+https://github.com/zjukop3/dsh-vertical-kit.git",
-   "description": "Invoice field checks for Chinese e-invoices: credit-code format, amount relationships (net + tax = total), uppercase/digit amount agreement, invoice number shap"
-  },
-  {
-   "name": "dsh-license-check",
-   "version": "0.2.4",
-   "range": ">=0.2.2-rc.1 || >=0.3.0-0 <0.4.0-0",
-   "installable": true,
-   "reason": "satisfied",
-   "fragile": null,
-   "repository": "git+https://github.com/zjukop3/dsh-vertical-kit.git",
-   "description": "LICENSE hygiene: a recognized license body, a title that agrees with it, a copyright line with a holder and a plausible year, and no leftover template placehold"
-  },
-  {
-   "name": "dsh-listing-check",
-   "version": "0.2.3",
-   "range": ">=0.2.2-rc.1 || >=0.3.0-0 <0.4.0-0",
-   "installable": true,
-   "reason": "satisfied",
-   "fragile": null,
-   "repository": "git+https://github.com/zjukop3/dsh-vertical-kit.git",
-   "description": "E-commerce listing hygiene from CSV/JSON exports: title length bounds, keyword stuffing, price validity and bounds, SKU completeness and duplicates."
-  },
-  {
-   "name": "dsh-meeting-notes-check",
-   "version": "0.1.7",
-   "range": ">=0.2.2-rc.1 || >=0.3.0-0 <0.4.0-0",
-   "installable": true,
-   "reason": "satisfied",
-   "fragile": null,
-   "repository": "git+https://github.com/zjukop3/dsh-vertical-kit.git",
-   "description": "Meeting-note hygiene from markdown: a date, the people in the room, recorded decisions, and every action item carrying an owner and a deadline."
-  },
-  {
-   "name": "dsh-migration-guide-check",
-   "version": "0.1.6",
-   "range": ">=0.2.2-rc.1 || >=0.3.0-0 <0.4.0-0",
-   "installable": true,
-   "reason": "satisfied",
-   "fragile": null,
-   "repository": "git+https://github.com/zjukop3/dsh-vertical-kit.git",
-   "description": "Migration-guide hygiene from markdown: the version span the guide covers, the breaking changes as an enumerable list, numbered steps, how to verify the upgrade "
-  },
-  {
-   "name": "dsh-onboarding-check",
+   "name": "@polza-ai/dsh-plugin-polza",
    "version": "0.3.9",
-   "range": ">=0.2.2-rc.1 || >=0.3.0-0 <0.4.0-0",
-   "installable": true,
-   "reason": "satisfied",
-   "fragile": null,
-   "repository": "git+https://github.com/zjukop3/dsh-vertical-kit.git",
-   "description": "Onboarding doc hygiene: what must be installed first, a pasteable command, what success looks like, where to ask when it fails, and how long it takes — a doc wi"
+   "range": ">=0.2.2-rc.1 <0.3.0-0 || 0.3.0-rc.1 || 0.3.0-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "fragile": {
+    "kind": "rc-enumerated",
+    "pins": [
+     "0.3.0-rc.1",
+     "0.3.0-rc.2"
+    ]
+   },
+   "repository": "git+https://github.com/polza-ai/dsh-plugin-polza.git",
+   "description": "Polza.ai — российский LLM-агрегатор как провайдер моделей DeepSeek Harness"
   },
   {
-   "name": "dsh-ops-runbook-check",
-   "version": "0.2.6",
-   "range": ">=0.2.2-rc.1 || >=0.3.0-0 <0.4.0-0",
-   "installable": true,
-   "reason": "satisfied",
+   "name": "@qianhaoq/dsh-dota2ai",
+   "version": "0.2.208",
+   "range": ">=0.2.1-rc.3 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
    "fragile": null,
-   "repository": "git+https://github.com/zjukop3/dsh-vertical-kit.git",
-   "description": "Ops runbook hygiene: prerequisites you must have in hand, numbered steps followable under stress, a rollback path, and a way to verify it worked — plus a warnin"
+   "repository": "git+https://github.com/qianhaoq/dota2.ai.git",
+   "description": "dota2.ai for DSH: standalone replay review page, DSH host-model agent, coach tools and skill"
   },
   {
-   "name": "dsh-perf-report-check",
+   "name": "@south-windyeshen/dsh-crew",
+   "version": "0.18.3",
+   "range": "^0.2.3-alpha.4",
+   "installable": false,
+   "reason": "not-satisfied",
+   "fragile": null,
+   "repository": "git+https://gitee.com/south-windyeshen/dsh-crew.git",
+   "description": "Configurable multi-crew dispatch: per-crew rosters, flow stages, lead settings and boards; the lead lives in crew settings (not a role), sessions pick a crew be"
+  },
+  {
+   "name": "dsh-agent-compare",
+   "version": "4.0.0",
+   "range": ">=0.2.1-rc.3 <0.3.0-0 || =0.3.0-rc.1 || =0.3.0-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "fragile": null,
+   "repository": "git+https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare.git",
+   "description": "让同一想法，长出更多实现方案！在 DSH 主对话里比较回答、文件与网页，选风格，盲选或公开对比，再审查采用。Compare 2–6 answers, files or live pages in DeepSeek Harness (DSH) Desktop and Web, then review and adopt."
+  },
+  {
+   "name": "dsh-auto-archive-cleaner",
+   "version": "1.11.3",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "fragile": null,
+   "repository": "git+https://github.com/dafeiyu-dev-coder/dsh-auto-archive-cleaner.git",
+   "description": "DSH 插件：定时检查已归档会话并在宽限期后彻底删除（会话目录 + 归档注册表 + 投影缓存），带 dryRun 与 24 小时后悔期。"
+  },
+  {
+   "name": "dsh-consult-advisor",
+   "version": "0.11.4",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "fragile": null,
+   "repository": "git+https://github.com/raj601822-debug/dsh-consult-advisor.git",
+   "description": "DSH advisor plugin: pair any two models as a main model plus an independent advisor that reads bounded conversation context and only returns written advice."
+  },
+  {
+   "name": "dsh-folia",
+   "version": "1.3.1",
+   "range": "^0.2.0-rc.1",
+   "installable": false,
+   "reason": "not-satisfied",
+   "fragile": null,
+   "repository": "git+https://github.com/lehua-art/dsh-folia.git",
+   "description": "dshAI：壁纸引擎 + AI 桌宠语音助手 + 多人设角色卡 + 皮肤/开机动画 + 能力市场，一站式桌面伴侣。"
+  },
+  {
+   "name": "dsh-github-copilot",
+   "version": "0.4.1",
+   "range": "0.2.0-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "fragile": null,
+   "repository": "git+https://github.com/cloga/dsh-github-copilot.git",
+   "description": "DSH companion for GitHub Copilot sign-in, account-aware model profiles, tool compatibility, and provider-hosted search."
+  },
+  {
+   "name": "dsh-go-token-usage",
+   "version": "0.3.5",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "fragile": null,
+   "repository": "git+https://github.com/boyexquisite/dsh-go-token-usage.git",
+   "description": "Token usage for the dsh-go app: status strip, native panel, per-turn notes and a PNG card. Counted from local session logs; no network."
+  },
+  {
+   "name": "dsh-island-go",
    "version": "0.1.3",
-   "range": ">=0.2.2-rc.1 || >=0.3.0-0 <0.4.0-0",
-   "installable": true,
-   "reason": "satisfied",
-   "fragile": null,
-   "repository": "git+https://github.com/zjukop3/dsh-vertical-kit.git",
-   "description": "Performance-report hygiene from markdown: the conditions it ran under (concurrency, rate, iterations, dataset size), a metric you can compare (percentiles, thro"
+   "range": ">=0.2.2-rc.1 <0.3.0-0 || 0.3.0-rc.1 || 0.3.0-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "fragile": {
+    "kind": "rc-enumerated",
+    "pins": [
+     "0.3.0-rc.1",
+     "0.3.0-rc.2"
+    ]
+   },
+   "repository": "git+https://github.com/a961282799-crypto/dsh-island-go.git",
+   "description": "DeepSeek Harness 灵动岛的 DSH Go 原生版本：输入框状态条、用量面板、每轮费用尾注（无需 Electron）。本地修复版：识别真实模型名并按官方价估算费用。"
   },
   {
-   "name": "dsh-plugin-entry-check",
-   "version": "0.1.6",
-   "range": ">=0.2.2-rc.1 || >=0.3.0-0 <0.4.0-0",
-   "installable": true,
-   "reason": "satisfied",
-   "fragile": null,
-   "repository": "git+https://github.com/zjukop3/dsh-vertical-kit.git",
-   "description": "Check an awesome-dsh-plugin catalog entry before submitting it: filename, name/url agreement, subpackage path, the 23 categories, a bilingual description, the i"
+   "name": "dsh-ops",
+   "version": "0.5.8",
+   "range": "0.3.0-alpha.1 || 0.3.0-rc.1 || 0.3.0-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "fragile": {
+    "kind": "rc-enumerated",
+    "pins": [
+     "0.3.0-rc.1",
+     "0.3.0-rc.2"
+    ]
+   },
+   "repository": "git+https://github.com/T-Auto/dsh-ops.git",
+   "description": "Native file and PTC tools for DSH on Windows x64, Linux x64 and macOS arm64/x64; Windows-only optional Bash payload and host PowerShell integration"
   },
   {
-   "name": "dsh-plugin-healthcheck",
-   "version": "0.3.4",
-   "range": ">=0.2.2-rc.1 || >=0.3.0-0 <0.4.0-0",
-   "installable": true,
-   "reason": "satisfied",
-   "fragile": null,
-   "repository": "git+https://github.com/zjukop3/dsh-vertical-kit.git",
-   "description": "Updated DSH and a plugin stopped loading? `dsh plugin add` exits 1 and you can't tell which package is at fault? This reads the profile on this machine and name"
+   "name": "dsh-remote",
+   "version": "1.6.11",
+   "range": ">=0.1.0-rc.6 <0.2.3-0 || >=0.1.5-0 <0.1.6 || >=0.1.7-0 <0.1.8 || >=0.2.0-0 <0.2.1 || >=0.2.1-0 <0.2.2 || >=0.2.2-0 <0.2.3-0 || 0.2.3-alpha.4 || 0.3.0-rc.1 || 0.3.0-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "fragile": {
+    "kind": "rc-enumerated",
+    "pins": [
+     "0.3.0-rc.1",
+     "0.3.0-rc.2"
+    ]
+   },
+   "repository": "git+https://github.com/flymysql/dsh-remote.git",
+   "description": "SSH remote workspaces for DeepSeek Harness: parallel projects across hosts, remote file browsing and editing, recursive search, terminals, Git diffs, and worksp"
   },
   {
-   "name": "dsh-plugin-package-check",
-   "version": "0.1.1",
-   "range": ">=0.2.2-rc.1 || >=0.3.0-0 <0.4.0-0",
-   "installable": true,
-   "reason": "satisfied",
-   "fragile": null,
-   "repository": "git+https://github.com/zjukop3/dsh-vertical-kit.git",
-   "description": "Check that a DSH plugin package is installable and findable before you publish it: dsh.bundle.patch declared and present, the patch mounts this package, files d"
+   "name": "dsh-super-kanban",
+   "version": "0.12.7",
+   "range": ">=0.2.1-rc.5 <0.3.0-0 || 0.3.0-rc.1 || 0.3.0-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "fragile": {
+    "kind": "rc-enumerated",
+    "pins": [
+     "0.3.0-rc.1",
+     "0.3.0-rc.2"
+    ]
+   },
+   "repository": "git+https://github.com/topmindspace/dsh-super-kanban.git",
+   "description": "DSH AI 任务看板：从会话提取任务，跟踪进度和验收。 / AI task board for DSH: turn sessions into tasks, track progress, and review deliverables."
   },
   {
-   "name": "dsh-pr-description-check",
-   "version": "0.2.4",
-   "range": ">=0.2.2-rc.1 || >=0.3.0-0 <0.4.0-0",
-   "installable": true,
-   "reason": "satisfied",
+   "name": "dsh-tg-bridge",
+   "version": "1.55.13",
+   "range": ">=0.2.1-rc.2 <0.3.0-0 || >=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
    "fragile": null,
-   "repository": "git+https://github.com/zjukop3/dsh-vertical-kit.git",
-   "description": "Pull-request description hygiene: what changed, why, how it was verified, the issue it closes, any breaking change paired with a migration note, and no all-unch"
+   "repository": "git+https://github.com/aleksvega/dsh-tg-bridge.git",
+   "description": "Drive DeepSeek Harness from Telegram: one project, model and session per forum topic"
   },
   {
-   "name": "dsh-privacy-notice-check",
-   "version": "0.1.6",
-   "range": ">=0.2.2-rc.1 || >=0.3.0-0 <0.4.0-0",
-   "installable": true,
-   "reason": "satisfied",
+   "name": "memory-eternal",
+   "version": "0.49.11",
+   "range": ">=0.1.5-alpha.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
    "fragile": null,
-   "repository": "git+https://github.com/zjukop3/dsh-vertical-kit.git",
-   "description": "Privacy-notice hygiene from markdown: what is collected, what it is used for, how long it is kept, who else sees it, who to ask, the effective date, and the rig"
-  },
-  {
-   "name": "dsh-release-notes-check",
-   "version": "0.3.4",
-   "range": ">=0.2.2-rc.1 || >=0.3.0-0 <0.4.0-0",
-   "installable": true,
-   "reason": "satisfied",
-   "fragile": null,
-   "repository": "git+https://github.com/zjukop3/dsh-vertical-kit.git",
-   "description": "Release-note hygiene from markdown: a version heading, a date, breaking changes paired with an upgrade path, and reverse-chronological ordering."
-  },
-  {
-   "name": "dsh-resume-check",
-   "version": "0.1.8",
-   "range": ">=0.2.2-rc.1 || >=0.3.0-0 <0.4.0-0",
-   "installable": true,
-   "reason": "satisfied",
-   "fragile": null,
-   "repository": "git+https://github.com/zjukop3/dsh-vertical-kit.git",
-   "description": "Resume hygiene from markdown: a reachable contact block, valid email and phone shapes, a work timeline that never overlaps itself, and an education section."
-  },
-  {
-   "name": "dsh-security-advisory-check",
-   "version": "0.1.5",
-   "range": ">=0.2.2-rc.1 || >=0.3.0-0 <0.4.0-0",
-   "installable": true,
-   "reason": "satisfied",
-   "fragile": null,
-   "repository": "git+https://github.com/zjukop3/dsh-vertical-kit.git",
-   "description": "Security-advisory hygiene from markdown: an identifier (CVE/GHSA), a stated severity, the affected version range, the fixed version, and the way out for people "
-  },
-  {
-   "name": "dsh-spec-doc-check",
-   "version": "0.1.6",
-   "range": ">=0.2.2-rc.1 || >=0.3.0-0 <0.4.0-0",
-   "installable": true,
-   "reason": "satisfied",
-   "fragile": null,
-   "repository": "git+https://github.com/zjukop3/dsh-vertical-kit.git",
-   "description": "Spec-doc hygiene: the problem stated, acceptance criteria a reader could actually check, an explicit out-of-scope section, and no criterion written as a wish («"
-  },
-  {
-   "name": "dsh-test-report-check",
-   "version": "0.1.8",
-   "range": ">=0.2.2-rc.1 || >=0.3.0-0 <0.4.0-0",
-   "installable": true,
-   "reason": "satisfied",
-   "fragile": null,
-   "repository": "git+https://github.com/zjukop3/dsh-vertical-kit.git",
-   "description": "Test-report hygiene from markdown: the counts must add up (passed + failed + skipped = total), the environment must be stated, and each failure needs somewhere "
-  },
-  {
-   "name": "dsh-weekly-report-check",
-   "version": "0.1.6",
-   "range": ">=0.2.2-rc.1 || >=0.3.0-0 <0.4.0-0",
-   "installable": true,
-   "reason": "satisfied",
-   "fragile": null,
-   "repository": "git+https://github.com/zjukop3/dsh-vertical-kit.git",
-   "description": "Weekly-report hygiene from markdown: what was done separated from what is planned, risks and blockers named, and at least one quantified item so progress is tel"
+   "repository": "git+https://github.com/EternalNight996/memory-eternal.git",
+   "description": "记忆核心（Memory Eternal）：自研的 DeepSeek Harness 记忆插件，不移植任何既有记忆框架——对话结束后自动沉淀知识卡到本地 Markdown Vault（自研去重、自研 CJK 检索、可 git 管理），设置页提供图形化知识库（统计 / 搜索 / 知识图谱 + 侧边栏一键弹窗），Agent "
   }
  ]
 }
