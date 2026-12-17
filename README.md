@@ -479,3 +479,30 @@ combined weekly downloads: 573,846
 That is the number to quote rather than the entry count: not "837 entries are incompatible" but "packages with
 573,846 weekly downloads are refused at install time today". (A large share of those downloads is automated —
 `dsh-remote` at 152k/week is not 152k people — so treat it as the size of the install surface, not an audience.)
+
+## If anyone were to warn authors, the list is shorter than it looks
+
+`node forecast-authors.mjs` — the 622 entries that stop installing when `0.3.0` ships, grouped by repository owner:
+
+| | |
+|---|---|
+| entries that will break | 622 |
+| distinct owners | **425** |
+| owners holding more than one of them | 62 |
+| entries covered by those 62 | **259 (42%)** |
+
+The single largest owner holds **74 of the 622** — 12% of the whole problem — and every one of those 74 uses the
+same range:
+
+```jsonc
+">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"     // one shape, 74 packages, one fix
+```
+
+That owner has 161 catalog entries across 161 separate repositories, which is a generated set rather than 161
+judgement calls. So the operational arithmetic is: warning 622 packages one at a time is 622 messages to people who
+will mostly ignore them; warning the 62 multi-package owners covers 42% of the breakage, and the top one alone
+covers 12%.
+
+Not something this repository does — `dsh-plugin-hub` already files a report when an install fails, and unsolicited
+mail to 425 people is worse than silence. But if the catalog ever wants to add a "will stop working on the stable
+tag" note, this is the shape of the work, and `data/forecast-authors.json` is the list.

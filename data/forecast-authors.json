@@ -1,0 +1,265 @@
+{
+ "at": "2026-12-17T05:43:09.722Z",
+ "willBreak": 622,
+ "authors": 425,
+ "authorsWithMultiple": 62,
+ "packagesHeldByMulti": 259,
+ "top": [
+  {
+   "owner": "perrylink",
+   "count": 74,
+   "packages": [
+    "@perrylink/dsh-github",
+    "@perrylink/dsh-research-suite",
+    "dsh-aqua-input-check",
+    "dsh-archive-check",
+    "dsh-background-agents",
+    "dsh-bid-ca-precheck",
+    "dsh-bid-health-check",
+    "dsh-bid-qual-check",
+    "dsh-canteen-retention-check",
+    "dsh-clinic"
+   ]
+  },
+  {
+   "owner": "sshooting",
+   "count": 21,
+   "packages": [
+    "dsh-plugin-checkpoint",
+    "dsh-plugin-compat-lab",
+    "dsh-plugin-context-map",
+    "dsh-plugin-evidence-gate",
+    "dsh-plugin-failure-lab",
+    "dsh-plugin-free-model-advisor",
+    "dsh-plugin-handoff-pack",
+    "dsh-plugin-lifecycle",
+    "dsh-plugin-mcp-guard",
+    "dsh-plugin-memory-compiler"
+   ]
+  },
+  {
+   "owner": "yuna78",
+   "count": 11,
+   "packages": [
+    "dsh-plugin-agent-tree",
+    "dsh-plugin-deck-studio",
+    "dsh-plugin-dev-workflow",
+    "dsh-plugin-dock",
+    "dsh-plugin-maoxuan-pet",
+    "dsh-plugin-multi-chat-windows",
+    "dsh-plugin-prompt-tips",
+    "dsh-plugin-quick-resume",
+    "dsh-plugin-slayer",
+    "dsh-plugin-token-burned"
+   ]
+  },
+  {
+   "owner": "gongyijie85",
+   "count": 6,
+   "packages": [
+    "dsh-agent-frugality",
+    "dsh-ecc-skills",
+    "dsh-ponytail-skills",
+    "dsh-repo-setup",
+    "mattpocock-skills-dsh",
+    "mattpocock-skills-dsh-zh"
+   ]
+  },
+  {
+   "owner": "light-cheng",
+   "count": 4,
+   "packages": [
+    "@lightcheng/dsh-slate",
+    "@lightcheng/dsh-strata",
+    "@lightcheng/dsh-translate",
+    "dsh-mem0"
+   ]
+  },
+  {
+   "owner": "zzr-rui-997",
+   "count": 4,
+   "packages": [
+    "dsh-academic-figure-ops",
+    "dsh-academic-ppt-ops",
+    "dsh-fluent-pyfluent-ops",
+    "dsh-project-dept"
+   ]
+  },
+  {
+   "owner": "bit0620",
+   "count": 4,
+   "packages": [
+    "dsh-bilingual-reader",
+    "dsh-reading-inbox",
+    "dsh-regress",
+    "dsh-worldquant"
+   ]
+  },
+  {
+   "owner": "veritaswiki",
+   "count": 4,
+   "packages": [
+    "dsh-caffeinate",
+    "dsh-expert-panel",
+    "dsh-macos-notifier",
+    "dsh-sidebar-fold-native"
+   ]
+  },
+  {
+   "owner": "rickt34",
+   "count": 4,
+   "packages": [
+    "dsh-compaction-manager",
+    "dsh-fake-logos",
+    "dsh-session-palette",
+    "dsh-super-leader"
+   ]
+  },
+  {
+   "owner": "omdsh-dev",
+   "count": 4,
+   "packages": [
+    "dsh-gonic",
+    "dsh-memos",
+    "dsh-pi-models",
+    "dsh-web-skin"
+   ]
+  },
+  {
+   "owner": "sonettogu14",
+   "count": 4,
+   "packages": [
+    "dsh-te",
+    "dsh-te-cost",
+    "dsh-te-facts",
+    "dsh-te-prune"
+   ]
+  },
+  {
+   "owner": "lizhijie429",
+   "count": 3,
+   "packages": [
+    "@lizhijie429/dsh-task-notifier",
+    "dsh-push-privacy-guard",
+    "dsh-root-temp-guard"
+   ]
+  },
+  {
+   "owner": "joreyyan",
+   "count": 3,
+   "packages": [
+    "@open-coo/dsh-effects",
+    "@open-coo/dsh-outbox",
+    "@open-coo/dsh-work-queue"
+   ]
+  },
+  {
+   "owner": "qiyaogongfang",
+   "count": 3,
+   "packages": [
+    "@qiyaogongfang/dsh-kb",
+    "@qiyaogongfang/dsh-rankings",
+    "dsh-mimaben"
+   ]
+  },
+  {
+   "owner": "baidu",
+   "count": 3,
+   "packages": [
+    "aiqicha-dsh-mcp-legal-oauth",
+    "aiqicha-dsh-mcp-oauth",
+    "aiqicha-dsh-mcp-tender-oauth"
+   ]
+  },
+  {
+   "owner": "gengyabc",
+   "count": 3,
+   "packages": [
+    "baicai-edu-learn",
+    "baicai-edu-math-board",
+    "baicai-edu-math-primary-low"
+   ]
+  },
+  {
+   "owner": "k0ndrateff",
+   "count": 3,
+   "packages": [
+    "dsh-atlassian-plugin",
+    "dsh-gitlab-plugin",
+    "dsh-sentry-plugin"
+   ]
+  },
+  {
+   "owner": "phocinae",
+   "count": 3,
+   "packages": [
+    "dsh-batch-triage",
+    "dsh-context-verdict",
+    "dsh-preclaim"
+   ]
+  },
+  {
+   "owner": "loyalchiiina",
+   "count": 3,
+   "packages": [
+    "dsh-chat-image-lightbox",
+    "dsh-piliaurora-wall",
+    "dsh-schedule-calendar"
+   ]
+  },
+  {
+   "owner": "fanyingnie2163663",
+   "count": 3,
+   "packages": [
+    "dsh-client-ui-weave",
+    "dsh-whale-care",
+    "dsh-whale-journal"
+   ]
+  },
+  {
+   "owner": "lninghaha",
+   "count": 3,
+   "packages": [
+    "dsh-coding-remote-kit",
+    "dsh-coding-subscription-oauth",
+    "dsh-hub-oauth-gateway"
+   ]
+  },
+  {
+   "owner": "epcn-fla",
+   "count": 3,
+   "packages": [
+    "dsh-custom-headers",
+    "dsh-observational-memory",
+    "dsh-prompt-translation"
+   ]
+  },
+  {
+   "owner": "chengyuchen1037",
+   "count": 3,
+   "packages": [
+    "dsh-drawboard",
+    "dsh-supermax",
+    "dsh-to-hyperv"
+   ]
+  },
+  {
+   "owner": "shinerain1",
+   "count": 3,
+   "packages": [
+    "dsh-evidence-lineage",
+    "dsh-label-workbench",
+    "dsh-ml-workbench"
+   ]
+  },
+  {
+   "owner": "william-jin-cmu",
+   "count": 3,
+   "packages": [
+    "dsh-global-launcher",
+    "dsh-native-runtimes",
+    "dsh-screen"
+   ]
+  }
+ ]
+}
