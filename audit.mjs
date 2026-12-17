@@ -25,7 +25,9 @@ fs.mkdirSync(DATA, { recursive: true })
 const cache = fs.existsSync(CACHE_FILE) ? JSON.parse(fs.readFileSync(CACHE_FILE, 'utf8')) : {}
 
 async function meta(name) {
-  const hit = cache[name]
+  // 6 小时缓存会让「刚发布修复」的包继续显示为被拒——第一版就是这样把 12 个已修好的
+  // 包报成仍然失败。NO_CACHE=1 跳过缓存，发版后立刻复测时用它。
+  const hit = process.env.NO_CACHE === '1' ? undefined : cache[name]
   if (hit && hit.data && Date.now() - hit.at < CACHE_TTL) return hit.data
   // 429 才是常态：16 并发直接把 registry 打限流。退避重试，别把限流记成「未发布」。
   for (let attempt = 0; attempt < 4; attempt += 1) {

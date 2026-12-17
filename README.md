@@ -172,3 +172,23 @@ Two things this shows that a single number cannot:
 27 of the 43 entries that stopped being installable between `rc.2` and `rc.3` did so **only because they
 enumerate pre-releases**. Nobody touched those packages; a new `rc` shipped and the enumeration no longer
 matched. That is `data/version-delta.json`.
+
+## Own debt, cleared
+
+`zjukop3` was the single largest contributor to the refused list — 37 of 837 entries, all from this kit's
+packages carrying `>=0.2.2-rc.1 <0.3.0-0`. Fixed at the source: 31 packages re-published with
+
+```jsonc
+"engines": { "dsh": ">=0.2.2-rc.1 || >=0.3.0-0 <0.4.0-0" }
+```
+
+Re-audited against the registry with `NO_CACHE=1` (the 6 h cache would otherwise keep reporting the old
+manifests — it did, for 12 packages, before the bypass existed):
+
+```
+{"target":"0.3.0-rc.3","total":32,"rejected":0,"rcEnumerated":0,"noEngines":0,"unreachable":0}
+```
+
+32 / 32 installable. Worth stating plainly because it is the one part of the audit that was self-inflicted:
+a report that asks 837 entries to fix their range while its author's own 37 sit in the same list is not
+credible.

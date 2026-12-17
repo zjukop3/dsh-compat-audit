@@ -1,0 +1,646 @@
+{
+ "at": "2026-12-17T03:22:49.013Z",
+ "refused": 837,
+ "authors": 607,
+ "top": [
+  {
+   "owner": "zjukop3",
+   "count": 37,
+   "packages": [
+    "dsh-adr-check@0.2.4",
+    "dsh-agreement-check@0.1.5",
+    "dsh-api-doc-check@0.1.5",
+    "dsh-bug-report-check@0.1.4",
+    "dsh-citelint@0.1.5",
+    "dsh-commit-msg-check@0.3.3",
+    "dsh-contributing-check@0.1.2",
+    "dsh-dockerfile-check@0.1.3",
+    "dsh-document-check@0.1.12",
+    "dsh-env-example-check@0.2.3",
+    "dsh-expense-claim-check@0.1.3",
+    "dsh-handover-check@0.2.7"
+   ],
+   "allRcPinned": false
+  },
+  {
+   "owner": "lznnnnn1998",
+   "count": 15,
+   "packages": [
+    "dsh-artcraft-plugin-cadcraft@0.2.15",
+    "dsh-artcraft-plugin-deckcraft@0.2.15",
+    "dsh-artcraft-plugin-designcraft@0.2.15",
+    "dsh-artcraft-plugin-effectcraft@0.2.15",
+    "dsh-artcraft-plugin-figcraft@0.2.15",
+    "dsh-artcraft-plugin-filmcraft@0.2.15",
+    "dsh-artcraft-plugin-gridcraft@0.2.15",
+    "dsh-artcraft-plugin-lightcraft@0.2.15",
+    "dsh-artcraft-plugin-pdfcraft@0.2.15",
+    "dsh-artcraft-plugin-photocraft@0.2.15",
+    "dsh-artcraft-plugin-soundcraft@0.2.15",
+    "dsh-artcraft-plugin-texturecraft@0.2.15"
+   ],
+   "allRcPinned": false
+  },
+  {
+   "owner": "aa2246740",
+   "count": 9,
+   "packages": [
+    "dsh-compact-saviour@0.2.9",
+    "dsh-cua-drive@0.2.2",
+    "dsh-dragndrop-attachments@1.3.2",
+    "dsh-messaging-gateway@0.2.5",
+    "dsh-notch@0.3.8",
+    "dsh-notch-focus@0.1.5",
+    "dsh-oauth-login@0.2.10",
+    "dsh-web-search-firecrawl@0.1.6",
+    "pstack-dsh@0.2.5"
+   ],
+   "allRcPinned": false
+  },
+  {
+   "owner": "loveandbeepbrother",
+   "count": 8,
+   "packages": [
+    "@loveandbeepbrother/dsh-galatea@0.1.0-preview.6",
+    "@loveandbeepbrother/dsh-galatea-agent-sdk@0.1.0-preview.6",
+    "@loveandbeepbrother/dsh-galatea-channels@0.1.0-preview.6",
+    "@loveandbeepbrother/dsh-galatea-cli@0.1.0-preview.6",
+    "@loveandbeepbrother/dsh-galatea-delegate@0.1.0-preview.6",
+    "@loveandbeepbrother/dsh-galatea-project-tasks@0.1.0-preview.6",
+    "@loveandbeepbrother/dsh-galatea-team@0.1.0-preview.6",
+    "@loveandbeepbrother/dsh-tts-service@0.1.0"
+   ],
+   "allRcPinned": false
+  },
+  {
+   "owner": "zengxiaolou",
+   "count": 8,
+   "packages": [
+    "@zengevent/dsh-effort-dial@0.8.2",
+    "dsh-annotate-browser@0.2.8",
+    "dsh-annotation@0.1.11",
+    "dsh-device-mirror@0.4.5",
+    "dsh-github-link@0.4.6",
+    "dsh-paste-chip@0.1.28",
+    "dsh-pr-panel@0.6.50",
+    "dsh-session-rail@0.1.16"
+   ],
+   "allRcPinned": false
+  },
+  {
+   "owner": "jayyuen666",
+   "count": 7,
+   "packages": [
+    "@jayyuen66/dsh-danger-guard@0.1.26",
+    "@jayyuen66/dsh-dir-prep-organize@0.1.19",
+    "@jayyuen66/dsh-lesson-loop@0.1.20",
+    "@jayyuen66/dsh-ocr-review@0.1.26",
+    "@jayyuen66/dsh-quality-gate@0.1.17",
+    "@jayyuen66/dsh-session-rescue@0.1.21",
+    "@jayyuen66/dsh-zvec-grep@0.1.25"
+   ],
+   "allRcPinned": false
+  },
+  {
+   "owner": "oxmumu3",
+   "count": 6,
+   "packages": [
+    "@oxmumu3/dot-dsh-management@0.6.0-preview.25",
+    "@oxmumu3/dsh-delivery-receipts@0.1.3-preview.3",
+    "@oxmumu3/dsh-evidence-ledger@0.1.3-preview.3",
+    "@oxmumu3/dsh-family-assistant@0.2.13",
+    "@oxmumu3/dsh-plugin-finder@0.17.1",
+    "@oxmumu3/dsh-project-companion@0.45.17"
+   ],
+   "allRcPinned": true
+  },
+  {
+   "owner": "geyaovip",
+   "count": 6,
+   "packages": [
+    "dsh-plugin-zhixing-ark-crm@1.2.0",
+    "dsh-plugin-zhixing-ark-erp@1.2.0",
+    "dsh-plugin-zhixing-ark-geo@1.2.0",
+    "dsh-plugin-zhixing-ark-manufacturing@1.2.0",
+    "dsh-plugin-zhixing-ark-mes@1.2.0",
+    "dsh-plugin-zhixing-ark-video-script@1.1.0"
+   ],
+   "allRcPinned": false
+  },
+  {
+   "owner": "tangyixiao",
+   "count": 6,
+   "packages": [
+    "dsh-pr-release-workspace@0.1.11",
+    "dsh-provider-doctor@0.1.13",
+    "dsh-sylvan-appearance@0.1.1",
+    "dsh-task-signal@0.1.4",
+    "dsh-workbuddy-connect-community@0.1.29",
+    "dsh-zcode-plan-bridge@0.7.3"
+   ],
+   "allRcPinned": false
+  },
+  {
+   "owner": "romany-saad",
+   "count": 5,
+   "packages": [
+    "@rs-dsh/dsh-automations@0.1.1",
+    "@rs-dsh/dsh-cockpit@0.3.3",
+    "@rs-dsh/dsh-drafts@0.1.2",
+    "@rs-dsh/dsh-quote@0.3.4",
+    "@rs-dsh/dsh-threads@0.5.0"
+   ],
+   "allRcPinned": false
+  },
+  {
+   "owner": "fnosp",
+   "count": 5,
+   "packages": [
+    "@tnnevol/dsh-codex-auth@10.0.1",
+    "@tnnevol/dsh-failover-search@10.0.1",
+    "@tnnevol/dsh-fnos@10.0.1",
+    "@tnnevol/dsh-midscene@10.0.1",
+    "@tnnevol/dsh-semi-ui-showcase@10.0.1"
+   ],
+   "allRcPinned": false
+  },
+  {
+   "owner": "axtut",
+   "count": 5,
+   "packages": [
+    "dsh-action-progress@1.7.0",
+    "dsh-gesture-control@0.1.9",
+    "dsh-latex-input@0.1.3",
+    "dsh-plugin-dualtransfer@0.2.16",
+    "dsh-study-tools@0.2.6"
+   ],
+   "allRcPinned": false
+  },
+  {
+   "owner": "spacerelay",
+   "count": 5,
+   "packages": [
+    "dsh-find-session@0.1.4",
+    "dsh-human-wait@0.2.6",
+    "dsh-subagent-control@1.1.1",
+    "dsh-subagent-route@1.0.3",
+    "dsh-team-limits@2.2.0"
+   ],
+   "allRcPinned": false
+  },
+  {
+   "owner": "goodjin",
+   "count": 4,
+   "packages": [
+    "@goodjin2/dsh-acp-agent@0.3.2",
+    "@goodjin2/dsh-auto-resume@0.1.0",
+    "@goodjin2/dsh-codex@0.1.2",
+    "@goodjin2/dsh-superpowers@0.3.1"
+   ],
+   "allRcPinned": false
+  },
+  {
+   "owner": "regularsyr7",
+   "count": 4,
+   "packages": [
+    "@rainybox/dsh-computer-control@0.1.0",
+    "@rainybox/dsh-session-delete@1.1.0",
+    "@rainybox/dsh-session-repair@0.1.0",
+    "@rainybox/dsh-vision-relay@0.1.1"
+   ],
+   "allRcPinned": false
+  },
+  {
+   "owner": "zyfgood",
+   "count": 4,
+   "packages": [
+    "@zyfgood/dsh-feishu-bot@0.9.0",
+    "@zyfgood/dsh-mobile@0.2.0",
+    "@zyfgood/dsh-web-search-tavily@0.2.0",
+    "@zyfgood/dsh-whale-girl@0.3.0"
+   ],
+   "allRcPinned": false
+  },
+  {
+   "owner": "dclef",
+   "count": 4,
+   "packages": [
+    "dsh-agent-foreman@0.5.1",
+    "dsh-bundle-cursor-acp@0.1.1",
+    "dsh-coding-time@0.1.2",
+    "dsh-cursor-dev@0.12.15"
+   ],
+   "allRcPinned": false
+  },
+  {
+   "owner": "tlewa",
+   "count": 4,
+   "packages": [
+    "dsh-better-choice@1.2.3",
+    "dsh-image-formats@0.1.1",
+    "dsh-opencode-go-router@0.7.1",
+    "dsh-sidebar-row-menu@1.13.2"
+   ],
+   "allRcPinned": false
+  },
+  {
+   "owner": "monta-6969",
+   "count": 4,
+   "packages": [
+    "dsh-coding-next-preset@0.7.3",
+    "dsh-compact-panel@0.5.3",
+    "dsh-eplan@0.16.4",
+    "dsh-session-path-export@1.1.3"
+   ],
+   "allRcPinned": false
+  },
+  {
+   "owner": "zhiwuli0228",
+   "count": 4,
+   "packages": [
+    "dsh-env-manager-plugin@0.2.0",
+    "dsh-image-router@0.6.8",
+    "dsh-memory-hub@0.8.1",
+    "token-usage-statistic@1.3.0"
+   ],
+   "allRcPinned": false
+  },
+  {
+   "owner": "wangtianyi00001-pixel",
+   "count": 4,
+   "packages": [
+    "dsh-go-caveman@0.1.1",
+    "dsh-go-codegraph@0.1.2",
+    "dsh-gov-audit@0.1.0",
+    "dsh-heat-panel@0.1.1"
+   ],
+   "allRcPinned": false
+  },
+  {
+   "owner": "bioaievolu",
+   "count": 4,
+   "packages": [
+    "dsh-md-studio@1.3.17",
+    "dsh-pane-find@0.1.1",
+    "dsh-superagent-ptc@0.1.12",
+    "dsh-token-tally@0.2.2"
+   ],
+   "allRcPinned": false
+  },
+  {
+   "owner": "yhm138",
+   "count": 3,
+   "packages": [
+    "@aspen138/dsh-btw@0.5.1",
+    "dsh-codex-session-pin@1.0.2",
+    "dsh-image-rescue@0.1.0"
+   ],
+   "allRcPinned": false
+  },
+  {
+   "owner": "hellonil",
+   "count": 3,
+   "packages": [
+    "@hellonil/dsh-rollback@0.1.1",
+    "@hellonil/dsh-whiteboard@0.1.1",
+    "dsh-auto-todo@0.1.2"
+   ],
+   "allRcPinned": false
+  },
+  {
+   "owner": "lovenndme",
+   "count": 3,
+   "packages": [
+    "@lovenndme/dsh-skill-panel@0.1.3",
+    "@lovenndme/dsh-workspace-memory@0.8.5",
+    "dsh-command-context@0.4.6"
+   ],
+   "allRcPinned": false
+  },
+  {
+   "owner": "morsewayne",
+   "count": 3,
+   "packages": [
+    "@morsewayne/dsh-agy-acp@2.6.2",
+    "@morsewayne/dsh-permission@0.2.0",
+    "dsh-octopus@3.0.3"
+   ],
+   "allRcPinned": false
+  },
+  {
+   "owner": "pymodel",
+   "count": 3,
+   "packages": [
+    "@pymodel/dsh-tavily@0.4.0",
+    "dsh-mcp-context7@0.3.0",
+    "dsh-mcp-firecrawl@0.3.0"
+   ],
+   "allRcPinned": false
+  },
+  {
+   "owner": "serein772",
+   "count": 3,
+   "packages": [
+    "@serein1178/dsh-quick-shot@1.0.5",
+    "@serein1178/dsh-todo-board@1.2.3",
+    "dsh-ccode@1.1.0"
+   ],
+   "allRcPinned": false
+  },
+  {
+   "owner": "takboo",
+   "count": 3,
+   "packages": [
+    "@takboo/dsh-coopanion@0.4.27",
+    "@takboo/dsh-session-bin@0.3.2",
+    "dsh-usage-state@0.4.17"
+   ],
+   "allRcPinned": false
+  },
+  {
+   "owner": "vlln",
+   "count": 3,
+   "packages": [
+    "@vlln/dsh-loop@0.8.0",
+    "@vlln/dsh-share-link@0.7.7",
+    "dsh-better-trajectory@0.3.6"
+   ],
+   "allRcPinned": false
+  },
+  {
+   "owner": "jjjjjjjjnnjnn",
+   "count": 3,
+   "packages": [
+    "dsh-ai-terminal-pet@1.2.37",
+    "dsh-remedy@0.5.1",
+    "dsh-triage@0.4.0"
+   ],
+   "allRcPinned": false
+  },
+  {
+   "owner": "sshooting",
+   "count": 3,
+   "packages": [
+    "dsh-billing-stats@1.1.2",
+    "dsh-event-fix@0.3.2",
+    "dsh-plugin-polish@0.1.1"
+   ],
+   "allRcPinned": false
+  },
+  {
+   "owner": "hulibuld",
+   "count": 3,
+   "packages": [
+    "dsh-hover-dict@1.4.0",
+    "dsh-reading@0.13.0",
+    "dsh-salary-flap@1.0.0"
+   ],
+   "allRcPinned": false
+  },
+  {
+   "owner": "sunshine334419520",
+   "count": 3,
+   "packages": [
+    "dsh-minimax-voice@0.2.1",
+    "dsh-smart-selection-translate@0.1.2",
+    "dsh-trackpad-zoom@0.1.1"
+   ],
+   "allRcPinned": false
+  },
+  {
+   "owner": "xqe-bkflda",
+   "count": 3,
+   "packages": [
+    "dshgo-dir-share@1.0.0",
+    "dshgo-ego-remote@0.1.1",
+    "dshgo-vmbridge@1.0.0"
+   ],
+   "allRcPinned": false
+  },
+  {
+   "owner": "bittersmilezzz",
+   "count": 2,
+   "packages": [
+    "@bittersmilezzz/dsh-model-selector@0.4.3",
+    "@bittersmilezzz/dsh-notify@0.4.5"
+   ],
+   "allRcPinned": false
+  },
+  {
+   "owner": "hhuangpanda",
+   "count": 2,
+   "packages": [
+    "@hhuangpanda/dsh-automation@0.3.40",
+    "dsh-tool-deny@0.1.2"
+   ],
+   "allRcPinned": false
+  },
+  {
+   "owner": "iggypcnfsky",
+   "count": 2,
+   "packages": [
+    "@iggylove/dsh-docs@1.1.0",
+    "@iggylove/dsh-sheets@1.0.0"
+   ],
+   "allRcPinned": false
+  },
+  {
+   "owner": "istarrydust",
+   "count": 2,
+   "packages": [
+    "@istarry/dsh-edit-regen@0.1.11",
+    "@istarry/dsh-ui-liquid-glass@0.1.8"
+   ],
+   "allRcPinned": false
+  },
+  {
+   "owner": "jidekaixin2dian",
+   "count": 2,
+   "packages": [
+    "@jidekaixin2dian/dsh-recall-search@0.1.0",
+    "@jidekaixin2dian/dsh-run-receipt@0.1.0-beta.2"
+   ],
+   "allRcPinned": false
+  },
+  {
+   "owner": "libraqg",
+   "count": 2,
+   "packages": [
+    "@libraqg/dsh-memories@0.1.0",
+    "ultra-documents@0.2.0"
+   ],
+   "allRcPinned": false
+  },
+  {
+   "owner": "mokuyoaxis",
+   "count": 2,
+   "packages": [
+    "@mokuyoaxis/agent-guard@0.3.8",
+    "@mokuyoaxis/dsh-iris@0.3.6"
+   ],
+   "allRcPinned": true
+  },
+  {
+   "owner": "nzlov",
+   "count": 2,
+   "packages": [
+    "@nzlov/dsh-acp@0.2.2",
+    "dsh-rainbow-activity@1.5.7"
+   ],
+   "allRcPinned": false
+  },
+  {
+   "owner": "shuind",
+   "count": 2,
+   "packages": [
+    "@shuind/dsh-codex-connect@0.2.11",
+    "@shuind/dsh-codex-harness@0.3.11"
+   ],
+   "allRcPinned": false
+  },
+  {
+   "owner": "tr1v3r",
+   "count": 2,
+   "packages": [
+    "@tr1v3r/dsh-proxy@0.2.6",
+    "dsh-quote-followup@0.2.12"
+   ],
+   "allRcPinned": false
+  },
+  {
+   "owner": "wangxiaocuo",
+   "count": 2,
+   "packages": [
+    "@wangxiaocuo/dsh-composer-prefill@0.4.4",
+    "@wangxiaocuo/dsh-session-trash@0.8.6"
+   ],
+   "allRcPinned": false
+  },
+  {
+   "owner": "wisdoverse",
+   "count": 2,
+   "packages": [
+    "@wisdoverse/dsh-inline-media-viewer@1.0.16",
+    "@wisdoverse/dsh-skills-manager@1.0.10"
+   ],
+   "allRcPinned": false
+  },
+  {
+   "owner": "wufeng0105",
+   "count": 2,
+   "packages": [
+    "@wufeng0105/dsh-plugin-kit@0.4.0",
+    "@wufeng0105/dsh-tool-keeper@0.8.1"
+   ],
+   "allRcPinned": false
+  },
+  {
+   "owner": "yornii",
+   "count": 2,
+   "packages": [
+    "@yornni/dsh-session-delete@1.0.2",
+    "@yornni/dsh-session-unfold@0.14.1"
+   ],
+   "allRcPinned": false
+  },
+  {
+   "owner": "ghang",
+   "count": 2,
+   "packages": [
+    "dsh-achievement-helper@0.2.2",
+    "dsh-cache-helper@0.3.3"
+   ],
+   "allRcPinned": false
+  },
+  {
+   "owner": "lijiaqi-ai-product-manager",
+   "count": 2,
+   "packages": [
+    "dsh-agent-compare@4.0.0",
+    "dsh-bug-gps@1.0.0"
+   ],
+   "allRcPinned": false
+  },
+  {
+   "owner": "sirius2alpha",
+   "count": 2,
+   "packages": [
+    "dsh-agent-history-import@1.0.1",
+    "dsh-session-retitle@1.0.0"
+   ],
+   "allRcPinned": false
+  },
+  {
+   "owner": "oh-dsh-plugins",
+   "count": 2,
+   "packages": [
+    "dsh-agentdeck@0.3.5",
+    "dsh-gpt-adapter@0.2.27"
+   ],
+   "allRcPinned": false
+  },
+  {
+   "owner": "zenvibecoding",
+   "count": 2,
+   "packages": [
+    "dsh-ai-gateway-provider@0.7.4",
+    "dsh-newapi-provider@0.9.4"
+   ],
+   "allRcPinned": false
+  },
+  {
+   "owner": "pravets",
+   "count": 2,
+   "packages": [
+    "dsh-ai-wiki@0.1.2",
+    "dsh-edt-projects@0.17.0"
+   ],
+   "allRcPinned": false
+  },
+  {
+   "owner": "onlyinliu",
+   "count": 2,
+   "packages": [
+    "dsh-ambient-gallery@1.0.0",
+    "dsh-session-console@0.1.1"
+   ],
+   "allRcPinned": false
+  },
+  {
+   "owner": "shiyan688",
+   "count": 2,
+   "packages": [
+    "dsh-attune@0.5.0",
+    "dsh-note-to-learn@0.1.11"
+   ],
+   "allRcPinned": false
+  },
+  {
+   "owner": "reg4916",
+   "count": 2,
+   "packages": [
+    "dsh-bar@0.4.1",
+    "dsh-doc-reader@0.2.0"
+   ],
+   "allRcPinned": false
+  },
+  {
+   "owner": "merusu",
+   "count": 2,
+   "packages": [
+    "dsh-better-notice@5.3.8",
+    "dsh-better-setting-page@0.1.10"
+   ],
+   "allRcPinned": false
+  },
+  {
+   "owner": "lidaqi001",
+   "count": 2,
+   "packages": [
+    "dsh-claude-code-delegate@1.2.0",
+    "dsh-codex-claude-pipeline@1.0.1"
+   ],
+   "allRcPinned": false
+  }
+ ]
+}
