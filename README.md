@@ -2,6 +2,14 @@
 
 Which DSH plugins can actually be installed on the current harness release.
 
+## If you just got an install refused
+
+**[→ Which version of this plugin can I install?](https://zjukop3.github.io/dsh-compat-audit/compat.html)**
+
+Pick your dsh version, type the package name, get the release the gate accepts — or paste a whole profile's
+`dependencies` at once. On `0.3.0-rc.3`, **264 of 8,354 plugins** install only if you step back to an older release than
+the newest one. The example in the error above is one of them: `dsh-remote@1.6.11` is refused, **`dsh-remote@1.6.7` is not**.
+
 Since `0.3.0`, DeepSeek Harness validates `engines.dsh` **at install time** and refuses the install outright:
 
 ```
