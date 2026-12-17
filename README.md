@@ -384,3 +384,36 @@ So the advice to the 837 is a ranking, not one line:
 The official repository does not accept external pull requests, but `CONTRIBUTING.md` names GitHub Discussions as the
 channel the team reads when allocating attention — so that is where the request for documentation went, phrased as a
 request for a paragraph, not for a code change.
+
+## Delivery log
+
+Every outward action, so the record is not a matter of recollection:
+
+| where | what | CI | state |
+|---|---|---|---|
+| [cat#23851](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/23851) | `check-engines.mjs` + tests | green, green | awaiting review |
+| [cat#23879](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/23879) | entry: `oneclickvirt/oneclickvirt` | green, green | awaiting merge |
+| [cat#23895](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/23895) | entry: `TongxinSteed/dsh-session-keeper` | queued | — |
+| [cat#23896](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/23896) | entry: `lllle1yh/dsh-aquarium` | queued | — |
+| [cat#23880](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/23880) | entry: `wunaihahage/dsh-fulltext-search` | `Submission gate` **red**, by design | clears itself in ~4h |
+| [hub#1168](https://github.com/dshplugin/dsh-plugin-hub/pull/1168) | ceiling/exact-pin fix in `dsh-compat.ts` | not triggered | awaiting review |
+
+The one red is informative rather than a mistake — the gate says exactly why:
+
+```
+repository is 0.8 days old (needs 1) — nothing to do: this check re-runs by itself
+and should clear in about 4h. No need to resubmit, push, or close and reopen
+```
+
+So the age floor is enforced literally, and a submission that misses it does not need a new PR. Worth knowing before writing the same warning into the description next time: state it, but do not act on it.
+
+## Which repository actually merges
+
+Checked before deciding where to spend effort:
+
+| repository | last merge of an outside PR |
+|---|---|
+| `awesome-dsh-plugin` | 2026-12-16, eight in the same minute — it processes entries in batches |
+| `dsh-plugin-hub` | 2026-11-23 — no outside merge in 24 days |
+
+That changes the expected value of the two paths: the catalog PRs are in a queue that moves daily; the hub PR is a fix waiting on a maintainer who has not merged anything external for three weeks. Both are worth leaving open, but only one is worth waiting on.
