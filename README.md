@@ -334,3 +334,40 @@ copied 621 times, that reads as caution and behaves as a delayed timer.
 
 Their combined weekly downloads: **243,412**. That is the reach that switches from "installs" to "refused at
 install time" on the day the stable tag lands, without a single author touching a package.
+
+## Dosage table: which range survives which future release
+
+Correction to the advice given earlier in this file. Running the runtime's **own** evaluator
+(`evaluatePluginCompatibility` exported by `@deepseek-ai/dsh-app-boot`, verified to agree with three hand-measured
+install attempts) across six host versions and six range shapes:
+
+| `engines.dsh` | rc.1 | rc.3 | 0.3.0 | 0.3.1 | 0.4.0-rc.1 | 0.4.0 |
+|---|---|---|---|---|---|---|
+| `0.3.0-rc.1 \|\| 0.3.0-rc.2` (enumerate) | ok | **refused** | refused | refused | refused | refused |
+| `>=0.2.2-rc.5 <0.3.0` | ok | ok | **refused** | refused | refused | refused |
+| `>=0.2.2-rc.1 <0.3.0-0` | **refused** | refused | refused | refused | refused | refused |
+| `>=0.3.0-0 <0.4.0-0` | ok | ok | ok | ok | **refused** | refused |
+| `>=0.2.2-rc.1 \|\| >=0.3.0-0 <0.4.0-0` | ok | ok | ok | ok | ok | **refused** |
+| `^0.2.2-rc.1` | refused | refused | refused | refused | refused | refused |
+
+Three things this settles, two of which contradict advice given earlier in this file:
+
+1. **An upper bound written `<0.3.0-0` is refused immediately, at `0.3.0-rc.1`.** Pre-releases sort in order
+   (`rc.1 > -0`), so `0.3.0-rc.1` is not `< 0.3.0-0`. The `-0` suffix makes an upper bound *stricter*, never safer —
+   the opposite of what it looks like.
+2. **`>=0.3.0-0 <0.4.0-0` survives all of `0.3.x` but dies at the first `0.4.0-rc.1`**, for the same reason. It is
+   a four-month fix, not a permanent one.
+3. **The only shape in this set that survives a whole `rc` series of the *next* major is the one that keeps an
+   unbounded older branch:** `>=0.2.2-rc.1 || >=0.3.0-0 <0.4.0-0`. The first branch has no upper bound, so
+   `0.4.0-rc.1` still satisfies it, and the package keeps installing through the `0.4` pre-release series while
+   still refusing `0.4.0` itself — which is the point at which an author should look again.
+
+So the advice to the 837 is a ranking, not one line:
+
+| | range | survives |
+|---|---|---|
+| best available | `>=0.2.2-rc.1 \|\| >=0.3.0-0 <0.4.0-0` | the `0.4` rc series, stops at `0.4.0` |
+| acceptable | `>=0.3.0-0 <0.4.0-0` | all of `0.3.x`, stops at `0.4.0-rc.1` |
+| avoid | `… <0.3.0` | nothing — drops at `0.3.0` |
+| avoid | `… <0.3.0-0` | nothing — drops at `0.3.0-rc.1` |
+| avoid | `0.3.0-rc.1 \|\| 0.3.0-rc.2` | nothing — drops at the next `rc` |
