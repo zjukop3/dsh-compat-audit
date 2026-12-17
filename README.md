@@ -290,3 +290,26 @@ group falls out at once on the first stable release. Measured on the real runtim
 | `>=0.2.2-rc.1 \|\| >=0.3.0-0 <0.4.0-0` (this repo's packages) | installs | installs |
 
 The last row is the only shape that survives both, and it is what the 622 need before the stable tag lands.
+
+## Where third-party pre-checks disagree with the runtime
+
+`dsh-plugin-hub` ships a `[dsh-too-old]` marker that is meant to stop compatibility failures being filed as
+"uncategorised". It compares only the **floor** of a declared range — `/(\d+)\.(\d+)\.(\d+)/`, first match, then
+`current >= floor` — so it cannot see an upper bound or an exact pin. Reproducing that algorithm against real
+runtime verdicts:
+
+| `engines.dsh` | host | hub says | runtime |
+|---|---|---|---|
+| `>=0.2.2-rc.5 <0.3.0` | `0.3.0-rc.3` | allows | installs |
+| `>=0.2.2-rc.5 <0.3.0` | `0.3.0` | allows | **refused** |
+| `0.3.0-rc.1` | `0.3.0-rc.3` | allows | **refused** |
+| `^0.2.1-rc.1` | `0.3.0-rc.3` | allows | **refused** |
+| `>=0.2.1-rc.2 <0.3.0` | `0.3.0` | allows | **refused** |
+
+Four of five land on the wrong side, and the third row is happening today (`@lincyaw/dsh` declares
+`0.3.0-rc.1`, so it is refused on `0.3.0-rc.3` while the pre-check calls the version sufficient). Reported as
+[dsh-plugin-hub#1166](https://github.com/dshplugin/dsh-plugin-hub/issues/1166) with a zero-dependency patch
+sketch — that project's `dependencies` is `{}`, so "just use semver" is not an acceptable answer there.
+
+The distinction that matters for the user: **too old → upgrade DSH; too new → upgrading does not help, wait for
+the plugin.** One marker cannot carry both.
