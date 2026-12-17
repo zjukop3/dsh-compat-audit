@@ -1,0 +1,3748 @@
+{
+ "at": "2026-12-17T04:43:25.574Z",
+ "current": "0.3.0-rc.3",
+ "next": "0.3.0",
+ "declared": 3956,
+ "refusedNow": 837,
+ "refusedThen": 1459,
+ "newlyBroken": 622,
+ "byStyle": {
+  "upper-bound": 621,
+  "exact-pin": 1,
+  "other": 0
+ },
+ "rows": [
+  {
+   "name": "@99galaxy/dsh-plugin-market",
+   "version": "1.2.2",
+   "range": ">=0.1.5-rc.1 <0.3.0",
+   "category": "market"
+  },
+  {
+   "name": "@albertwang08/dsh-comsol",
+   "version": "0.1.2",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "@alfredhuang211/dsh-tailscale",
+   "version": "0.1.4",
+   "range": ">=0.2.3-alpha.2 <0.3.0",
+   "category": "remote"
+  },
+  {
+   "name": "@ananke2077/dsh-office-desk",
+   "version": "0.3.2",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "@anime-fan-5903/dsh-sync",
+   "version": "0.3.4",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "dev"
+  },
+  {
+   "name": "@api4ward/dsh-gold-bundle",
+   "version": "0.1.0",
+   "range": ">=0.2.1-rc.5 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "@api4ward/dsh-weather-bundle",
+   "version": "0.1.0",
+   "range": ">=0.2.1-rc.5 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "@apipod/dsh-plugin",
+   "version": "0.1.0",
+   "range": ">=0.2.2-rc.5 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "@asd2233996/dsh-auto-context",
+   "version": "1.15.5",
+   "range": ">=0.2.0 <0.3.0",
+   "category": "memory"
+  },
+  {
+   "name": "@ayaojies/dsh-mobile-android-test",
+   "version": "1.9.0",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "remote"
+  },
+  {
+   "name": "@beellix-ai/dsh-web-gui",
+   "version": "0.1.1",
+   "range": ">=0.2.1-rc.4 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "@beings-labs/dsh-cloudflare-connector",
+   "version": "0.1.1",
+   "range": ">=0.2.0 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "@beings-labs/dsh-domain-manager",
+   "version": "0.2.1",
+   "range": ">=0.2.0 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "@breey05/dsh-balance-widget",
+   "version": "1.4.11",
+   "range": ">=0.2.1-rc.2 <0.3.0",
+   "category": "usage"
+  },
+  {
+   "name": "@caidazi/dsh-boards",
+   "version": "0.3.2",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "@camiletf/dsh-plugin-muse-chat",
+   "version": "0.201.0",
+   "range": ">=0.2.2-alpha.0 <0.3.0",
+   "category": "agi"
+  },
+  {
+   "name": "@cheemsup/dsh-plugin-console",
+   "version": "0.6.0",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "dev"
+  },
+  {
+   "name": "@chushiz/dsh-archive-manager",
+   "version": "0.11.1",
+   "range": ">=0.2.0-rc.2 <0.3.0",
+   "category": "session"
+  },
+  {
+   "name": "@cloudbase/dsh-plugin",
+   "version": "0.2.4",
+   "range": ">=0.1.0-rc.6 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "@cobola/dsh-geo",
+   "version": "0.17.1",
+   "range": ">=0.2.2-rc.5 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "@danneleung/dsh-multi-key-rotation",
+   "version": "1.1.0",
+   "range": ">=0.2.2-rc.3 <0.3.0",
+   "category": "usage"
+  },
+  {
+   "name": "@deepwhale-cn/dsh-industry-tax",
+   "version": "0.1.0",
+   "range": ">=0.1.0-rc.6 <0.3.0",
+   "category": "security"
+  },
+  {
+   "name": "@dsh-use/wallpaper-engine",
+   "version": "1.1.0",
+   "range": ">=0.2.0-rc.1 <0.3.0",
+   "category": "theme"
+  },
+  {
+   "name": "@dsh-work-plugin/bundle",
+   "version": "0.4.0",
+   "range": ">=0.2.2-rc.2 <0.3.0",
+   "category": "workflow"
+  },
+  {
+   "name": "@duke-dsh-plugins/dsh-token-stats",
+   "version": "1.13.0",
+   "range": ">=0.1.4-rc.2 <0.3.0 || ^0.2.1-rc.0",
+   "category": "usage"
+  },
+  {
+   "name": "@einfachllm/dsh-pomodoro-timer",
+   "version": "1.4.1",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "@emptyvessel_003/dsh-prompt-shelf",
+   "version": "0.1.2",
+   "range": ">=0.1.7-rc.2 <0.3.0",
+   "category": "workflow"
+  },
+  {
+   "name": "@fffangchenghao/dsh-web-search",
+   "version": "0.24.8",
+   "range": ">=0.2.1-rc.2 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "@finogeeks2026/finshield-dsh",
+   "version": "0.12.3",
+   "range": ">=0.2.1-rc.5 <0.3.0",
+   "category": "security"
+  },
+  {
+   "name": "@fluxvita/saveslot-dsh-plugin",
+   "version": "0.3.0",
+   "range": ">=0.2.0 <0.3.0",
+   "category": "memory"
+  },
+  {
+   "name": "@formamindpro/dsh-vibeforma",
+   "version": "1.1.1",
+   "range": ">=0.2.2-rc.5 <0.3.0",
+   "category": "voice"
+  },
+  {
+   "name": "@fukangz/dsh-bilibili-subtitles",
+   "version": "0.1.5",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "@garinz/dsh-favorites",
+   "version": "1.1.0",
+   "range": ">=0.2.3-alpha.2 <0.3.0",
+   "category": "session"
+  },
+  {
+   "name": "@gauss_world/dsh-plugin-kicad-guided-routing",
+   "version": "0.3.0",
+   "range": ">=0.2.2-rc.5 <0.3.0",
+   "category": "skill"
+  },
+  {
+   "name": "@hankai233/dsh-mermaid-studio",
+   "version": "0.3.2",
+   "range": ">=0.2.1-rc.2 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "@hiai-gg/dsh-docsmint",
+   "version": "1.0.10",
+   "range": ">=0.2.1-rc.5 <0.3.0",
+   "category": "memory"
+  },
+  {
+   "name": "@him666233/dsh-inline-diff",
+   "version": "1.4.1",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "@hukj/dsh-subagent-model-tags",
+   "version": "1.1.0",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "@huoweifang/dsh-mindmap",
+   "version": "0.4.0",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "docs"
+  },
+  {
+   "name": "@illli-studio/dsh-mory",
+   "version": "0.1.2",
+   "range": ">=0.2.1-rc.5 <0.3.0",
+   "category": "memory"
+  },
+  {
+   "name": "@jamesh-04/real-working-memory",
+   "version": "0.1.1",
+   "range": ">=0.2.2-rc.5 <0.3.0",
+   "category": "memory"
+  },
+  {
+   "name": "@jasonfreelab/dsh-superpowers",
+   "version": "0.4.0",
+   "range": ">=0.2.2-rc.4 <0.3.0",
+   "category": "skill"
+  },
+  {
+   "name": "@jasper_alaric/dsh-a-hallucination",
+   "version": "1.3.2",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "agi"
+  },
+  {
+   "name": "@jasper_alaric/dsh-hybrid-memory",
+   "version": "1.1.0",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "memory"
+  },
+  {
+   "name": "@jia-tools/dsh-remote-web-ui",
+   "version": "1.2.0",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "remote"
+  },
+  {
+   "name": "@jia-tools/dsh-session-context-config",
+   "version": "1.5.0",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "session"
+  },
+  {
+   "name": "@khglobal/dsh-nocco",
+   "version": "0.1.6",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "dev"
+  },
+  {
+   "name": "@koco-co/dsh-ocgo-usage",
+   "version": "1.0.1",
+   "range": ">=0.2.2-rc.5 <0.3.0",
+   "category": "usage"
+  },
+  {
+   "name": "@kyf-eng/dsh-threads",
+   "version": "0.3.0",
+   "range": ">=0.2.1-rc.2 <0.3.0",
+   "category": "session"
+  },
+  {
+   "name": "@leisureyu/dsh-chat",
+   "version": "0.2.1",
+   "range": ">=0.2.0 <0.3.0",
+   "category": "agi"
+  },
+  {
+   "name": "@lightcheng/dsh-slate",
+   "version": "0.2.9",
+   "range": ">=0.2.1-rc.5 <0.3.0",
+   "category": "workflow"
+  },
+  {
+   "name": "@lightcheng/dsh-strata",
+   "version": "0.5.3",
+   "range": ">=0.2.1-rc.5 <0.3.0",
+   "category": "session"
+  },
+  {
+   "name": "@lightcheng/dsh-translate",
+   "version": "0.1.6",
+   "range": ">=0.2.1-rc.5 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "@linyanzhi/dsh-mesh",
+   "version": "0.3.57",
+   "range": ">=0.2.0-rc.2 <0.3.0",
+   "category": "remote"
+  },
+  {
+   "name": "@lizhijie429/dsh-task-notifier",
+   "version": "0.9.0",
+   "range": ">=0.2.1-0 <0.3.0",
+   "category": "notify"
+  },
+  {
+   "name": "@lovedolove/dsh-codebase-memory-mcp",
+   "version": "0.1.10",
+   "range": ">=0.2.0 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "@lphehe/dsh-token-economizer",
+   "version": "0.1.1",
+   "range": ">=0.2.2-rc.3 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "@lucagiftzek/dsh-plugin-updates",
+   "version": "0.1.2",
+   "range": ">=0.1.5-rc.1 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "@lukema/dsh-news",
+   "version": "0.1.2",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "@lulaalu/dsh-session-tree",
+   "version": "0.1.3",
+   "range": ">=0.2.0 <0.3.0",
+   "category": "session"
+  },
+  {
+   "name": "@lvxianchao/dsh-web-guard",
+   "version": "3.1.0",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "security"
+  },
+  {
+   "name": "@lzn1998/dsh-langgraph",
+   "version": "1.7.2",
+   "range": ">=0.2.2-rc.5 <0.3.0",
+   "category": "workflow"
+  },
+  {
+   "name": "@m1khal3v/dsh-llm-key-rotation",
+   "version": "2.0.0",
+   "range": ">=0.2.1-rc.5 <0.3.0",
+   "category": "usage"
+  },
+  {
+   "name": "@m1khal3v/dsh-tool-codegraph",
+   "version": "2.0.0",
+   "range": ">=0.2.1-rc.5 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "@mebular/dsh-plugin",
+   "version": "0.3.9",
+   "range": ">=0.2.1-rc.2 <0.3.0",
+   "category": "memory"
+  },
+  {
+   "name": "@mimier/dsh-costline",
+   "version": "0.1.0",
+   "range": ">=0.2.2-rc.3 <0.3.0",
+   "category": "usage"
+  },
+  {
+   "name": "@minus77/pstack-dsh",
+   "version": "0.3.4",
+   "range": ">=0.2.2-rc.5 <0.3.0",
+   "category": "workflow"
+  },
+  {
+   "name": "@moyu-good/dsh-lark-bridge",
+   "version": "0.9.14",
+   "range": ">=0.2.1-rc.1 <0.3.0",
+   "category": "remote"
+  },
+  {
+   "name": "@nexscope/dsh-nexscope",
+   "version": "0.1.2",
+   "range": ">=0.2.0-rc.2 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "@npmghost/dsh-ram-meter",
+   "version": "0.1.3",
+   "range": ">=0.2.2-rc.2 <0.3.0",
+   "category": "dev"
+  },
+  {
+   "name": "@nz_in_dva/dsh-conch",
+   "version": "0.4.0",
+   "range": ">=0.2.0 <0.3.0",
+   "category": "notify"
+  },
+  {
+   "name": "@nzlov/dsh-bing-wallpaper",
+   "version": "1.13.2",
+   "range": ">=0.2.2-rc.4 <0.3.0",
+   "category": "theme"
+  },
+  {
+   "name": "@open-coo/dsh-effects",
+   "version": "0.1.0",
+   "range": ">=0.2.2-rc.5 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "@open-coo/dsh-outbox",
+   "version": "0.1.0",
+   "range": ">=0.2.2-rc.5 <0.3.0",
+   "category": "notify"
+  },
+  {
+   "name": "@open-coo/dsh-work-queue",
+   "version": "0.1.0",
+   "range": ">=0.2.2-rc.5 <0.3.0",
+   "category": "workflow"
+  },
+  {
+   "name": "@ouyang111/dsh-video-preview",
+   "version": "0.1.0",
+   "range": ">=0.2.2-rc.5 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "@perrylink/dsh-github",
+   "version": "0.7.37",
+   "range": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+   "category": "git"
+  },
+  {
+   "name": "@perrylink/dsh-research-suite",
+   "version": "0.1.0",
+   "range": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "@plugin-academy/dsh-plugin-academy",
+   "version": "0.3.0",
+   "range": ">=0.2.2-rc.3 <0.3.0",
+   "category": "market"
+  },
+  {
+   "name": "@qiyaogongfang/dsh-kb",
+   "version": "1.0.4",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "docs"
+  },
+  {
+   "name": "@qiyaogongfang/dsh-rankings",
+   "version": "0.2.0",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "@quyue1541/dsh-task-pulse",
+   "version": "4.0.0",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "@ron777/dsh-printer",
+   "version": "0.1.2",
+   "range": ">=0.2.2-0 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "@sakura12/oh-my-deepseekharness",
+   "version": "0.8.1",
+   "range": ">=0.1.2-rc.1 <0.1.3 || >=0.1.5-rc.1 <0.1.6 || >=0.1.7-rc.1 <0.2.0 || >=0.2.0-rc.1 <0.3.0",
+   "category": "workflow"
+  },
+  {
+   "name": "@sanmumu/dsh-bead-studio",
+   "version": "0.5.2-beta.1",
+   "range": ">=0.2.1-rc.2 <0.3.0",
+   "category": "fun"
+  },
+  {
+   "name": "@shallbay/dsh-bridge-browser",
+   "version": "1.2.1",
+   "range": ">=0.2.0-0 <0.3.0",
+   "category": "browser"
+  },
+  {
+   "name": "@strepsiades/dsh-remote-ssh",
+   "version": "1.2.0",
+   "range": ">=0.2.1-rc.5 <0.3.0",
+   "category": "remote"
+  },
+  {
+   "name": "@stu60day/dsh-whalesong",
+   "version": "2.7.6",
+   "range": ">=0.2.1 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "@suifei/dsh-pmo-button",
+   "version": "0.13.3",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "agi"
+  },
+  {
+   "name": "@summertig/dsh-quick-restart",
+   "version": "1.0.2",
+   "range": ">=0.2.2-rc.3 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "@t4ngk1ng/dsh-loom",
+   "version": "0.7.2",
+   "range": ">=0.2.1-rc.2 <0.3.0",
+   "category": "session"
+  },
+  {
+   "name": "@triagmas/dsh-smart-dictation",
+   "version": "1.0.3",
+   "range": ">=0.2.3-alpha.4 <0.3.0",
+   "category": "voice"
+  },
+  {
+   "name": "@vigalai/dsh-plugin-zerone",
+   "version": "0.1.6",
+   "range": ">=0.2.1-rc.2 <0.3.0",
+   "category": "skill"
+  },
+  {
+   "name": "@weeh/dsh-cost-display",
+   "version": "0.1.1",
+   "range": ">=0.2.1-rc.4 <0.3.0",
+   "category": "usage"
+  },
+  {
+   "name": "@whitestarlau/dsh-freehand-mode",
+   "version": "0.2.0",
+   "range": ">=0.2.2-rc.5 <0.3.0",
+   "category": "agi"
+  },
+  {
+   "name": "@wjj865-code/dsh-orchestrator",
+   "version": "1.9.2",
+   "range": ">=0.2.2-rc.2 <0.3.0",
+   "category": "agi"
+  },
+  {
+   "name": "@wufeng0105/dsh-teammate-model-picker",
+   "version": "0.3.3",
+   "range": ">=0.2.1-rc.5 <0.3.0",
+   "category": "model"
+  },
+  {
+   "name": "@xidong-ai/dsh-rate-limiter",
+   "version": "0.3.4",
+   "range": ">=0.1.0-rc.7 <0.3.0",
+   "category": "usage"
+  },
+  {
+   "name": "@xlennart/dsh-side-chat",
+   "version": "1.2.3",
+   "range": ">=0.1.7-rc.2 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "@xueray/dsh-web-bridge",
+   "version": "0.4.10",
+   "range": ">=0.2.1-rc.2 <0.3.0",
+   "category": "session"
+  },
+  {
+   "name": "@xxxyz/dsh-mcp-manager",
+   "version": "3.0.2",
+   "range": ">=0.2.1-rc.2 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "@yankeguo/dsh-devlead-bundle",
+   "version": "0.4.3",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "workflow"
+  },
+  {
+   "name": "@yankeguo/dsh-infini-goal-bundle",
+   "version": "0.3.0",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "workflow"
+  },
+  {
+   "name": "@yaorenliang/dsh-notify",
+   "version": "0.1.9",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "notify"
+  },
+  {
+   "name": "@yaorenliang/dsh-session-card",
+   "version": "0.1.8",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "session"
+  },
+  {
+   "name": "@yimiliya/dsh-prompt-optimizer-bundle",
+   "version": "1.0.5",
+   "range": ">=0.2.2-rc.5 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "@yumiku/dsh-commandcode-quota",
+   "version": "1.4.1",
+   "range": ">=0.2.0 <0.3.0",
+   "category": "usage"
+  },
+  {
+   "name": "@zaykoff/dsh-sound-alerts",
+   "version": "1.4.2",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "notify"
+  },
+  {
+   "name": "@zhangwansen123/dsh-skill-switch",
+   "version": "1.0.1",
+   "range": ">=0.2.2-rc.2 <0.3.0",
+   "category": "skill"
+  },
+  {
+   "name": "@zhubai0528/dsh-client-ui-aqua-community-fix",
+   "version": "2.0.10",
+   "range": ">=0.2.1-0 <0.3.0",
+   "category": "theme"
+  },
+  {
+   "name": "@zknyy/dsh-session-highlight",
+   "version": "1.0.2",
+   "range": ">=0.2.0-rc.2 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "@zlqd123/dsh-timed-send",
+   "version": "0.4.1",
+   "range": ">=0.2.0 <0.3.0",
+   "category": "session"
+  },
+  {
+   "name": "agent-crop-dsh",
+   "version": "0.8.4",
+   "range": ">=0.2.1 <0.3.0",
+   "category": "agi"
+  },
+  {
+   "name": "aiqicha-dsh-mcp-legal-oauth",
+   "version": "0.1.1",
+   "range": ">=0.2.2-rc.3 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "aiqicha-dsh-mcp-oauth",
+   "version": "0.1.1",
+   "range": ">=0.2.2-rc.3 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "aiqicha-dsh-mcp-tender-oauth",
+   "version": "0.1.1",
+   "range": ">=0.2.2-rc.3 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "baicai-edu-learn",
+   "version": "0.1.7",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "skill"
+  },
+  {
+   "name": "baicai-edu-math-board",
+   "version": "0.6.3",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "baicai-edu-math-primary-low",
+   "version": "0.1.6",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "skill"
+  },
+  {
+   "name": "chobits-chii-dsh",
+   "version": "1.0.2",
+   "range": ">=0.2.1-rc.5 <0.3.0",
+   "category": "theme"
+  },
+  {
+   "name": "claude-code-mode",
+   "version": "0.3.6",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "deepclear-ui",
+   "version": "1.3.3",
+   "range": ">=0.2.2-rc.3 <0.3.0",
+   "category": "theme"
+  },
+  {
+   "name": "deepseek-gruvbox-themes",
+   "version": "1.0.5",
+   "range": ">=0.2.2-0 <0.3.0",
+   "category": "theme"
+  },
+  {
+   "name": "dsh_wechat_bot_talkingabout",
+   "version": "0.1.0",
+   "range": ">=0.2.2-rc.5 <0.3.0",
+   "category": "session"
+  },
+  {
+   "name": "dsh-3d-magic-house",
+   "version": "0.8.7",
+   "range": ">=0.2.2-rc.5 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-academic-figure-ops",
+   "version": "1.1.0",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "skill"
+  },
+  {
+   "name": "dsh-academic-ppt-ops",
+   "version": "1.0.4",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "skill"
+  },
+  {
+   "name": "dsh-academic-web-proxy",
+   "version": "0.2.2",
+   "range": ">=0.2.0-rc.2 <0.3.0 || 0.2.1-rc.2 || 0.2.2-rc.5",
+   "category": "browser"
+  },
+  {
+   "name": "dsh-account-balance-pill",
+   "version": "0.1.1",
+   "range": ">=0.2.2-rc.3 <0.3.0",
+   "category": "usage"
+  },
+  {
+   "name": "dsh-adapt-packs",
+   "version": "0.3.6",
+   "range": ">=0.2.1-rc.2 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-aftermath",
+   "version": "0.7.1",
+   "range": ">=0.2.2-0 <0.3.0",
+   "category": "session"
+  },
+  {
+   "name": "dsh-agent-frugality",
+   "version": "0.1.7",
+   "range": ">=0.1.0-rc.6 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-agent-presets",
+   "version": "0.1.2",
+   "range": ">=0.2.2-rc.5 <0.3.0",
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-agent-proxy",
+   "version": "0.2.0",
+   "range": ">=0.2.1 <0.3.0",
+   "category": "git"
+  },
+  {
+   "name": "dsh-agent-team-viewer",
+   "version": "0.2.0",
+   "range": ">=0.2.1-rc.5 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-ai-reading-room",
+   "version": "0.5.3",
+   "range": ">=0.2.2-rc.2 <0.3.0",
+   "category": "docs"
+  },
+  {
+   "name": "dsh-aide",
+   "version": "0.12.0",
+   "range": ">=0.2.1-rc.2 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-aireport",
+   "version": "0.2.0",
+   "range": ">=0.2.0-0 <0.3.0",
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-analyze",
+   "version": "0.1.12",
+   "range": ">=0.2.1-rc.2 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-answer-timing",
+   "version": "1.0.1",
+   "range": ">=0.2.1-rc.2 <0.3.0",
+   "category": "usage"
+  },
+  {
+   "name": "dsh-anthropic-fonts",
+   "version": "0.3.0",
+   "range": ">=0.1.0-rc.7 <0.3.0",
+   "category": "theme"
+  },
+  {
+   "name": "dsh-apis",
+   "version": "0.3.27",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "model"
+  },
+  {
+   "name": "dsh-aqua-input-check",
+   "version": "0.2.17",
+   "range": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-archive-check",
+   "version": "0.2.14",
+   "range": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-ask-from-text",
+   "version": "0.1.27",
+   "range": ">=0.2.2-0 <0.3.0",
+   "category": "session"
+  },
+  {
+   "name": "dsh-ask-selection",
+   "version": "0.2.1",
+   "range": ">=0.2.1-rc.3 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-atelier-plugin",
+   "version": "1.7.0",
+   "range": ">=0.2.1-rc.5 <0.3.0",
+   "category": "dev"
+  },
+  {
+   "name": "dsh-atlassian-plugin",
+   "version": "0.5.1",
+   "range": ">=0.2.0 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-auto-open-web",
+   "version": "0.1.31",
+   "range": ">=0.1.5-rc.1 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-auto-preset-guard",
+   "version": "0.1.0",
+   "range": ">=0.2.0 <0.3.0",
+   "category": "security"
+  },
+  {
+   "name": "dsh-autopilot-harness",
+   "version": "0.1.3",
+   "range": ">=0.2.1-rc.2 <0.3.0",
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-background-agents",
+   "version": "0.10.3",
+   "range": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0",
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-bailian-model-catalog",
+   "version": "0.1.9",
+   "range": ">=0.2.0-rc.2 <0.3.0",
+   "category": "model"
+  },
+  {
+   "name": "dsh-balance-strip",
+   "version": "0.1.5",
+   "range": ">=0.2.1-rc.2 <0.3.0",
+   "category": "usage"
+  },
+  {
+   "name": "dsh-batch-triage",
+   "version": "0.1.5",
+   "range": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-better-right-click",
+   "version": "0.6.6",
+   "range": ">=0.2.1-rc.2 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-bid-ca-precheck",
+   "version": "0.2.16",
+   "range": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-bid-health-check",
+   "version": "0.1.6",
+   "range": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-bid-qual-check",
+   "version": "0.2.15",
+   "range": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-bilibili-bridge",
+   "version": "0.1.4",
+   "range": ">=0.1.0-rc.6 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-bilingual-reader",
+   "version": "0.3.0",
+   "range": ">=0.2.0 <0.3.0",
+   "category": "docs"
+  },
+  {
+   "name": "dsh-billing-center",
+   "version": "1.3.0",
+   "range": ">=0.2.1-rc.1 <0.3.0",
+   "category": "usage"
+  },
+  {
+   "name": "dsh-billing-statistics",
+   "version": "1.14.0",
+   "range": ">=0.2.1-rc.5 <0.3.0",
+   "category": "usage"
+  },
+  {
+   "name": "dsh-blockpilot",
+   "version": "0.2.1",
+   "range": ">=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-botgroup",
+   "version": "0.7.10",
+   "range": ">=0.2.1-rc.2 <0.3.0",
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-brand-color",
+   "version": "0.1.1",
+   "range": ">=0.2.0-rc.2 <0.3.0",
+   "category": "theme"
+  },
+  {
+   "name": "dsh-browser-element-picker",
+   "version": "1.5.0",
+   "range": ">=0.2.2-rc.5 <0.3.0",
+   "category": "browser"
+  },
+  {
+   "name": "dsh-browser-use-automation",
+   "version": "1.0.1",
+   "range": ">=0.1.1-rc.2 <0.3.0",
+   "category": "browser"
+  },
+  {
+   "name": "dsh-buddy-expert-hub",
+   "version": "2.2.0",
+   "range": ">=0.1.5-0 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0",
+   "category": "skill"
+  },
+  {
+   "name": "dsh-builtin-browser",
+   "version": "1.2.2",
+   "range": ">=0.2.2-rc.3 <0.3.0",
+   "category": "browser"
+  },
+  {
+   "name": "dsh-cad-harness",
+   "version": "0.2.1-preview.3",
+   "range": ">=0.2.1-rc.2 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-cad-studio",
+   "version": "0.46.3",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-caffeinate",
+   "version": "0.1.2",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-campus-net",
+   "version": "0.3.2",
+   "range": ">=0.2.0-rc.1 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-canteen-retention-check",
+   "version": "0.2.5",
+   "range": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-caption-bar",
+   "version": "0.2.0",
+   "range": ">=0.2.1-rc.3 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-card-tree",
+   "version": "0.9.4",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "session"
+  },
+  {
+   "name": "dsh-chat-ctxmenu",
+   "version": "2.0.0",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-chat-image-lightbox",
+   "version": "1.9.6",
+   "range": ">=0.1.7-0 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-chatgpt-connect",
+   "version": "0.3.4",
+   "range": ">=0.1.7-rc.1 <0.3.0",
+   "category": "model"
+  },
+  {
+   "name": "dsh-chatgpt-siwc",
+   "version": "2.3.0",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "model"
+  },
+  {
+   "name": "dsh-claude-memory",
+   "version": "0.1.1",
+   "range": ">=0.1.2-rc.1 <0.3.0",
+   "category": "memory"
+  },
+  {
+   "name": "dsh-claude-moonblade",
+   "version": "0.1.6",
+   "range": ">=0.2.2-rc.3 <0.3.0",
+   "category": "theme"
+  },
+  {
+   "name": "dsh-claude-project-ui",
+   "version": "0.5.3",
+   "range": ">=0.2.1-rc.2 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-client-ui-weave",
+   "version": "0.2.3",
+   "range": ">=0.2.2-rc.3 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-clinic",
+   "version": "0.8.2",
+   "range": ">=0.2.1-0 <0.3.0",
+   "category": "dev"
+  },
+  {
+   "name": "dsh-code-audit",
+   "version": "0.7.0",
+   "range": ">=0.1.1-rc.2 <0.3.0",
+   "category": "security"
+  },
+  {
+   "name": "dsh-codebuddy-cli",
+   "version": "0.4.15",
+   "range": ">=0.2.1-rc.2 <0.3.0",
+   "category": "model"
+  },
+  {
+   "name": "dsh-codex-runner",
+   "version": "0.5.0-rc.2",
+   "range": ">=0.2.0-rc.2 <0.3.0",
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-coding-remote-kit",
+   "version": "0.7.2",
+   "range": ">=0.1.1-rc.2 <0.3.0",
+   "category": "remote"
+  },
+  {
+   "name": "dsh-coding-subscription-oauth",
+   "version": "0.8.8",
+   "range": ">=0.1.1-rc.2 <0.3.0",
+   "category": "model"
+  },
+  {
+   "name": "dsh-coexist-plugin",
+   "version": "0.1.2",
+   "range": ">=0.2.0 <0.3.0",
+   "category": "dev"
+  },
+  {
+   "name": "dsh-community-bench",
+   "version": "0.2.6",
+   "range": ">=0.2.1-0 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-compaction-manager",
+   "version": "0.4.0",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "session"
+  },
+  {
+   "name": "dsh-compaction-sticky-window",
+   "version": "0.9.1",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "memory"
+  },
+  {
+   "name": "dsh-composer-model-controls",
+   "version": "0.5.0",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-construction-doc-check",
+   "version": "0.1.6",
+   "range": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-content-search",
+   "version": "1.0.1",
+   "range": ">=0.1.6-alpha.1 <0.3.0",
+   "category": "session"
+  },
+  {
+   "name": "dsh-context-archive",
+   "version": "0.10.4",
+   "range": ">=0.2.1-rc.1 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-context-verdict",
+   "version": "0.1.4",
+   "range": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+   "category": "dev"
+  },
+  {
+   "name": "dsh-contract-stance",
+   "version": "0.2.14",
+   "range": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-copy-as",
+   "version": "0.1.0",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-costacean",
+   "version": "0.1.3",
+   "range": ">=0.2.2-rc.3 <0.3.0",
+   "category": "usage"
+  },
+  {
+   "name": "dsh-custom-headers",
+   "version": "0.6.1",
+   "range": ">=0.3.0-rc.1 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-customs-doc-check",
+   "version": "0.2.13",
+   "range": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-dafeiyu-emotion",
+   "version": "0.3.4",
+   "range": ">=0.2.1-rc.2 <0.3.0",
+   "category": "voice"
+  },
+  {
+   "name": "dsh-darksouls-guide",
+   "version": "0.11.4",
+   "range": ">=0.2.1-rc.1 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-date-model",
+   "version": "0.1.4",
+   "range": ">=0.2.2-rc.5 <0.3.0",
+   "category": "fun"
+  },
+  {
+   "name": "dsh-decision-engine",
+   "version": "2.4.3",
+   "range": ">=0.2.0 <0.3.0",
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-deep-insight",
+   "version": "0.2.0-alpha.35",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-deepseek-asr",
+   "version": "0.1.3",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "voice"
+  },
+  {
+   "name": "dsh-deepworker",
+   "version": "0.1.6",
+   "range": ">=0.2.1-rc.1 <0.3.0",
+   "category": "session"
+  },
+  {
+   "name": "dsh-demurrage-ledger",
+   "version": "0.2.14",
+   "range": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-design-board",
+   "version": "0.2.2",
+   "range": ">=0.2.0-0 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-design-mode",
+   "version": "1.0.2",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-desktop-ball",
+   "version": "0.19.3",
+   "range": ">=0.2.1-rc.2 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-diagram-studio",
+   "version": "1.5.0",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-dialog-fence",
+   "version": "0.15.2",
+   "range": ">=0.2.0 <0.3.0",
+   "category": "dev"
+  },
+  {
+   "name": "dsh-douyin-agent",
+   "version": "1.4.7",
+   "range": ">=0.2.0-rc.2 <0.3.0",
+   "category": "browser"
+  },
+  {
+   "name": "dsh-douyin-agent-plus",
+   "version": "1.4.9",
+   "range": ">=0.2.0-rc.2 <0.3.0",
+   "category": "fun"
+  },
+  {
+   "name": "dsh-dragon-maid-pet",
+   "version": "1.0.3",
+   "range": ">=0.2.1-rc.5 <0.3.0",
+   "category": "fun"
+  },
+  {
+   "name": "dsh-drawboard",
+   "version": "0.1.0",
+   "range": ">=0.2.1-rc.1 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-drill-script-check",
+   "version": "0.2.13",
+   "range": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-dsml-leak-guard",
+   "version": "0.2.0",
+   "range": ">=0.2.1-rc.2 <0.3.0",
+   "category": "session"
+  },
+  {
+   "name": "dsh-ecc-skills",
+   "version": "0.6.3",
+   "range": ">=0.1.0-rc.6 <0.3.0",
+   "category": "skill"
+  },
+  {
+   "name": "dsh-egm",
+   "version": "0.3.1",
+   "range": ">=0.2.1-rc.5 <0.3.0",
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-ego-webqa",
+   "version": "0.1.8",
+   "range": ">=0.1.5-rc.1 <0.3.0",
+   "category": "browser"
+  },
+  {
+   "name": "dsh-eia-guide-check",
+   "version": "0.2.14",
+   "range": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-emergency-plan",
+   "version": "0.2.13",
+   "range": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-emoji-panel",
+   "version": "1.0.0",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-engramory-recall",
+   "version": "0.21.0",
+   "range": ">=0.1.0 <0.3.0",
+   "category": "memory"
+  },
+  {
+   "name": "dsh-enhance",
+   "version": "0.4.2",
+   "range": ">=0.2.1-rc.1 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-ensp",
+   "version": "1.0.0",
+   "range": ">=0.2.0 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-essay-rubric-check",
+   "version": "0.2.13",
+   "range": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-everywhere",
+   "version": "0.1.2",
+   "range": ">=0.1.5-rc.2 <0.3.0",
+   "category": "remote"
+  },
+  {
+   "name": "dsh-evidence-check",
+   "version": "0.2.16",
+   "range": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-evidence-lineage",
+   "version": "0.2.0",
+   "range": ">=0.2.2-alpha.3 <0.3.0",
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-excalidraw",
+   "version": "0.1.1",
+   "range": ">=0.2.1-rc.1 <0.3.0",
+   "category": "docs"
+  },
+  {
+   "name": "dsh-excalidraw-canvas",
+   "version": "0.10.0",
+   "range": ">=0.2.2-rc.5 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-excel-reconcile",
+   "version": "0.1.7",
+   "range": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-exchange-mail",
+   "version": "0.1.1",
+   "range": ">=0.2.0-rc.2 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-expert-panel",
+   "version": "0.3.0",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-explainer",
+   "version": "0.3.0",
+   "range": ">=0.2.1-rc.2 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-export-center-plugin",
+   "version": "1.3.4",
+   "range": ">=0.2.2-rc.5 <0.3.0",
+   "category": "session"
+  },
+  {
+   "name": "dsh-export-ctl-check",
+   "version": "0.2.16",
+   "range": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-fake-logos",
+   "version": "0.2.0",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-famling",
+   "version": "0.14.3",
+   "range": ">=0.2.1-rc.5 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+   "category": "fun"
+  },
+  {
+   "name": "dsh-file-history",
+   "version": "0.4.4",
+   "range": ">=0.1.7-rc.2 <0.3.0",
+   "category": "session"
+  },
+  {
+   "name": "dsh-file-terminal",
+   "version": "1.2.3",
+   "range": ">=0.2.0-rc.2 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-find-nyaa-anime-release",
+   "version": "0.2.15",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-fish-ui",
+   "version": "0.11.0",
+   "range": ">=0.2.2-rc.3 <0.3.0",
+   "category": "theme"
+  },
+  {
+   "name": "dsh-flash",
+   "version": "1.4.4",
+   "range": ">=0.2.1-rc.1 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-flash-skin",
+   "version": "0.3.0",
+   "range": ">=0.2.1-rc.1 <0.3.0",
+   "category": "theme"
+  },
+  {
+   "name": "dsh-float",
+   "version": "0.1.0",
+   "range": ">=0.2.1-rc.2 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-fluent-pyfluent-ops",
+   "version": "1.1.1",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "skill"
+  },
+  {
+   "name": "dsh-fmea-table-check",
+   "version": "0.2.13",
+   "range": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-forecast-penalty",
+   "version": "0.2.13",
+   "range": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-free-mode",
+   "version": "1.3.2",
+   "range": ">=0.2.1-rc.3 <0.3.0",
+   "category": "agi"
+  },
+  {
+   "name": "dsh-fusion360-bridge",
+   "version": "0.2.0",
+   "range": ">=0.2.2-rc.5 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-game-market",
+   "version": "1.5.7",
+   "range": ">=0.2.0 <0.3.0",
+   "category": "fun"
+  },
+  {
+   "name": "dsh-gear-mode",
+   "version": "0.2.0",
+   "range": ">=0.2.1-rc.2 <0.3.0",
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-gitlab-plugin",
+   "version": "0.4.2",
+   "range": ">=0.2.0 <0.3.0",
+   "category": "git"
+  },
+  {
+   "name": "dsh-gitnexus-plus",
+   "version": "0.1.12",
+   "range": ">=0.2.0-rc.2 <0.3.0",
+   "category": "git"
+  },
+  {
+   "name": "dsh-glassbox",
+   "version": "0.2.4",
+   "range": ">=0.2.2-rc.3 <0.3.0",
+   "category": "security"
+  },
+  {
+   "name": "dsh-global-launcher",
+   "version": "0.1.0",
+   "range": ">=0.2.1-rc.5 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-glossary-toolbox",
+   "version": "0.1.0",
+   "range": ">=0.2.2-rc.5 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-goal-budget",
+   "version": "0.10.3",
+   "range": ">=0.2.1-rc.5 <0.3.0",
+   "category": "usage"
+  },
+  {
+   "name": "dsh-gongwen-flow-check",
+   "version": "0.2.14",
+   "range": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-gongwen-word-check",
+   "version": "0.2.15",
+   "range": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-gonic",
+   "version": "0.3.1",
+   "range": ">=0.2.1-rc.2 <0.3.0",
+   "category": "fun"
+  },
+  {
+   "name": "dsh-gpt-link",
+   "version": "0.2.0",
+   "range": ">=0.2.1-rc.2 <0.3.0",
+   "category": "model"
+  },
+  {
+   "name": "dsh-gta6",
+   "version": "0.1.4",
+   "range": ">=0.2.0 <0.3.0",
+   "category": "theme"
+  },
+  {
+   "name": "dsh-guard-labs-evidence-check",
+   "version": "0.2.0-beta.1",
+   "range": ">=0.2.1-rc.2 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-guard-plan-qc",
+   "version": "0.2.13",
+   "range": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-guizang-design",
+   "version": "0.1.4",
+   "range": ">=0.2.1-rc.2 <0.3.0",
+   "category": "skill"
+  },
+  {
+   "name": "dsh-hazchem-check",
+   "version": "0.2.16",
+   "range": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-hazplan-check",
+   "version": "0.2.15",
+   "range": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-health-management",
+   "version": "1.7.2",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-hello",
+   "version": "0.2.0",
+   "range": ">=0.2.2-0 <0.3.0",
+   "category": "remote"
+  },
+  {
+   "name": "dsh-hidden-risk-map",
+   "version": "0.2.13",
+   "range": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-hoi4-modding",
+   "version": "3.4.0",
+   "range": ">=0.2.0 <0.3.0",
+   "category": "skill"
+  },
+  {
+   "name": "dsh-hooks-lite",
+   "version": "0.1.0",
+   "range": ">=0.2.1-rc.3 <0.3.0",
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-hot-search",
+   "version": "0.1.3",
+   "range": ">=0.2.0-rc.1 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-hr-plugin",
+   "version": "0.1.1",
+   "range": ">=0.2.1-rc.5 <0.3.0",
+   "category": "docs"
+  },
+  {
+   "name": "dsh-hs-classify",
+   "version": "0.2.15",
+   "range": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-hub-oauth-gateway",
+   "version": "1.13.6",
+   "range": ">=0.1.1-rc.2 <0.3.0",
+   "category": "usage"
+  },
+  {
+   "name": "dsh-hyprland",
+   "version": "0.26.4",
+   "range": ">=0.2.2-rc.5 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-icd-rule-check",
+   "version": "0.2.15",
+   "range": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-icon-library",
+   "version": "0.21.0",
+   "range": ">=0.2.1-rc.5 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-image-pathify",
+   "version": "0.2.3",
+   "range": ">=0.1.7-rc.1 <0.3.0",
+   "category": "vision"
+  },
+  {
+   "name": "dsh-image-tiler",
+   "version": "0.1.7",
+   "range": ">=0.2.0-rc.1 <0.3.0",
+   "category": "vision"
+  },
+  {
+   "name": "dsh-in-hand",
+   "version": "1.10.4",
+   "range": ">=0.2.1-rc.2 <0.3.0",
+   "category": "remote"
+  },
+  {
+   "name": "dsh-info-check",
+   "version": "0.3.4",
+   "range": ">=0.2.2-rc.3 <0.3.0",
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-inline-visualizer",
+   "version": "2.0.2",
+   "range": ">=0.2.1-rc.5 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-input-assist",
+   "version": "0.8.0",
+   "range": ">=0.2.1-rc.2 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-intent-recognition",
+   "version": "0.7.0",
+   "range": ">=0.1.0-rc.6 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-invoice-ledger",
+   "version": "0.1.8",
+   "range": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-kb-panel",
+   "version": "3.3.5",
+   "range": ">=0.2.0 <0.3.0",
+   "category": "memory"
+  },
+  {
+   "name": "dsh-kinich-theme",
+   "version": "2.0.2",
+   "range": ">=0.2.0-rc.2 <0.3.0",
+   "category": "theme"
+  },
+  {
+   "name": "dsh-km",
+   "version": "0.1.0",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "memory"
+  },
+  {
+   "name": "dsh-label-workbench",
+   "version": "0.1.0",
+   "range": ">=0.2.2-alpha.3 <0.3.0",
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-labview",
+   "version": "1.0.0",
+   "range": ">=0.1.0-rc.6 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-laci-engine",
+   "version": "0.3.1",
+   "range": ">=0.2.0 <0.3.0",
+   "category": "model"
+  },
+  {
+   "name": "dsh-lawcite-adapter",
+   "version": "0.2.15",
+   "range": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-lc-doc-check",
+   "version": "0.2.14",
+   "range": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-leader-agent",
+   "version": "0.11.0",
+   "range": ">=0.2.1-rc.2 <0.3.0",
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-learning-gap-check",
+   "version": "0.2.13",
+   "range": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-ledger-kitty",
+   "version": "0.2.4",
+   "range": ">=0.2.1-0 <0.3.0",
+   "category": "usage"
+  },
+  {
+   "name": "dsh-leetcode-bench",
+   "version": "0.1.4",
+   "range": ">=0.2.0-rc.1 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-leetcode-notebook",
+   "version": "0.1.19",
+   "range": ">=0.2.0-rc.1 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-limitup-widget",
+   "version": "0.2.1",
+   "range": ">=0.2.0-rc.2 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-lingualab",
+   "version": "0.21.7",
+   "range": ">=0.2.2-rc.2 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-linkage-guard",
+   "version": "0.11.0",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "dev"
+  },
+  {
+   "name": "dsh-links-panel",
+   "version": "0.85.4",
+   "range": ">=0.2.1-rc.3 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-litman",
+   "version": "0.1.0",
+   "range": ">=0.2.1-0 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-llm-manage",
+   "version": "0.3.16",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "model"
+  },
+  {
+   "name": "dsh-local-devkit",
+   "version": "0.1.0",
+   "range": ">=0.2.1-rc.3 <0.3.0",
+   "category": "dev"
+  },
+  {
+   "name": "dsh-local-share",
+   "version": "0.5.0",
+   "range": ">=0.2.1-rc.5 <0.3.0",
+   "category": "session"
+  },
+  {
+   "name": "dsh-locator",
+   "version": "0.22.3",
+   "range": ">=0.2.1-rc.2 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-lovideo",
+   "version": "0.6.15",
+   "range": ">=0.2.2-rc.3 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-macos-notifier",
+   "version": "0.1.2",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "notify"
+  },
+  {
+   "name": "dsh-magpie-route",
+   "version": "1.6.2",
+   "range": ">=0.2.0 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-market-hub",
+   "version": "0.2.0",
+   "range": ">=0.2.2-rc.0 <0.3.0",
+   "category": "market"
+  },
+  {
+   "name": "dsh-mcp-bridge-server",
+   "version": "1.3.0",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-mcp-skill-manage",
+   "version": "0.5.5",
+   "range": ">=0.2.1-rc.3 <0.3.0",
+   "category": "skill"
+  },
+  {
+   "name": "dsh-md-plus",
+   "version": "0.6.2",
+   "range": ">=0.2.1-rc.4 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-media-desk",
+   "version": "2.7.2",
+   "range": ">=0.2.1-rc.5 <0.3.0",
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-medrec-qc",
+   "version": "0.2.16",
+   "range": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-mem0",
+   "version": "0.6.3",
+   "range": ">=0.2.1-rc.5 <0.3.0",
+   "category": "memory"
+  },
+  {
+   "name": "dsh-memora",
+   "version": "1.0.3",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "memory"
+  },
+  {
+   "name": "dsh-memos",
+   "version": "0.1.0",
+   "range": ">=0.2.1-rc.2 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-mercury-diffusion",
+   "version": "0.2.1",
+   "range": ">=0.2.1-rc.2 <0.3.0",
+   "category": "model"
+  },
+  {
+   "name": "dsh-metaontic-image",
+   "version": "0.0.6",
+   "range": ">=0.2.2-rc.5 <0.3.0",
+   "category": "vision"
+  },
+  {
+   "name": "dsh-mimaben",
+   "version": "1.0.7",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "security"
+  },
+  {
+   "name": "dsh-mindwrite",
+   "version": "0.8.14",
+   "range": ">=0.2.2-rc.3 <0.3.0",
+   "category": "docs"
+  },
+  {
+   "name": "dsh-mini",
+   "version": "0.1.23",
+   "range": ">=0.2.0-rc.1 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-mini-remote",
+   "version": "0.2.7",
+   "range": ">=0.1.5-rc.2 <0.3.0",
+   "category": "remote"
+  },
+  {
+   "name": "dsh-ml-workbench",
+   "version": "0.4.0",
+   "range": ">=0.2.2-alpha.3 <0.3.0",
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-model-master",
+   "version": "1.1.2",
+   "range": ">=0.2.0 <0.3.0",
+   "category": "model"
+  },
+  {
+   "name": "dsh-model-picker-control",
+   "version": "0.5.1",
+   "range": ">=0.2.1-rc.1 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-model-picker-plus",
+   "version": "0.7.6",
+   "range": ">=0.2.1-rc.1 <0.3.0",
+   "category": "model"
+  },
+  {
+   "name": "dsh-model-router-lite",
+   "version": "0.1.0",
+   "range": ">=0.2.1-rc.5 <0.3.0",
+   "category": "model"
+  },
+  {
+   "name": "dsh-mole",
+   "version": "0.1.10",
+   "range": ">=0.2.0 <0.3.0",
+   "category": "skill"
+  },
+  {
+   "name": "dsh-mota-executor",
+   "version": "0.2.4",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-move-session",
+   "version": "0.1.1",
+   "range": ">=0.2.2-rc.5 <0.3.0",
+   "category": "session"
+  },
+  {
+   "name": "dsh-native-browser",
+   "version": "0.2.4",
+   "range": ">=0.1.5-rc.1 <0.3.0",
+   "category": "browser"
+  },
+  {
+   "name": "dsh-native-runtimes",
+   "version": "0.1.0",
+   "range": ">=0.2.1-rc.5 <0.3.0",
+   "category": "model"
+  },
+  {
+   "name": "dsh-nextline",
+   "version": "0.1.3",
+   "range": ">=0.2.2-rc.2 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-nexus",
+   "version": "0.2.62",
+   "range": ">=0.2.0-rc.2 <0.3.0",
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-niuma-broker",
+   "version": "0.2.1",
+   "range": ">=0.2.2-rc.5 <0.3.0",
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-notify-say",
+   "version": "0.8.0",
+   "range": ">=0.2.1-rc.2 <0.3.0",
+   "category": "notify"
+  },
+  {
+   "name": "dsh-nsfc-form-check",
+   "version": "0.2.15",
+   "range": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-nurse-record-check",
+   "version": "0.2.16",
+   "range": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-observational-memory",
+   "version": "0.6.1",
+   "range": ">=0.3.0-rc.1 <0.3.0",
+   "category": "memory"
+  },
+  {
+   "name": "dsh-offpeak-guard",
+   "version": "0.7.1",
+   "range": ">=0.2.1-rc.2 <0.3.0",
+   "category": "usage"
+  },
+  {
+   "name": "dsh-oh-my-claude",
+   "version": "1.8.0",
+   "range": ">=0.2.3-alpha.3 <0.3.0",
+   "category": "model"
+  },
+  {
+   "name": "dsh-open-with",
+   "version": "0.3.0",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-opencode-cli-bridge",
+   "version": "0.1.0",
+   "range": ">=0.2.1-0 <0.3.0",
+   "category": "model"
+  },
+  {
+   "name": "dsh-operator",
+   "version": "0.138.4",
+   "range": ">=0.2.1-rc.2 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-origin-rvc-check",
+   "version": "0.2.14",
+   "range": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-ota-review-check",
+   "version": "0.2.15",
+   "range": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-palace",
+   "version": "1.4.3",
+   "range": ">=0.2.0 <0.3.0",
+   "category": "memory"
+  },
+  {
+   "name": "dsh-panel-tidy",
+   "version": "0.2.1",
+   "range": ">=0.2.0 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-paper-doc-adapter",
+   "version": "0.2.13",
+   "range": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-paper-translate",
+   "version": "0.1.2",
+   "range": ">=0.2.1-rc.3 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-payroll-audit",
+   "version": "0.1.6",
+   "range": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-pdf-tools",
+   "version": "0.1.0",
+   "range": ">=0.2.0-0 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-pdf-translator",
+   "version": "1.2.1",
+   "range": ">=0.2.1-rc.3 <0.3.0",
+   "category": "docs"
+  },
+  {
+   "name": "dsh-permit-report-check",
+   "version": "0.2.15",
+   "range": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-pet-plugin",
+   "version": "1.29.0",
+   "range": ">=0.2.1-alpha.2 <0.3.0",
+   "category": "fun"
+  },
+  {
+   "name": "dsh-phocinae",
+   "version": "0.2.7",
+   "range": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-pi-models",
+   "version": "0.2.0",
+   "range": ">=0.2.1-rc.2 <0.3.0",
+   "category": "model"
+  },
+  {
+   "name": "dsh-piliaurora-wall",
+   "version": "0.2.6",
+   "range": ">=0.2.2-0 <0.3.0",
+   "category": "fun"
+  },
+  {
+   "name": "dsh-pin-workspaces",
+   "version": "0.4.1",
+   "range": ">=0.2.0 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-pinned-sessions",
+   "version": "0.2.2",
+   "range": ">=0.2.0-rc.2 <0.3.0",
+   "category": "session"
+  },
+  {
+   "name": "dsh-pipeline-check",
+   "version": "0.2.12",
+   "range": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-pixelbar-studio",
+   "version": "0.2.0",
+   "range": ">=0.2.1-rc.2 <0.3.0",
+   "category": "fun"
+  },
+  {
+   "name": "dsh-planbox-dyb",
+   "version": "0.9.2",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-pleading-draft",
+   "version": "0.2.14",
+   "range": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-plugin-agent-tree",
+   "version": "0.1.6",
+   "range": ">=0.2.0-rc.2 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-plugin-agentdeck",
+   "version": "0.2.4",
+   "range": ">=0.2.0 <0.3.0",
+   "category": "remote"
+  },
+  {
+   "name": "dsh-plugin-checkpoint",
+   "version": "0.1.0",
+   "range": ">=0.2.0-rc.2 <0.3.0",
+   "category": "dev"
+  },
+  {
+   "name": "dsh-plugin-compat-lab",
+   "version": "0.1.0",
+   "range": ">=0.2.0-rc.2 <0.3.0",
+   "category": "dev"
+  },
+  {
+   "name": "dsh-plugin-context-map",
+   "version": "0.1.0",
+   "range": ">=0.2.0-rc.2 <0.3.0",
+   "category": "dev"
+  },
+  {
+   "name": "dsh-plugin-deck-studio",
+   "version": "0.2.29",
+   "range": ">=0.2.1-rc.2 <0.3.0",
+   "category": "docs"
+  },
+  {
+   "name": "dsh-plugin-dev-workflow",
+   "version": "0.2.6",
+   "range": ">=0.2.1-rc.2 <0.3.0",
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-plugin-dock",
+   "version": "0.1.2",
+   "range": ">=0.2.1-rc.2 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-plugin-evidence-gate",
+   "version": "0.1.0",
+   "range": ">=0.2.0-rc.2 <0.3.0",
+   "category": "dev"
+  },
+  {
+   "name": "dsh-plugin-failure-lab",
+   "version": "0.1.0",
+   "range": ">=0.2.0-rc.2 <0.3.0",
+   "category": "dev"
+  },
+  {
+   "name": "dsh-plugin-free-model-advisor",
+   "version": "0.1.2",
+   "range": ">=0.2.0-rc.2 <0.3.0",
+   "category": "model"
+  },
+  {
+   "name": "dsh-plugin-guide",
+   "version": "0.5.12",
+   "range": ">=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+   "category": "skill"
+  },
+  {
+   "name": "dsh-plugin-handoff-pack",
+   "version": "0.1.0",
+   "range": ">=0.2.0-rc.2 <0.3.0",
+   "category": "session"
+  },
+  {
+   "name": "dsh-plugin-highlight-notes",
+   "version": "0.2.0",
+   "range": ">=0.2.2-rc.5 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-plugin-im-remote-control",
+   "version": "0.3.0",
+   "range": ">=0.2.0 <0.3.0",
+   "category": "remote"
+  },
+  {
+   "name": "dsh-plugin-ipsenav-browser",
+   "version": "0.12.0",
+   "range": ">=0.2.2-rc.5 <0.3.0",
+   "category": "browser"
+  },
+  {
+   "name": "dsh-plugin-jira",
+   "version": "0.1.10",
+   "range": ">=0.2.0 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-plugin-knowra",
+   "version": "0.3.1",
+   "range": ">=0.2.0-rc.2 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-plugin-lifecycle",
+   "version": "0.1.0",
+   "range": ">=0.2.0-rc.2 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-plugin-maoxuan-pet",
+   "version": "0.3.2",
+   "range": ">=0.2.1-rc.2 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-plugin-mcp-guard",
+   "version": "0.1.1",
+   "range": ">=0.2.0-rc.2 <0.3.0",
+   "category": "security"
+  },
+  {
+   "name": "dsh-plugin-memory-compiler",
+   "version": "0.1.0",
+   "range": ">=0.2.0-rc.2 <0.3.0",
+   "category": "memory"
+  },
+  {
+   "name": "dsh-plugin-multi-chat-windows",
+   "version": "0.4.5",
+   "range": ">=0.2.1-rc.2 <0.3.0",
+   "category": "session"
+  },
+  {
+   "name": "dsh-plugin-panoramic-room",
+   "version": "0.1.0",
+   "range": ">=0.2.0-0 <0.3.0-0 || >=0.2.2-rc.0 <0.3.0",
+   "category": "skill"
+  },
+  {
+   "name": "dsh-plugin-plan-preview",
+   "version": "0.1.0",
+   "range": ">=0.2.0-rc.2 <0.3.0",
+   "category": "dev"
+  },
+  {
+   "name": "dsh-plugin-prompt-tips",
+   "version": "0.2.2",
+   "range": ">=0.2.1-rc.2 <0.3.0",
+   "category": "fun"
+  },
+  {
+   "name": "dsh-plugin-quick-resume",
+   "version": "0.2.1",
+   "range": ">=0.2.1-rc.2 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-plugin-recipe",
+   "version": "0.3.11",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-plugin-regression-suite",
+   "version": "0.1.0",
+   "range": ">=0.2.0-rc.2 <0.3.0",
+   "category": "dev"
+  },
+  {
+   "name": "dsh-plugin-reply-with-images",
+   "version": "0.1.6",
+   "range": ">=0.2.2-rc.3 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-plugin-resolver",
+   "version": "0.1.6",
+   "range": ">=0.2.0-rc.2 <0.3.0",
+   "category": "dev"
+  },
+  {
+   "name": "dsh-plugin-safe-route",
+   "version": "0.1.3",
+   "range": ">=0.2.0-rc.2 <0.3.0",
+   "category": "security"
+  },
+  {
+   "name": "dsh-plugin-sanitized-data",
+   "version": "0.3.2",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "security"
+  },
+  {
+   "name": "dsh-plugin-session-archive",
+   "version": "0.1.2",
+   "range": ">=0.2.0-rc.2 <0.3.0",
+   "category": "session"
+  },
+  {
+   "name": "dsh-plugin-shell-skin",
+   "version": "0.2.2",
+   "range": ">=0.2.0 <0.3.0",
+   "category": "theme"
+  },
+  {
+   "name": "dsh-plugin-skill-distiller",
+   "version": "0.1.0",
+   "range": ">=0.2.0-rc.2 <0.3.0",
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-plugin-slayer",
+   "version": "0.1.0",
+   "range": ">=0.2.1-rc.2 <0.3.0",
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-plugin-spark",
+   "version": "0.4.3",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "skill"
+  },
+  {
+   "name": "dsh-plugin-steward",
+   "version": "0.2.9",
+   "range": ">=0.2.1-rc.1 <0.3.0",
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-plugin-subagent-board",
+   "version": "0.1.0",
+   "range": ">=0.2.0-rc.2 <0.3.0",
+   "category": "dev"
+  },
+  {
+   "name": "dsh-plugin-task-console",
+   "version": "0.1.0",
+   "range": ">=0.2.0-rc.2 <0.3.0",
+   "category": "dev"
+  },
+  {
+   "name": "dsh-plugin-task-contract",
+   "version": "0.1.0",
+   "range": ">=0.2.0-rc.2 <0.3.0",
+   "category": "dev"
+  },
+  {
+   "name": "dsh-plugin-teamflow",
+   "version": "0.3.5",
+   "range": ">=0.2.1-rc.5 <0.3.0",
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-plugin-thesis-format",
+   "version": "0.1.0",
+   "range": ">=0.2.1-0 <0.3.0",
+   "category": "docs"
+  },
+  {
+   "name": "dsh-plugin-token-budget",
+   "version": "0.1.1",
+   "range": ">=0.2.0-rc.2 <0.3.0",
+   "category": "usage"
+  },
+  {
+   "name": "dsh-plugin-token-burned",
+   "version": "0.3.3",
+   "range": ">=0.2.1-rc.2 <0.3.0",
+   "category": "usage"
+  },
+  {
+   "name": "dsh-plugin-tool-dryrun",
+   "version": "0.1.0",
+   "range": ">=0.2.0-rc.2 <0.3.0",
+   "category": "security"
+  },
+  {
+   "name": "dsh-plugin-xumu",
+   "version": "1.0.0",
+   "range": ">=0.2.2-rc.5 <0.3.0",
+   "category": "fun"
+  },
+  {
+   "name": "dsh-plugin-yushe",
+   "version": "0.55.0",
+   "range": ">=0.2.1-rc.2 <0.3.0",
+   "category": "fun"
+  },
+  {
+   "name": "dsh-pm-workbench",
+   "version": "1.0.0",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-podwave",
+   "version": "0.18.0",
+   "range": ">=0.2.1-rc.5 <0.3.0 || >=0.2.2-rc.0 <0.3.0 || >=0.2.3-rc.0 <0.3.0 || >=0.2.4-rc.0 <0.3.0",
+   "category": "voice"
+  },
+  {
+   "name": "dsh-policy-brief-draft",
+   "version": "0.2.14",
+   "range": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-ponytail-skills",
+   "version": "0.1.9",
+   "range": ">=0.1.0-rc.6 <0.3.0",
+   "category": "skill"
+  },
+  {
+   "name": "dsh-popnotify",
+   "version": "0.1.0",
+   "range": ">=0.2.0-0 <0.3.0",
+   "category": "notify"
+  },
+  {
+   "name": "dsh-post-draft-auto",
+   "version": "0.4.2",
+   "range": ">=0.2.1-rc.2 <0.3.0",
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-poster-studio",
+   "version": "0.1.0",
+   "range": ">=0.2.0-rc.1 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-power-loss-split",
+   "version": "0.3.2",
+   "range": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-power-ticket-check",
+   "version": "0.2.13",
+   "range": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-power-type",
+   "version": "0.2.0",
+   "range": ">=0.2.1-rc.2 <0.3.0",
+   "category": "fun"
+  },
+  {
+   "name": "dsh-ppap-check",
+   "version": "0.2.13",
+   "range": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-preclaim",
+   "version": "0.1.5",
+   "range": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+   "category": "security"
+  },
+  {
+   "name": "dsh-primer",
+   "version": "0.4.8",
+   "range": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-project-dept",
+   "version": "1.0.9",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "skill"
+  },
+  {
+   "name": "dsh-project-flow-explainer",
+   "version": "0.10.2",
+   "range": ">=0.2.2-rc.2 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-project-shader",
+   "version": "1.8.0",
+   "range": ">=0.2.2-rc.5 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-prompt-chain",
+   "version": "1.1.1",
+   "range": ">=0.1.2-rc.1 <0.2.0 || >=0.2.0-rc.1 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-prompt-manage",
+   "version": "0.4.1",
+   "range": ">=0.2.2-rc.3 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-prompt-translation",
+   "version": "0.3.1",
+   "range": ">=0.3.0-rc.1 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-protest-deadline",
+   "version": "0.2.14",
+   "range": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-provider-proxy",
+   "version": "1.5.0",
+   "range": ">=0.2.0-rc.1 <0.3.0",
+   "category": "model"
+  },
+  {
+   "name": "dsh-proxy-trust",
+   "version": "0.1.2",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "remote"
+  },
+  {
+   "name": "dsh-push-notify",
+   "version": "1.1.0",
+   "range": ">=0.2.0-rc.1 <0.3.0",
+   "category": "notify"
+  },
+  {
+   "name": "dsh-push-privacy-guard",
+   "version": "0.4.3",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "security"
+  },
+  {
+   "name": "dsh-qq-email",
+   "version": "0.1.0",
+   "range": "0.2.0-rc.2 || 0.2.1-rc.2 || >=0.2.0 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-quality-lens",
+   "version": "0.1.2",
+   "range": ">=0.2.1-rc.2 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-quirekit-md-editor",
+   "version": "0.1.2",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "docs"
+  },
+  {
+   "name": "dsh-quit-restart",
+   "version": "0.1.0",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-railway-window",
+   "version": "0.2.12",
+   "range": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-raindrop",
+   "version": "0.1.1",
+   "range": ">=0.2.0-rc.1 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-reading-focus",
+   "version": "0.8.7",
+   "range": ">=0.2.2-rc.3 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-reading-inbox",
+   "version": "0.149.0",
+   "range": ">=0.2.0 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-readpilot",
+   "version": "0.7.0",
+   "range": ">=0.2.2-rc.2 <0.3.0",
+   "category": "docs"
+  },
+  {
+   "name": "dsh-redo-live",
+   "version": "0.1.0",
+   "range": ">=0.2.2-alpha.2 <0.3.0",
+   "category": "session"
+  },
+  {
+   "name": "dsh-reel-studio",
+   "version": "0.5.3",
+   "range": ">=0.2.0-rc.2 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-regress",
+   "version": "0.1.12",
+   "range": ">=0.2.0 <0.3.0",
+   "category": "dev"
+  },
+  {
+   "name": "dsh-remote-ssh-plugin",
+   "version": "1.4.5",
+   "range": ">=0.2.2-0 <0.3.0",
+   "category": "remote"
+  },
+  {
+   "name": "dsh-repair-order-qc",
+   "version": "0.2.14",
+   "range": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-repo-setup",
+   "version": "0.1.9",
+   "range": ">=0.1.0-rc.6 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-research-desk",
+   "version": "0.3.4",
+   "range": ">=0.2.1-rc.5 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-restart-update",
+   "version": "0.1.3",
+   "range": ">=0.2.3-0 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-result-comments",
+   "version": "1.1.1",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-review-reply-check",
+   "version": "0.2.12",
+   "range": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-root-temp-guard",
+   "version": "0.9.2",
+   "range": ">=0.2.1-0 <0.3.0",
+   "category": "dev"
+  },
+  {
+   "name": "dsh-rtk-workbench",
+   "version": "1.3.2",
+   "range": ">=0.2.0-0 <0.3.0",
+   "category": "dev"
+  },
+  {
+   "name": "dsh-rulefile-check",
+   "version": "0.2.12",
+   "range": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-safety-brief-check",
+   "version": "0.2.13",
+   "range": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-safety-ledger-check",
+   "version": "0.1.5",
+   "range": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-schedule-calendar",
+   "version": "1.1.28",
+   "range": ">=0.2.2-0 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-screen",
+   "version": "0.1.0",
+   "range": ">=0.2.1-rc.5 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-seed-of-memory",
+   "version": "1.5.14",
+   "range": ">=0.2.0-rc.1 <0.3.0",
+   "category": "memory"
+  },
+  {
+   "name": "dsh-seesion-copy-enhance",
+   "version": "0.2.0",
+   "range": ">=0.2.0 <0.3.0",
+   "category": "session"
+  },
+  {
+   "name": "dsh-sentry-plugin",
+   "version": "0.3.1",
+   "range": ">=0.2.0 <0.3.0",
+   "category": "dev"
+  },
+  {
+   "name": "dsh-session-cost-board",
+   "version": "1.0.4",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "usage"
+  },
+  {
+   "name": "dsh-session-fork-pr",
+   "version": "0.5.1",
+   "range": ">=0.2.2-rc.5 <0.3.0",
+   "category": "session"
+  },
+  {
+   "name": "dsh-session-grep",
+   "version": "1.0.4",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "session"
+  },
+  {
+   "name": "dsh-session-palette",
+   "version": "0.3.1",
+   "range": ">=0.2.2-rc.5 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-session-peek",
+   "version": "0.2.6",
+   "range": ">=0.2.2-rc.5 <0.3.0",
+   "category": "session"
+  },
+  {
+   "name": "dsh-session-pin",
+   "version": "0.7.22",
+   "range": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0",
+   "category": "session"
+  },
+  {
+   "name": "dsh-session-rescue",
+   "version": "1.0.2",
+   "range": ">=0.2.2-rc.3 <0.3.0",
+   "category": "session"
+  },
+  {
+   "name": "dsh-session-revenant",
+   "version": "1.2.2",
+   "range": ">=0.2.2-rc.5 <0.3.0",
+   "category": "session"
+  },
+  {
+   "name": "dsh-session-title-stamp",
+   "version": "0.9.1",
+   "range": ">=0.2.1-rc.3 <0.3.0",
+   "category": "session"
+  },
+  {
+   "name": "dsh-seven-inbox",
+   "version": "1.0.2",
+   "range": ">=0.2.2-rc.1 <0.3.0 || >=0.2.3-rc.0 <0.3.0 || >=0.2.4-rc.0 <0.3.0 || >=0.2.5-rc.0 <0.3.0 || >=0.2.6-rc.0 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-shared-browser",
+   "version": "0.11.0",
+   "range": ">=0.2.2-rc.5 <0.3.0",
+   "category": "browser"
+  },
+  {
+   "name": "dsh-shell-switch",
+   "version": "0.4.9",
+   "range": ">=0.2.1-rc.2 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-shortcuts-prompt",
+   "version": "1.0.2",
+   "range": ">=0.2.1-rc.1 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-sidebar-control",
+   "version": "0.2.3",
+   "range": ">=0.2.2-rc.5 <0.3.0",
+   "category": "browser"
+  },
+  {
+   "name": "dsh-sidebar-fold-native",
+   "version": "0.2.2",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-sidebar-menu-fold",
+   "version": "1.0.1",
+   "range": ">=0.2.2-rc.3 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-sidebar-more",
+   "version": "0.2.2",
+   "range": ">=0.2.1-rc.3 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-sidebar-panel-order",
+   "version": "1.0.0",
+   "range": ">=0.2.2-rc.3 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-sidebar-sessions",
+   "version": "0.2.1",
+   "range": ">=0.2.1-rc.3 <0.3.0",
+   "category": "session"
+  },
+  {
+   "name": "dsh-sidebar-shelves",
+   "version": "0.1.6",
+   "range": ">=0.2.1-rc.5 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-sift-kb",
+   "version": "1.3.7",
+   "range": ">=0.2.0 <0.3.0",
+   "category": "memory"
+  },
+  {
+   "name": "dsh-site-log-check",
+   "version": "0.3.4",
+   "range": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-siyuan-export",
+   "version": "0.2.4",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-skill-atlas",
+   "version": "0.9.19",
+   "range": ">=0.2.2-rc.5 <0.3.0",
+   "category": "skill"
+  },
+  {
+   "name": "dsh-skill-toggles",
+   "version": "0.6.2",
+   "range": ">=0.2.0-rc.1 <0.3.0",
+   "category": "skill"
+  },
+  {
+   "name": "dsh-soe-decision-check",
+   "version": "0.2.18",
+   "range": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-soilwater-check",
+   "version": "0.2.12",
+   "range": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-solo-agent",
+   "version": "0.1.9",
+   "range": ">=0.2.1-rc.5 <0.3.0",
+   "category": "remote"
+  },
+  {
+   "name": "dsh-sop-sync-check",
+   "version": "0.2.12",
+   "range": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-space-ptt",
+   "version": "0.2.0",
+   "range": ">=0.2.1-rc.2 <0.3.0",
+   "category": "voice"
+  },
+  {
+   "name": "dsh-spc-gbt-adapter",
+   "version": "0.2.12",
+   "range": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-splash",
+   "version": "0.3.0",
+   "range": ">=0.2.1-rc.5 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-ssh-manage",
+   "version": "0.3.25",
+   "range": ">=0.2.1-rc.3 <0.3.0",
+   "category": "remote"
+  },
+  {
+   "name": "dsh-starharbor",
+   "version": "0.4.3",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-streamfold",
+   "version": "0.7.17",
+   "range": ">=0.2.1-rc.1 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-style-mirror",
+   "version": "1.2.0",
+   "range": ">=0.2.2-rc.3 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-sub2api",
+   "version": "0.16.92",
+   "range": ">=0.2.1-rc.2 <0.3.0",
+   "category": "model"
+  },
+  {
+   "name": "dsh-subagent-cost",
+   "version": "0.1.4",
+   "range": ">=0.2.1-rc.2 <0.3.0",
+   "category": "usage"
+  },
+  {
+   "name": "dsh-subagent-dispatch-control",
+   "version": "1.3.0",
+   "range": ">=0.2.2-0 <0.3.0",
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-subagent-rescue",
+   "version": "1.0.2",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "model"
+  },
+  {
+   "name": "dsh-subscription-balance",
+   "version": "1.6.2",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "usage"
+  },
+  {
+   "name": "dsh-super-leader",
+   "version": "0.7.0",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "session"
+  },
+  {
+   "name": "dsh-super-mind",
+   "version": "0.2.6",
+   "range": ">=0.2.1-rc.5 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-superagent-trace",
+   "version": "0.1.1",
+   "range": ">=0.2.1-rc.0 <0.3.0",
+   "category": "dev"
+  },
+  {
+   "name": "dsh-superagent-wechat-source",
+   "version": "0.1.0",
+   "range": ">=0.2.1-rc.0 <0.3.0",
+   "category": "remote"
+  },
+  {
+   "name": "dsh-supermax",
+   "version": "0.2.1",
+   "range": ">=0.2.2-rc.5 <0.3.0",
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-switchboard",
+   "version": "0.5.23",
+   "range": ">=0.2.0-0 <0.3.0",
+   "category": "remote"
+  },
+  {
+   "name": "dsh-synthesizer",
+   "version": "2.1.0",
+   "range": ">=0.2.1-rc.5 <0.3.0",
+   "category": "fun"
+  },
+  {
+   "name": "dsh-synthidx",
+   "version": "0.1.0",
+   "range": ">=0.2.0-rc.1 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-system1",
+   "version": "0.9.1",
+   "range": ">=0.1.7-rc.1 <0.3.0 || 0.3.0-alpha.1 || 0.3.0-rc.1",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-t3-inbox",
+   "version": "0.2.4",
+   "range": ">=0.2.2-rc.1 <0.3.0 || >=0.2.3-rc.0 <0.3.0 || >=0.2.4-rc.0 <0.3.0 || >=0.2.5-rc.0 <0.3.0 || >=0.2.6-rc.0 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-table-ingest",
+   "version": "0.2.6",
+   "range": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-tag",
+   "version": "0.1.3",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-talent-tree",
+   "version": "0.7.1",
+   "range": ">=0.2.1-0 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-task-mode-switch",
+   "version": "1.0.2",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-task-readiness",
+   "version": "0.1.1",
+   "range": ">=0.2.2-rc.2 <0.3.0",
+   "category": "dev"
+  },
+  {
+   "name": "dsh-task-shelf",
+   "version": "1.1.1",
+   "range": ">=0.2.1-rc.3 <0.3.0 || >=0.2.2-rc.1 <0.3.0",
+   "category": "session"
+  },
+  {
+   "name": "dsh-task-workbench",
+   "version": "0.6.2",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-taskbar-badge",
+   "version": "1.2.1",
+   "range": ">=0.2.2-rc.5 <0.3.0",
+   "category": "notify"
+  },
+  {
+   "name": "dsh-te",
+   "version": "0.4.2",
+   "range": ">=0.2.2-rc.3 <0.3.0",
+   "category": "usage"
+  },
+  {
+   "name": "dsh-te-cost",
+   "version": "0.4.2",
+   "range": ">=0.2.2-rc.3 <0.3.0",
+   "category": "usage"
+  },
+  {
+   "name": "dsh-te-facts",
+   "version": "0.4.2",
+   "range": ">=0.2.2-rc.3 <0.3.0",
+   "category": "memory"
+  },
+  {
+   "name": "dsh-te-prune",
+   "version": "0.4.2",
+   "range": ">=0.2.2-rc.3 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-team-dev",
+   "version": "0.4.4",
+   "range": ">=0.2.2-rc.2 <0.3.0",
+   "category": "dev"
+  },
+  {
+   "name": "dsh-team-kanban",
+   "version": "0.5.6",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-team-rooms",
+   "version": "1.0.9",
+   "range": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0",
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-tender-extract",
+   "version": "0.2.15",
+   "range": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-tender-matrix",
+   "version": "0.2.18",
+   "range": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-tender-requirements",
+   "version": "0.2.7",
+   "range": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-terminal-shell",
+   "version": "0.2.2",
+   "range": ">=0.2.1-rc.2 <0.3.0",
+   "category": "wsl"
+  },
+  {
+   "name": "dsh-terminal-tab",
+   "version": "0.1.0",
+   "range": ">=0.2.2-rc.2 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-thesis-editor",
+   "version": "0.2.8",
+   "range": ">=0.2.0-rc.2 <0.3.0",
+   "category": "docs"
+  },
+  {
+   "name": "dsh-think-twice",
+   "version": "0.1.2",
+   "range": ">=0.2.0-rc.2 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-tiaforge",
+   "version": "0.9.13",
+   "range": ">=0.2.0-rc.0 <0.2.1-rc.0 || >=0.2.1-rc.0 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-tian-tang-zhi-yan",
+   "version": "0.1.0",
+   "range": ">=0.2.0 <0.3.0 || >=0.2.2-0 <0.3.0-0",
+   "category": "vision"
+  },
+  {
+   "name": "dsh-ticker-jp",
+   "version": "1.0.5",
+   "range": ">=0.1.0-rc.7 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-tile-layout",
+   "version": "1.1.4",
+   "range": ">=0.2.2-rc.5 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-time-desk",
+   "version": "0.16.2",
+   "range": ">=0.2.2-rc.2 <0.3.0",
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-to-hyperv",
+   "version": "0.1.0",
+   "range": ">=0.2.3-alpha.4 <0.3.0",
+   "category": "security"
+  },
+  {
+   "name": "dsh-todo-note",
+   "version": "0.1.3",
+   "range": ">=0.2.0-rc.2 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-todos",
+   "version": "0.1.5",
+   "range": ">=0.2.0-rc.1 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-token-receipt",
+   "version": "1.2.0",
+   "range": ">=0.2.2-rc.3 <0.3.0",
+   "category": "usage"
+  },
+  {
+   "name": "dsh-topic-split",
+   "version": "0.12.2",
+   "range": ">=0.2.2-rc.5 <0.3.0",
+   "category": "session"
+  },
+  {
+   "name": "dsh-training-lens",
+   "version": "0.1.0",
+   "range": ">=0.2.1-rc.2 <0.3.0",
+   "category": "dev"
+  },
+  {
+   "name": "dsh-trajectory-reader",
+   "version": "1.0.0",
+   "range": ">=0.2.1-rc.3 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-turn-price",
+   "version": "0.2.7",
+   "range": ">=0.2.0-rc.1 <0.3.0",
+   "category": "usage"
+  },
+  {
+   "name": "dsh-unified-cleaner",
+   "version": "0.8.0",
+   "range": ">=0.2.2-rc.5 <0.3.0",
+   "category": "session"
+  },
+  {
+   "name": "dsh-use-codex",
+   "version": "0.4.2",
+   "range": ">=0.2.1-rc.1 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-vba-bridge",
+   "version": "0.1.1",
+   "range": ">=0.2.0-0 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-vidlens",
+   "version": "1.4.4",
+   "range": ">=0.2.1-rc.2 <0.3.0",
+   "category": "vision"
+  },
+  {
+   "name": "dsh-vision-free-eyes",
+   "version": "0.1.5",
+   "range": ">=0.1.0-rc.8 <0.3.0",
+   "category": "vision"
+  },
+  {
+   "name": "dsh-vision-proxy-route",
+   "version": "0.1.5",
+   "range": ">=0.1.0-rc.8 <0.3.0",
+   "category": "vision"
+  },
+  {
+   "name": "dsh-wanfeng-studio",
+   "version": "0.1.0",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-warranty-calc",
+   "version": "0.2.14",
+   "range": ">=0.2.1-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-wdx-git",
+   "version": "0.1.12",
+   "range": ">=0.2.0 <0.3.0",
+   "category": "git"
+  },
+  {
+   "name": "dsh-wdx-relief",
+   "version": "0.20.0",
+   "range": ">=0.2.0 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-web-skin",
+   "version": "0.2.0",
+   "range": ">=0.2.1-rc.2 <0.3.0",
+   "category": "theme"
+  },
+  {
+   "name": "dsh-whale-care",
+   "version": "0.9.3",
+   "range": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-whale-journal",
+   "version": "0.1.6",
+   "range": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0",
+   "category": "memory"
+  },
+  {
+   "name": "dsh-win-gui",
+   "version": "0.1.0",
+   "range": ">=0.2.0-0 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-win-proxy",
+   "version": "0.1.0",
+   "range": ">=0.2.0 <0.3.0",
+   "category": "dev"
+  },
+  {
+   "name": "dsh-window-wallpaper",
+   "version": "1.0.0",
+   "range": ">=0.2.2-rc.5 <0.3.0",
+   "category": "theme"
+  },
+  {
+   "name": "dsh-word-translate",
+   "version": "0.2.0",
+   "range": ">=0.2.2-rc.3 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-workbench-hub",
+   "version": "0.1.0",
+   "range": ">=0.2.0 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-workbuddy-skills",
+   "version": "0.2.0",
+   "range": ">=0.2.0-rc.2 <0.3.0",
+   "category": "skill"
+  },
+  {
+   "name": "dsh-workflow-zcode",
+   "version": "0.3.0",
+   "range": ">=0.2.1-rc.2 <0.3.0",
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-workspace-clean",
+   "version": "0.1.1",
+   "range": ">=0.2.2 <0.3.0",
+   "category": "security"
+  },
+  {
+   "name": "dsh-workspace-flow",
+   "version": "0.1.0",
+   "range": ">=0.2.1-rc.1 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-workspace-graph",
+   "version": "0.2.0",
+   "range": ">=0.2.1-rc.4 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-workspace-pin",
+   "version": "0.2.0",
+   "range": ">=0.2.0-rc.1 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-worktree-audit",
+   "version": "0.1.0",
+   "range": ">=0.2.0-0 <0.3.0-0 || >=0.2.2-rc.1 <0.3.0",
+   "category": "git"
+  },
+  {
+   "name": "dsh-worktree-desk",
+   "version": "0.5.2",
+   "range": ">=0.2.2-rc.5 <0.3.0",
+   "category": "git"
+  },
+  {
+   "name": "dsh-worldquant",
+   "version": "0.1.5",
+   "range": ">=0.2.0 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "dsh-writing-viewer",
+   "version": "1.1.0",
+   "range": ">=0.2.1-rc.2 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-ws-recency",
+   "version": "0.38.0",
+   "range": ">=0.2.0-rc.2 <0.3.0",
+   "category": "session"
+  },
+  {
+   "name": "dsh-xdpool",
+   "version": "3.4.3",
+   "range": ">=0.1.5-rc.1 <0.3.0",
+   "category": "model"
+  },
+  {
+   "name": "dsh-xiao-theme",
+   "version": "1.2.1",
+   "range": ">=0.2.0-rc.2 <0.3.0",
+   "category": "theme"
+  },
+  {
+   "name": "dsh-xiaobai",
+   "version": "0.1.0",
+   "range": ">=0.2.1-rc.2 <0.3.0",
+   "category": "skill"
+  },
+  {
+   "name": "dsh-xiaozhushou",
+   "version": "0.47.9",
+   "range": ">=0.2.1-rc.3 <0.3.0",
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-xmind-viewer",
+   "version": "0.1.0",
+   "range": ">=0.2.2-rc.3 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-yingma-canvas",
+   "version": "0.2.3",
+   "range": ">=0.2.1-rc.2 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "dsh-zju-webvpn",
+   "version": "0.1.3",
+   "range": ">=0.2.2-0 <0.3.0",
+   "category": "model"
+  },
+  {
+   "name": "dsh-zsearch",
+   "version": "0.4.0",
+   "range": ">=0.2.2-rc.1 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "dwguard-dsh-hmos",
+   "version": "1.0.9",
+   "range": ">=0.2.1-rc.0 <0.3.0",
+   "category": "workflow"
+  },
+  {
+   "name": "eggsoup-dsh-themes",
+   "version": "0.5.0",
+   "range": ">=0.2.1-rc.5 <0.3.0",
+   "category": "theme"
+  },
+  {
+   "name": "google-trends-for-agent",
+   "version": "0.2.69",
+   "range": ">=0.2.1-rc.3 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "harness-lingo-translator",
+   "version": "1.15.1",
+   "range": ">=0.2.1-0 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "liarmttt-tavernweave-dsh",
+   "version": "3.3.0",
+   "range": ">=0.2.1-rc.2 <0.3.0",
+   "category": "skill"
+  },
+  {
+   "name": "liwenscip-dsh",
+   "version": "0.1.0",
+   "range": ">=0.2.0 <0.3.0",
+   "category": "dev"
+  },
+  {
+   "name": "lumina-dsh",
+   "version": "1.1.11",
+   "range": ">=0.2.0-rc.2 <0.3.0",
+   "category": "vision"
+  },
+  {
+   "name": "mattpocock-skills-dsh",
+   "version": "0.1.10",
+   "range": ">=0.1.0-rc.6 <0.3.0",
+   "category": "skill"
+  },
+  {
+   "name": "mattpocock-skills-dsh-zh",
+   "version": "0.1.8",
+   "range": ">=0.1.0-rc.6 <0.3.0",
+   "category": "skill"
+  },
+  {
+   "name": "mimi-desktop-pet",
+   "version": "1.2.0",
+   "range": ">=0.1.7-rc.1 <0.3.0",
+   "category": "fun"
+  },
+  {
+   "name": "momolulu",
+   "version": "1.2.2",
+   "range": ">=0.2.1-rc.5 <0.3.0 || >=0.2.2-rc.1 <0.3.0",
+   "category": "ui"
+  },
+  {
+   "name": "multisim-mcp-dsh-plugin",
+   "version": "1.3.2",
+   "range": ">=0.2.1-rc.2 <0.3.0",
+   "category": "tools"
+  },
+  {
+   "name": "pet-phone-checkpoint",
+   "version": "0.1.0",
+   "range": ">=0.2.0-rc.2 <0.3.0",
+   "category": "notify"
+  },
+  {
+   "name": "pixelbar-one-look",
+   "version": "0.2.2",
+   "range": ">=0.2.0 <0.3.0",
+   "category": "notify"
+  },
+  {
+   "name": "ppt-master-dsh",
+   "version": "0.2.4",
+   "range": ">=0.2.2-rc.0 <0.3.0",
+   "category": "docs"
+  },
+  {
+   "name": "quicktui-dsh",
+   "version": "0.1.2",
+   "range": ">=0.2.1-rc.2 <0.3.0",
+   "category": "remote"
+  },
+  {
+   "name": "solopup-memory",
+   "version": "0.30.0",
+   "range": ">=0.2.1-rc.0 <0.3.0",
+   "category": "memory"
+  },
+  {
+   "name": "voice-for-dsh",
+   "version": "0.6.2",
+   "range": ">=0.2.1-rc.3 <0.3.0",
+   "category": "voice"
+  }
+ ]
+}

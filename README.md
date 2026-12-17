@@ -313,3 +313,24 @@ sketch — that project's `dependencies` is `{}`, so "just use semver" is not an
 
 The distinction that matters for the user: **too old → upgrade DSH; too new → upgrading does not help, wait for
 the plugin.** One marker cannot carry both.
+
+## The 622, named
+
+`node forecast.mjs && node rank-forecast.mjs` — the entries that install today and stop installing when `0.3.0`
+loses its `-rc`, ordered by weekly downloads (`data/forecast-ranked.json`):
+
+| weekly | package | `engines.dsh` |
+|---|---|---|
+| 7,812 | `dsh-xdpool` | `>=0.1.5-rc.1 <0.3.0` |
+| 7,457 | `dsh-sub2api` | `>=0.2.1-rc.2 <0.3.0` |
+| 6,780 | `dsh-builtin-browser` | `>=0.2.2-rc.3 <0.3.0` |
+| 5,535 | `dsh-apis` | `>=0.2.2-rc.1 <0.3.0` |
+| 4,006 | `dsh-guizang-design` | `>=0.2.1-rc.2 <0.3.0` |
+| 3,615 | `dsh-mole` | `>=0.2.0 <0.3.0` |
+
+**621 of the 622 use an upper bound (`<0.3.0`); exactly one uses something else** (`dsh-qq-email`, which also
+enumerates `0.2.0-rc.2 || 0.2.1-rc.2`). So this is not a diffuse problem with many causes — it is one line of YAML,
+copied 621 times, that reads as caution and behaves as a delayed timer.
+
+Their combined weekly downloads: **243,412**. That is the reach that switches from "installs" to "refused at
+install time" on the day the stable tag lands, without a single author touching a package.
