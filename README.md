@@ -506,3 +506,43 @@ covers 12%.
 Not something this repository does — `dsh-plugin-hub` already files a report when an install fails, and unsolicited
 mail to 425 people is worse than silence. But if the catalog ever wants to add a "will stop working on the stable
 tag" note, this is the shape of the work, and `data/forecast-authors.json` is the list.
+
+## A correction that moved every number on this page
+
+Earlier versions of this file evaluated `engines.dsh` only. That is half of the rule. The runtime's
+`unmetRequirements` is two-staged:
+
+```js
+if (Object.hasOwn(engines, 'dsh')) return satisfies(runtimeVersion, engines.dsh) ? {} : { 'engines.dsh': … }
+// only when engines.dsh is absent:
+for (const [name, range] of Object.entries(peerDependencies))
+  if (name === '@deepseek-ai/dsh' || name.startsWith('@deepseek-ai/dsh-'))
+    if (!satisfies(runtimeVersion, range)) unmet[name] = range
+```
+
+So a plugin with **no `engines.dsh`** but an `@deepseek-ai/dsh-*` peer whose range excludes the running version is
+refused just as hard. Every "declares no range, installs fine" in this file was measuring the wrong thing. The
+`dshmarket@1.69.0` case in `dsh-market#1400` is exactly this: no `engines.dsh`, blocked by
+`peerDependencies["@deepseek-ai/dsh-settings"]: 0.2.x`.
+
+Re-running the same 2,539 packages with the real two-stage rule (`node evaluate-real.mjs`):
+
+| stage | refused |
+|---|---|
+| `engines.dsh` unmet | 180 |
+| **`peerDependencies` unmet** — previously uncounted | **142** |
+| total | **322** |
+
+79% higher than what the script reported. Consequences, all of them mine to fix:
+
+1. `check-engines.mjs` must add the peer branch, and must report *which* peer failed — the author's fix is in
+   `peerDependencies`, not `engines`.
+2. `noRange` in the output was misleading: "declares nothing" and "declares no engines but a peer blocks it" are
+   different states, and the old label merged them.
+3. **The catalog's published `index.json` carries only `engines`** — no peerDependencies — so no reader of the index
+   can compute the real verdict. Either `probe-npm.mjs` records the `@deepseek-ai/dsh-*` peers too, or the
+   generator writes a pre-evaluated verdict instead of passing the range through.
+
+Numbers on this page that are now known to be floors rather than totals: 837, 1,459, 622, 573,846. They remain
+correct **for the engines-only denominator**, and are labelled as such below. The correction is raised on the PR:
+[awesome-dsh-plugin#23851](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/23851).
