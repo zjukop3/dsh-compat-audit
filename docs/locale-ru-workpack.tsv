@@ -1,0 +1,1053 @@
+key	placeholders	en	zh
+updateChecksTitle		Update checks	更新检查
+updateChecksAutomatic		Check for updates automatically	自动检查更新
+updateChecksNow		Check now	立即检查
+updateChecksLegacyHint		Updates are never installed automatically.	只提醒，不自动安装。
+updateChecksInterval		Check interval	检查周期
+updateChecksEveryHours	0	Every {0} hours	每 {0} 小时
+updateChecksEveryDays	0	Every {0} days	每 {0} 天
+updateChecksHint		Off by default. When enabled, checks at the selected interval while running. Updates are never installed automatically.	默认关闭。开启后按所选周期检查。只提醒，不自动安装。
+updateChecksPending		Not checked yet	尚未检查
+updateChecksChecking		Checking…	正在检查…
+updateChecksFound	0	{0} updates available	发现 {0} 个可用更新
+updateChecksNone		No pending update reminders	暂无更新提醒
+updateChecksFailed		Check incomplete	检查暂未完成
+updateChecksFailedHint		Some information is unavailable. Previous results are kept; try again later.	部分信息暂时无法获取，保留上次结果。请稍后重试。
+updateChecksChanged		Plugin list changed	插件清单已变更
+updateChecksChangedHint		A plugin was installed or removed after the last check, so earlier results no longer apply. Re-check to refresh them.	上次检查后有插件被安装或移除，之前的结果已不适用。重新检查即可刷新。
+updateChecksLastSuccess	0	Last complete check: {0}	最近完整检查：{0}
+updateChecksOpenHost		View in Plugins	到插件页查看
+updateNotificationsAnnouncement	count	{count} plugin updates available. Open Plugin Market to review.	有 {count} 个插件可更新。打开插件市场查看。
+nav		Plugin Market	插件市场
+setCardDesc		View the plugin market version and settings.	查看插件市场版本与设置。
+setSelfUpToDate		Up to date	已是最新版本
+setSelfUpdateReady		New version available:	有新版本
+setSelfUpdateWaiting		New version pending	新版等待中
+setSelfUpdateHint		Updating downloads the new version; it takes effect after a restart.	更新会下载新版本，重启后生效。
+setSelfUpToDateHint			
+setSelfChangedHint		A plugin was installed or removed after the last check. Open Plugin Market → Installed → Update checks and select Check now to refresh the results.	上次检查后有插件被安装或移除。请打开「插件市场 → 已安装 → 更新检查」，点「立即检查」刷新结果。
+setSelfHostManagedHint		This copy was installed by the desktop app; update it from there.	这份市场由桌面端安装，新版本请在桌面端更新。
+setSelfUpdate		Update	更新
+setSelfUpdatedHint		Downloaded. Restart DeepSeek Harness for it to take effect — the page will already show the new version.	已下载完成。重启 DeepSeek Harness 后新版本才会生效——页面会先显示新版本号。
+setSidebar		Sidebar shortcut	侧栏入口
+setSidebarHint		Shows the market below Plugins in the sidebar.	在侧栏「插件」下方显示市场。
+setSidebarOnlyDoorHint		This host has no market page in Settings, so this row is the only way in and stays on.	这个宿主没有市场设置页，这一行是唯一的入口，不能关闭。
+setAdvanced		Advanced	高级
+setAdvancedHint		Where the market appears, and its plugin catalogs. Keep at least one entry.	市场的入口和插件目录。入口至少保留一个。
+srcFilterLabel		Filter by catalog	按目录筛选
+srcAll		All sources	全部来源
+srcFailed		could not be loaded.	没能加载。
+srcErrNetwork		Couldn\'t connect. Check the network or the address, then retry.	连不上它。检查网络或地址后重试。
+srcErrTimeout		It answered too slowly. Try again in a moment.	它响应太慢，没能读完。稍后重试。
+srcErrAuth	0	It refused access ({0}). Check the access credentials or ask your administrator.	它拒绝了访问（{0}）。请检查访问凭据，或联系管理员。
+srcErrHttp	0	It returned an error ({0}). Check the address, then retry.	它返回了错误（{0}）。确认地址无误后重试。
+srcErrInvalid		That isn\'t a plugin catalog. Check that the address points to plugins.json.	它返回的不是插件目录。请确认地址指向 plugins.json。
+srcErrEmpty		It has no usable plugins.	它里面没有可用的插件。
+srcErrFile		Couldn\'t read this file. Check that the path exists and you can read it.	读不了这个文件。确认路径存在，并且你有读取权限。
+srcErrEnv	0	The environment variable {0} is not set. Ask your administrator to set it, then restart.	缺少环境变量 {0}。请联系管理员设置后重启。
+setCatalogs		Plugin catalogs	插件目录
+setCatalogsHint		Add your own or your company\'s catalog beside the public one.	公开目录之外，可以再加你自己或公司的目录。
+setCatalogPublic		Public catalog	公开目录
+setCatalogCount	0	{0} plugins	{0} 个插件
+setCatalogCountOne		1 plugin	1 个插件
+setCatalogOrg		Set by your organization	由你的组织设置
+setCatalogOff		Off	已关闭
+setCatalogAdd		Add catalog	添加目录
+setCatalogInput		Catalog address	目录地址
+setCatalogInputHint		A web address, or the full path of a file on this computer.	网址，或本机文件的完整路径。
+setCatalogSave		Add	添加
+setCatalogChecking		Checking…	正在检查…
+setCatalogAdded	0	Added. {0} plugins.	已添加，共 {0} 个插件。
+setCatalogAddedOne		Added. 1 plugin.	已添加，共 1 个插件。
+setCatalogRemove		Remove	移除
+setCatalogErrEmpty		Enter an address.	请输入地址。
+setCatalogErrAddress		That is not a valid address. Enter a web address (http:// or https://) or the full path of a file.	这不是有效的地址。请输入网址（http:// 或 https://），或文件的完整路径。
+setCatalogErrCreds		The address cannot contain a user name or password. For a catalog that needs a login, ask your administrator to set it up.	网址里不能带用户名和密码。需要登录的目录，请让管理员配置。
+setCatalogErrDuplicate		This catalog is already added.	这个目录已经添加过了。
+setCatalogErrLimit	0	You can add up to {0} catalogs. Remove one you no longer use first.	最多添加 {0} 个目录。请先移除不用的。
+setCatalogErrLocked		Your organization does not allow adding catalogs.	你的组织不允许添加目录。
+pinnedByOrg	0	Version set by your organization · {0}	版本由你的组织固定 · {0}
+setCountLockedHint		Your organization turned this off; it cannot be changed here.	你的组织已关闭这项统计，这里不能改。
+setGithubProxyOrgHint		Set by your organization; it cannot be changed here.	由你的组织设置，这里不能改。
+setCatalogImport		Import offline bundle	导入离线包
+setCatalogImportHint		Choose the offline bundle file your company gave you. It carries the catalog and the plugins, so installing needs no network.	选择公司给你的离线包文件。里面带着目录和插件，安装时不用联网。
+setCatalogImporting		Importing…	正在导入…
+setCatalogImported	0	Imported. {0} plugins.	已导入，共 {0} 个插件。
+setCatalogImportedOne		Imported. 1 plugin.	已导入，共 1 个插件。
+setCatalogOffline		Offline bundle	离线包
+setCatalogImportBad		This is not a usable offline bundle. Ask your administrator for a new one.	这不是可用的离线包。请向管理员要一份新的。
+setCatalogImportBig		The bundle is too large and was not imported. Ask your administrator for a smaller one.	离线包太大，没有导入。请向管理员要一份更小的。
+setCatalogImportUnsafe		The bundle contains something unsafe and was not imported. Contact your administrator.	离线包里有不安全的内容，没有导入。请联系管理员。
+setCatalogPolicyProblem		There is a problem in your organization\'s settings file:	你的组织的设置文件有问题：
+setEntrySection		Settings entry	设置页入口
+setEntrySectionHint		Shows the market section in Settings.	在设置中显示插件市场分区。
+setEntryPluginsTab		Plugins page entry	插件页入口
+setEntryPluginsTabHint		Shows the market tab beside Installed on the Plugins page.	在插件页「已安装」旁显示插件市场页签。
+setEntryLastDoorHint		Keep at least one entry; this is the only one left.	至少保留一个入口；这是当前唯一可用的入口。
+setEntryShow		Show	显示
+setEntryHide		Hide	不显示
+noticeText		The plugin market has moved to the Plugins page. This entry in Settings will be phased out.	插件市场已移到「插件」页，设置里的这个入口之后会逐步下线。
+noticeTextManual		The plugin market has moved to the Plugin Market tab on the Plugins page. This entry in Settings will be phased out.	插件市场已移到「插件」页的「插件市场」页签，设置里的这个入口之后会逐步下线。
+noticeGo		Go to Plugins	去插件页
+noticeFailed		Couldn't open the Plugins page. Open Plugins in the sidebar, then the Plugin Market tab.	没能打开插件页。请在侧栏点「插件」，再选「插件市场」页签。
+setIndexSource		Discover index	官方 Discover 索引
+setIndexSourceHint		On dsh 0.2.1 and newer, add https://cdn.jsdelivr.net/npm/dsh-plugin-catalog/index.json under Plugins → Discover → Index sources — the official Discover tab and the plugin_market agent tool then search the same catalog.	dsh 0.2.1 起，官方的「插件 → 发现 → 索引源」可以添加 https://cdn.jsdelivr.net/npm/dsh-plugin-catalog/index.json —— 官方发现页和 plugin_market 智能体工具会搜索同一份目录。
+setSidebarOn		Show	显示
+setSidebarOff		Hide	不显示
+sidebarTip		Want a quicker open? Show it in the sidebar.	想更快打开？可在侧栏显示。
+sidebarTipDismiss		Don't show again	不再提示
+sidebarTipAdded		Now in the sidebar.	已在侧栏显示。
+sidebarTipUndo		Undo	撤销
+setRegion		Download region	下载区域
+setRegionGlobal		Global	全球
+setRegionChina		China mainland	中国大陆
+setRegionGlobalHint		Downloads directly from npm and GitHub.	从 npm 和 GitHub 官方源下载。
+setRegionChinaHint		Faster in mainland China. Changes the download route, not the source.	中国大陆访问更快。仅改变下载线路，插件来源不变。
+setRegionAuto		Selected from a network check. Change it anytime.	已根据网络状况自动选择，可随时切换。
+setCount		Anonymous usage count	匿名使用统计
+setCountHint		One anonymous count a day, no personal information, can be turned off anytime. It sends only: a random install ID, market version, DSH version, desktop or web, download region, and whether you opened the market that day.	每天一次匿名计数，不含任何个人信息，可随时关闭。只发送：随机安装编号、市场版本、DSH 版本、桌面端或网页端、下载区域，以及当天有没有打开过市场。
+setCountOn		On	开启
+setCountOff		Off	关闭
+setGithubProxy		GitHub acceleration	GitHub 加速
+setGithubProxyAutoHint		Chooses a working route automatically and switches only after a failure.	自动选择可用线路，失败时才切换。
+setGithubProxyCustom		Custom	自定义
+setGithubProxyCustomHint		Tries your custom route first, then falls back to GitHub directly.	优先使用自定义线路，失败后仍会尝试直连。
+setGithubProxyManagedHint		Managed by DSHM_GITHUB_PROXY and cannot be changed here.	由环境变量 DSHM_GITHUB_PROXY 管理，界面中不可修改。
+setGithubProxyEdit		Edit	编辑
+setGithubProxyAuto		Restore automatic	恢复自动
+setGithubProxyInput		HTTPS acceleration prefix	HTTPS 加速前缀
+setGithubProxySave		Save	保存
+setBuildEnv		Build environment	构建环境变量
+setBuildEnvHint		Reaches every process the market runs — installs, builds, git — not just the compiler. One KEY=value per line, e.g. CC=/usr/bin/gcc-11. PATH and CI are managed by the market. Saving an empty list restores the original config.	作用于市场启动的每个进程（安装、编译、git 等），不只是编译器。每行一个 KEY=value，例如 CC=/usr/bin/gcc-11；PATH 和 CI 由市场管理。留空保存即恢复原有配置。
+setBuildEnvSave		Save variables	保存环境变量
+setChannel		Update channel	更新通道
+setChannelStable		Stable	稳定版
+setChannelBeta		Beta	Beta
+setChannelStableHint		Released versions only.	仅接收正式发布版本。
+setChannelBetaHint		Early access to unverified versions. Affects the plugin market only.	提前获取待验证版本，可能不稳定。仅影响插件市场自身。
+setChannelDev		Dev	开发版
+setChannelDevHint		Unverified builds from a development branch. Not recommended for general use.	开发分支构建，未经验证，不建议普通用户使用。
+setChannelSwitch		Switch to	切换至
+setChannelSwitchHint		This version is lower than the one installed.	该版本低于当前已安装版本。
+setSelfRemove		Uninstall the plugin market	卸载插件市场
+setSelfRemoveHint		Uninstall the market from this profile. Your other plugins are untouched.	从这个 profile 卸载市场。已装的其它插件不受影响。
+setSelfRemoveRemote		This page was not opened on the machine running DSH, so the market cannot remove itself from here. Remove it there: Settings → Plugins on the desktop app, or the command line elsewhere.	这个页面不是从本机打开的，市场没法从这里卸载自己。请到运行 DSH 的那台机器上移除：桌面端用「设置 → 插件」，其它环境用命令行。
+setSelfConfirm		Uninstall the plugin market? Reinstalling it requires the command line.	确定要卸载插件市场吗？卸载后需使用命令行重新安装。
+setSelfPurge		Also clear the market\'s own data	同时清除市场自己的数据
+setSelfPurgeOn		Will delete: the market\'s disable list and custom groups, plus the disable entries it wrote into your config file — plugins it switched off will run again. No passwords or tokens are involved; the market never stores those on disk.	将删除：市场的停用清单与自定义分组，以及它写进配置文件的停用记录——被停用的插件将恢复运行。不涉及密码或密钥，市场从不把它们存在磁盘上。
+setSelfPurgeOff		Keeps the market\'s data. Note: plugins the market switched off stay off, and once it is removed there is no UI left to switch them back on.	保留市场数据。注意：被市场停用的插件会保持停用，且移除后将没有界面可将其重新启用。
+setSelfRemoveConfirm		Uninstall	确认卸载
+setSelfCancel		Cancel	取消
+setSelfWorking		Uninstalling…	正在卸载…
+setSelfRemoved		Uninstalled	已卸载
+setSelfRemovedHint		Restart DeepSeek Harness to finish cleaning up.	重启 DeepSeek Harness 后完全清理。
+setSelfFailed		The operation failed	操作失败
+versionHint		Plugin market version — include it when reporting an issue	插件市场版本 — 反馈问题时请附上
+marketVersionWaiting		(New version)	（有新版）
+marketVersionUpdateNow	0	New version{0}: update	有新版{0}，点击更新
+marketVersionAvailableAt	0,1	{0} available at {1}	{0} 于 {1} 可更新
+marketVersionAvailableNow	0	{0} available now	{0} 现在可更新
+subtitle		Discover community plugins for DeepSeek Harness	发现社区为 DeepSeek Harness 开发的插件
+submitPlugin		Submit a plugin ↗	申请收录插件 ↗
+descExpand		Show more	展开
+descCollapse		Show less	收起
+descMore		Show all	展开全部
+searchPh		Search plugins: notify, terminal, memory…	搜索插件，例如：通知、终端、记忆…
+searchFavoritesPh		Search favorites…	搜索收藏…
+clearSearch		Clear search	清除搜索
+capabilityTitle		What it does	它会做什么
+capabilityAhead		After you install, it can	安装后它可以
+capabilityCount	0	{0} found	{0} 项
+capabilityCountUncommon	0,1	{0} found, {1} less common among scanned plugins	{0} 项，{1} 项在已扫描插件里较少出现
+capabilityUncommonLegend		Filled items are less common among scanned plugins	实心的项在已扫描的插件里较少出现
+capGroupFiles		Files & env	文件与环境
+capGroupNetwork		Network	网络
+capGroupRun		Runs code	执行
+capGroupKeys		Keys	密钥
+capGroupHost		DSH internals	DSH 内部
+capGroupOther		Other	其他
+capShell		runs commands	能运行命令
+capFsRead		reads files on this machine	会读取本机文件
+capFsWrite		writes files on this machine	会写入本机文件
+capNetwork		connects to servers	会联网
+capCredentials		uses your API keys	会用你的密钥
+capEnv		reads your environment variables	会读你的环境变量
+capLlm		calls an AI model	会调用 AI 模型
+capSubagent		runs its own subagents	会自己开任务干活
+capDynamicCode		runs code it assembles at runtime	会在运行时执行拼出来的代码
+capHostRuntime		uses DSH host-internal packages	用到 DSH 宿主内部的包
+capInstallScript		runs code when you install	安装时就会运行代码
+capabilityNone		Nothing found — which is not the same as safe.	没有扫描到。这不等于安全。
+capabilityUnchecked		Not scanned yet	还没有扫描结果
+capabilityNote		A static scan only shows what it found. “Nothing found” is not “safe”.	静态扫描只能证明「有」，不能证明「没有」。这不代表它安全。
+capabilityScannedAt	0	Scanned {0}	扫描于 {0}
+capRedCredentialsNetwork		connects to servers and uses your API keys	会联网，并用到你的密钥
+capRedPlaintextHttp	0	makes an unencrypted connection to {0}	有连接没有加密（{0}）
+capRedLiteralIp	0	connects to the fixed IP address {0}	会直接连接固定 IP 地址（{0}）
+capRedInstallScript		runs its own script the moment you install — you do not have to open the plugin	安装时会立刻运行它自带的脚本，不需要你打开插件
+capRedInstallScriptScripts	0	runs {0} the moment you install — you do not have to open the plugin	安装时会立刻运行 {0}，不需要你打开插件
+capRedCoreTamper		replaces parts of DSH itself	会改动 DSH 自带的组件
+capRedCoreTamperDetail	0	replaces parts of DSH itself ({0})	会改动 DSH 自带的组件（{0}）
+capRedCoreOverride	0	overrides a part of DSH itself ({0})	会覆盖 DSH 自带的组件（{0}）
+capRedCoreDisable	0	disables a part of DSH itself ({0})	会禁用 DSH 自带的组件（{0}）
+favoriteAdd		Add to favorites	加入收藏
+favoriteRemove		Remove from favorites	取消收藏
+favoritesEmpty		No favorites yet. Use the bookmark icon in Discover or Themes, or “Add to favorites” in an installed row’s “···” menu.	还没有收藏。在「发现」或「主题」里点书签图标，或在「已安装」的「···」里加入收藏。
+favoritesResultCount	0	{0} favorites	共 {0} 个收藏
+favoritesPluginsSection	0	Plugins ({0})	插件（{0}）
+favoritesThemesSection	0	Themes ({0})	主题（{0}）
+favoritesStaleEmpty		Bookmarked entries are no longer in the catalog.	收藏的条目已不在目录中。
+favoritesStaleNote	0	{0} favorites are no longer in the catalog	{0} 个收藏已不在目录中
+favoritesClearStale		Remove stale favorites	清除失效收藏
+favoritesClearingStale		Removing…	清除中…
+blockAdd		Hide	屏蔽
+blockRemove		Show again	取消屏蔽
+blockMoved		Removed from Discover. Undo it in Hidden, the tab after Installed.	已从发现页移出。在「已安装」后面的「已屏蔽」里可以取消。
+blockedTabHint		These stay off Discover, and Update all skips them.	这些插件不在发现页显示，全部更新也会跳过。
+blockedFilteredEmpty		Matching plugins are on the Hidden tab.	匹配的插件在「已屏蔽」标签里。
+blockedEmpty		No hidden plugins yet.	还没有屏蔽任何插件。
+blockFailed		Could not update the hidden list. Try again.	无法更新屏蔽列表，请重试。
+tabDiscover		Discover	发现
+tabFavorites		Favorites	收藏
+tabInstalled		Installed	已安装
+tabBlocked		Hidden	已屏蔽
+tabAdvanced		Advanced	高级
+all		All	全部
+install		Install	安装
+installing		Installing…	安装中…
+installedBadge		✓ Installed	✓ 已安装
+alreadyInstalled		✓ Installed	✓ 已安装
+restartBanner		change(s) will take effect on the next DeepSeek Harness restart	项变更需重启 DeepSeek Harness 后生效
+applyOnRestart		Apply on next restart	重启后生效
+activationDeferred		Will apply on the next DeepSeek Harness restart.	将在下次启动 DeepSeek Harness 时生效。
+reloadMarketNow		Reload market now	立即重载市场
+reloadMarketWarning		Reloading the market replaces running modules and refreshes this page. This can interrupt streaming replies or tool calls in progress.	重载市场会替换运行中的模块并刷新此页面，可能中断会话中正在生成的回复或工具调用。
+restartHostWarning		Restarting DeepSeek Harness stops the current host. This can interrupt streaming replies or tool calls in any session.	重启 DeepSeek Harness 会停止当前宿主，可能中断所有会话中正在生成的回复或工具调用。
+addMenuMarket		Browse the Plugin Market	从插件市场安装
+addMenuMarketHint		Find one of 12,000+ community plugins and install it in one click	12,000+ 社区插件，装前看清它会做什么
+staleServer		The market was updated, but the old version is still running in the background, so this is not available until it switches. Follow the notice at the top of the page.	市场已经更新，但后台还在运行旧版本，这个功能要等它换成新版后才能用。按页面顶部的提示操作即可。
+badReply		No complete answer came back; the connection may have dropped. Try again.	没有收到完整的回答，连接可能中途断了。请重试。
+staleBanner	0,1	The market was updated to v{0}, but v{1} is still running in the background, so some new features are unavailable for now.	市场已更新到 v{0}，后台还在运行 v{1}，部分新功能暂时用不了。
+staleRestart		Restart to apply	重启生效
+staleReload		Apply now	立即生效
+staleDesktopHint		Quit DeepSeek Harness completely and open it again to apply.	完全退出 DeepSeek Harness 再重新打开即可生效。
+staleManualHint		Restart DeepSeek Harness to apply.	重启 DeepSeek Harness 后生效。
+uninstall		Uninstall	卸载
+confirmRemove		Uninstall?	确认卸载？
+uninstalling		Uninstalling…	卸载中…
+removeDeclaration		Remove declaration	移除声明
+removeDeclarationFailed		The market could not confirm removal. It did not get a valid reply. Refresh the list and try again.	未能确认移除结果。市场没收到有效回复。请刷新列表后重试。
+uninstallConfirmDesc		This removes the plugin from the current profile.	将从当前 profile 中移除该插件。
+uninstallLibraryConfirmDesc		Removing this library may stop plugins that use it from starting.	删除这个依赖库后，使用它的插件可能无法启动。
+restartHint		To restart: stop the current dsh process and run it again (e.g. dsh web)	重启方式：关闭当前 dsh 进程后重新运行（例如 dsh web）
+restartHintSupervised	0	This process is {0}\'s own service process, so restarts belong to it — restarting from here would kill the takeover process along with the cgroup and the service would not come back. Use systemctl restart &lt;your unit&gt;. If your unit can survive a self-restart (KillMode=process), turn Allow restart on in this plugin\'s configuration.	本进程是 {0} 服务的主进程，重启交给它负责——市场自己重启会连带杀掉 cgroup 里的接管进程，服务将起不来。请执行 systemctl restart <你的 unit>。确认你的配置能承受市场自行重启（如 KillMode=process），可在本插件配置里手动打开「允许重启」。
+restartHintDebugged		This dsh process is under a debugger. Stop it from your IDE or terminal and start it again — the market cannot stop the debugged process from the UI.	当前 dsh 进程正被调试器连接。请从 IDE 或终端停止该进程后重新启动，市场不能从界面里结束正在调试的 dsh。
+restartHintViaProxy		You are reaching dsh through a proxy or gateway, and for safety restart only accepts a direct local connection. Restart it on the machine running dsh, for example with docker restart or kubectl rollout restart.	你是通过代理或网关访问的，出于安全，重启只接受本机直连。请在运行 dsh 的机器上重启它，例如 docker restart 或 kubectl rollout restart。
+confirmTitle		Install	安装
+confirmWarn		Community third-party plugin. Build scripts do not run by default.	社区第三方插件，构建脚本默认不运行。
+installCaution		Before you install	安装前请注意
+terminalCautionTitle		May not work in the web app	可能不适用于网页版
+terminalCautionBody		This is a terminal plugin. It may not work in the web version.	这是终端插件，网页版里可能用不了。
+terminalCautionStartup		It can stop DeepSeek Harness from starting.	也可能让 DeepSeek Harness 起不来。
+terminalCautionLink		Read its instructions first ↗	先看使用说明 ↗
+cancel		Cancel	取消
+empty		No plugins match	没有匹配的插件
+clearFilters		Clear filters	清除筛选
+installedEmpty		No community plugins yet — browse the Discover tab	尚未安装社区插件，可前往「发现」页浏览
+marketGoneTitle		The plugin market stopped running	插件市场已停止运行
+marketGoneBody		DSH unloaded the market while reloading plugins. It reconnects on its own. If it stays gone, quit DSH completely and open it again. The last operation may already have finished.	DSH 重新加载插件时把市场一起卸载了。会自动重连；一直连不上，请完全退出 DSH 再打开。刚才的操作可能已经完成。
+marketGoneRecord		DSH unloaded the market, so this operation got no result. Once the market is back, check Installed.	市场被 DSH 卸载了，这次操作没有等到结果。市场恢复后，到「已安装」里确认。
+marketGoneReconnecting		Reconnecting…	正在重新连接…
+marketGoneReconnect		Reconnect	重新连接
+loadFail		The plugin catalog failed to load. Try again later.	插件目录加载失败，请稍后重试
+catalogProgress		Loading the full catalog. Search covers the items shown so far.	完整目录加载中。当前只搜索已显示的条目。
+catalogInterrupted		Catalog loading was interrupted. Retry to continue.	目录加载中断。重试可继续加载。
+loadRetry		Retry	重试
+installFail		Install failed	安装失败
+viewSource		Source	源码
+refreshBanner		change(s) applied — refresh the page to see them	项变更，刷新后生效
+refresh		Refresh	刷新页面
+update		Update	更新
+marketOfferBanner		A new version of the plugin market is available:	插件市场有新版本
+marketOfferHint		it takes effect after restarting DeepSeek Harness	下载后重启 DeepSeek Harness 生效
+fpRunning		Your model is picking plugins…	正在用你的模型挑选插件…
+fpFailed		No plugin found.	没找到插件。
+fpOpenMarket		Install in market	去市场安装
+fpInstallHere		Install here	直接安装
+fpCopy		Copy install command	复制安装命令
+fpCopied		Copied	已复制
+fpConfirm	0	Install {0}? It may need a DeepSeek Harness restart to take effect.	安装 {0}？装完可能需要重启 DeepSeek Harness 才生效。
+fpConfirmInstall		Install	确认安装
+fpInstalled		Installed.	已安装。
+fpInstalledRestart		Installed. Restart DeepSeek Harness to use it.	已安装，重启 DeepSeek Harness 后生效。
+fpQueued		Queued. Follow it under Tasks in the plugin market.	已排队，可在插件市场的「任务」里看进度。
+fpInstallFailed		Not installed. Retry from the plugin market, which shows the reason.	没装上。请去插件市场里重试，那里能看到详细原因。
+fpOpenManually		This DSH version cannot open the market here. Search the market for the plugin name and author.	当前 DSH 无法从这里跳转。请在插件市场按名字和作者查找。
+fpOpenUnavailable		This plugin is unavailable in the market. Search again.	市场里找不到所选插件。请重新搜索。
+fpSearchAgain		This result is from an older version. Run /find-plugin again to install.	这是旧版的搜索结果。请重新运行 /find-plugin 后再安装。
+fpDownloads		downloads	下载
+fpFoot		Picked by AI, using your own model and tokens.	由 AI 挑选 · 用的是你自己的模型和 token。
+aiSearchLabel		AI search	AI 搜索
+aiSearchHelp		Describe the plugin you want in a sentence; the model you configured in DSH reads it and picks plugins. Needs a model and API key set up under Settings → Models; each search uses your tokens. Off means ordinary keyword search.	用一句话描述想要的插件，由你在 DSH 里配置的模型理解并挑选。需要先在「设置 → 模型」配置好模型和 API Key 才能用；开启后每次搜索都会消耗你的 token。关掉就是普通的关键词搜索。
+aiSearchOn		AI search: describe the plugin you want	AI 搜索：用一句话描述你想要的插件
+aiSearchHint		Your DSH model reads this and picks plugins; it uses your tokens. Press Enter to search.	用你在 DSH 里配置的模型理解这句话并挑选插件，会消耗你的 token。按回车开始。
+aiSearchToggle		Toggle AI search (uses your model and tokens)	切换 AI 搜索（用你的模型和 token）
+aiSearchRunning		Your model is picking…	正在用你的模型挑选…
+aiSearchNoModel		AI search uses the model you configured in DSH, and none is set up yet. Set one up under Settings → Models, or turn AI off for ordinary search.	AI 搜索要用你在 DSH 里配置的模型，现在还没有配置。请先在「设置 → 模型」里配置一个，或关掉 AI 用普通搜索。
+aiSearchFailed		AI search failed: 	AI 搜索没成功：
+aiSearchRetry		Retry	重试
+aiSearchEmpty		The model found no plugin that fits. Try other words, or turn AI off for keyword search.	模型没找到合适的插件。换个说法试试，或关掉 AI 用关键词搜。
+useMineAsk		Let AI consider the plugins you installed and favorited, for picks that suit you better.	允许 AI 参考你已安装和收藏的插件，结果会更贴合你。
+useMineAllow		Allow	允许
+useMineAllowed		Allowed. Your next search will consider the plugins you have.	已允许，下次搜索会参考你已有的插件。
+useMineOn		Considered the plugins you installed and favorited.	已参考你已安装和收藏的插件。
+useMineOff		Stop	不再参考
+useMineOffDone		Stopped. These lists will not be read again.	已关闭，之后不再读取这两份列表。
+useMineFailed		Could not save. Try again.	没能保存，请重试。
+recTrigger		Let AI guess which plugins you\'d like	让 AI 猜你喜欢什么插件
+recHelp		Your DSH model looks at the plugins you installed and favorited and picks others you may like. The two lists are read only when you click, and each recommendation uses your tokens.	根据你已安装和收藏的插件，用你在 DSH 里配置的模型挑出可能适合你的插件。点了才会读取这两份列表，每次推荐都会消耗你的 token。
+recTitle		AI thinks you\'ll like	AI 猜你喜欢
+recRunning		Picking from your plugins…	正在根据你的插件挑选…
+recMore		Show others	换一批
+recClose		Close	关闭
+recNoModel		AI recommendations use the model you configured in DSH, and none is set up yet.	AI 推荐要用你在 DSH 里配置的模型，现在还没有配置。
+recSetupModel		Set up a model	去配置模型
+recSetupManual		Open Settings → Models in DSH, add a model and API key, then come back.	打开 DSH 的「设置 → 模型」配置一个模型和 API Key，再回来点推荐。
+recNoSeeds		Nothing installed or favorited yet, so AI has nothing to go on. Install or favorite a few first.	还没有装或收藏插件，AI 不知道你喜欢什么。先装或收藏几个再试试。
+recFailed		The recommendation did not finish: 	AI 推荐没有完成：
+recRetry		Retry	重试
+recEmpty		AI found nothing that fits this time. Try Show others.	AI 这次没挑出合适的插件，换一批试试。
+updating		Updating…	更新中…
+updated		✓ Updated — restart to apply	✓ 已更新，重启后生效
+cancelOp		Cancel	取消
+cancelled		Cancelled	已取消
+busyWait		Another install, update or uninstall is still running — wait for it to finish, then try again.	另一个安装、更新或卸载还在进行，请等它完成后再试
+agentBusyUpdate		An agent is currently working — wait for it to finish (or cancel it) before updating. Updates replace plugin files in place, so a working agent can fail or mix versions mid-turn.	有 Agent 正在运行，请等它完成或先取消，再更新——更新会直接替换插件文件，运行中的 Agent 可能中途报错或新旧版本混用。
+agentBusyInstall		An agent is currently working — wait for it to finish (or cancel it) before installing. Installing changes plugin files, so a working agent can fail mid-turn.	有 Agent 正在运行，请等它完成或先取消，再安装——安装会改动插件文件，运行中的 Agent 可能中途报错。
+agentBusyQueued		Agent is busy — queued and will install automatically when idle (cancel it in Tasks, top right).	Agent 正忙，已排队，空闲后自动安装（可在右上角「任务」里取消）。
+agentBusyUpdateQueued		Agent is busy — queued and will update automatically when idle (cancel it in Tasks, top right).	Agent 正忙，已排队，空闲后自动更新（可在右上角「任务」里取消）。
+agentBusyUninstallQueued		Agent is busy — queued and will uninstall automatically when idle (cancel it in Tasks, top right).	Agent 正忙，已排队，空闲后自动卸载（可在右上角「任务」里取消）。
+queuedRunBlocked	0	{0} session(s) are running, so this cannot start yet: these operations replace plugin files in place, and a working agent can fail mid-turn. It will begin on its own once they go idle (or cancel this entry in Tasks).	有 {0} 个会话正在运行，现在还不能执行：这类操作会直接替换插件文件，运行中的 Agent 可能中途报错。它们空闲后会自动开始（也可以先在「任务」里取消这一条）。
+queuedRunBusy		Another install, update or uninstall is still running, so this cannot start yet: it stays queued and begins on its own when that one finishes — no need to press again.	另一个安装、更新或卸载还在进行，现在还不能开始：这一条留在队列里，等它完成后会自动开始，不需要再点一次。
+queuedInstallGone		The plugin this entry was going to install is no longer in the catalog (it was refreshed or you changed pages), so the entry was removed. Find it in the catalog and install it again.	这一条要装的插件在当前目录里找不到了（目录刷新过或换了页），已从队列移除。请在目录里重新找到它再装一次。
+agentQueueStaleGone		It was installed when you queued this, and is not now — skipped, nothing was uninstalled.	排队时它还在已安装列表里，现在已不在，因此跳过（没有卸载）。
+agentQueueStaleNoUpdate		It had an update available when you queued this, and does not now — skipped.	排队时它有可用更新，现在没有了，已跳过。
+queuedBadge		Queued	排队中
+agentDrainBadge		Waiting for Agents	等待 Agent
+agentDrainWaiting	0	Waiting for {0} Agent(s) to reach a safe point…	等待 {0} 个 Agent 到达安全点…
+agentDrainShowAgents		Show running sessions	查看正在运行的会话
+agentDrainVerifying		Verifying the result…	正在验证结果…
+agentDrainCancelled		Cancelled.	已取消。
+agentDrainRestarted		The host restarted before this finished, so the task was cancelled. Start it again if you still need it.	宿主在这次操作完成前重启了，它已取消。需要的话请重新发起。
+agentDrainHistoryDone		The last deferred operation completed.	上次排队的操作已完成。
+agentDrainHistoryFailed	0	The last deferred operation failed ({0}). Check Installed or the exported log.	上次排队的操作失败了（{0}）。请检查「已安装」或导出的日志。
+agentDrainHistoryFailedShort		The last deferred operation failed. Check Installed or the exported log.	上次排队的操作失败了。请检查「已安装」或导出的日志。
+agentDrainHistoryCancelled		The last deferred operation was cancelled.	上次排队的操作已取消。
+favoriteFailed		Could not update favorites. Try again.	收藏失败，请稍后重试
+favoriteLimitReached	0	You can save up to {0} favorites.	最多可收藏 {0} 个插件。
+favoriteUnavailable		Favorites are unavailable. Refresh the page or restart dsh web.	收藏功能暂不可用。请刷新页面或重启 dsh web。
+favoriteBusy		A plugin operation is still running. Favorites were not saved — try again shortly.	插件操作未结束，收藏未保存，请稍后重试
+compatRiskBanner		Compatibility risk detected — open Diagnostics before restarting, or roll this operation back.	检测到兼容性风险，建议重启前到诊断页处理，或回滚本次操作。
+compatRiskBannerNoRollback		Compatibility risk detected — open Diagnostics before restarting.	检测到兼容性风险，建议重启前到诊断页处理。
+shadowNameBanner		One plugin name is now defined in two places (informational only, not a conflict):	此操作后，同一个插件名出现在两处（仅供参考，不算冲突）：
+brokenBundleBanner		These plugins have damaged UI files. The page may be blank after a refresh; rolling back is recommended:	下列插件的界面文件已损坏，刷新后页面可能空白，建议回滚：
+goDiagnose		Open Diagnostics	查看诊断
+rollbackNow		Roll back	回滚
+rollingBack		Rolling back…	回滚中…
+rollbackUnavailable		Automatic rollback is unavailable because the previous exact source could not be verified.	无法确认更新前的准确来源，自动回滚不可用。
+approveBuilds		Allow build scripts and retry	允许构建脚本并重试
+buildsSkipped		This plugin needs its build scripts to run; they are blocked by default for safety. If you trust the source, allow them and reinstall:	该插件需要运行构建脚本才能工作，出于安全考虑已默认阻止。确认来源可信后，可放行并重新安装：
+restartNow		Restart now	立即重启
+dismiss		Dismiss	关闭提示
+dismissNotice		Dismiss this notice	关闭此提示
+restarting		Restarting…	正在重启…
+restartFail		Restart failed	重启失败
+restartTimeout		Timed out waiting for DeepSeek Harness to start	等待 DeepSeek Harness 启动超时
+updateNow		Update now	立即更新
+updateFail		Update failed	更新失败
+upToDate		Up to date	已是最新
+updateCheckFailedTag		Can’t check updates	无法检测更新
+updateHeldTag		new version waiting	新版等待中
+updateHeldTarget	0,1,2	Latest {0} was just released; about {1} hours to wait. Update to {2} for now.	最新版 {0} 刚发布，还要约 {1} 小时。先更新到 {2}。
+updateHeldTargetUnknown	0,2	The release time of latest {0} is unknown, so it still needs to wait. Update to {2} for now.	最新版 {0} 的发布时间暂不确定，还需等待。先更新到 {2}。
+updateHeldBeside	1	~{1} h	约 {1} h
+updateHeldBesideUnknown		still waiting	还需等待
+updateHeldBesideEstimated	1	~{1} min	约 {1} min
+updateHeldHint	1	Your settings wait a while before installing a fresh release; about {1} hour(s) left.	当前设置要求新版本发布满一段时间才允许安装，大约还要 {1} 小时。
+updateHeldEstimatedHint	1	The new version is listed, but the registry mirror has not caught up with its metadata, so the update is held; the market checks again in about {1} minute(s).	新版本已出现，但目录信息还没同步，所以先不提供更新；大约 {1} 分钟后会再检查。
+profileBlockedBeside		waiting	等待中
+profileBlockedBesideUnknown		Update blocked	更新受阻
+profileBlockedNote	0,1,2	Updates wait until {0} {1} has passed the safety wait (about {2}). Update again then.	要等 {0} {1} 满安全等待期（约 {2}）后才能更新。到时再点更新即可。
+profileBlockedNoteUnknown	0,1	Unable to verify when the safety wait for {0} {1} ends. Publication time or the safety-wait duration could not be verified. Updates remain blocked. Export the log for troubleshooting.	无法确认 {0} {1} 的安全等待期结束时间。发布时间或等待时长无法确认，更新暂不可用。请导出日志反馈。
+profileBlockedSkipped	0	Skipped: {0}	已跳过：{0}
+restartFirstNote		This run can only go this far. Restart, then click Update all to continue.	这一轮只能更新到这里。重启后再点「全部更新」继续。
+newerPrereleaseAvailable	0	prerelease {0} published	预发布版 {0} 已发布
+newerPrereleaseHint		The package\'s latest tag has no update; the prerelease line you are on published a newer build.	npm 上的 latest 没有更新；你在跟的这条预发布线发布了更新的版本。
+unreleasedCommits	0	New commits (unreleased) {0}	有新提交（未发版）{0}
+unreleasedCommitsHint		The selected branch has commits newer than your install, but no new version was published; the market installs releases only and will not apply them automatically.	所选分支上有比你已装版本更新的提交，但没有发布新版本号；市场只安装正式版本，不会自动装这些提交。
+linkedDev		local	本地开发
+hostUpdateReady	0	New version {0}	有新版本 {0}
+hostPluginChanging		Changing in Plugins	插件页处理中
+actionCardSource		From Plugin Market	来自插件市场
+actionCardInstall		Install	安装
+actionCardInstalling		Installing…	安装中…
+actionCardRetry		Retry	重试
+actionCardDismiss		Not now	暂不
+actionCardInstalled		Installed and ready to use.	已安装，现在可用。
+actionCardRestartRequired		Installed — restart DSH to activate.	已安装，重启 DSH 后生效。
+actionCardAlreadyInstalled		This plugin is already installed.	这个插件已经安装过了。
+actionCardDismissed		Dismissed.	已忽略。
+actionCardFailed		Install did not finish. Try again or check in Market	安装未完成，可点重试或到市场查看
+actionCardNotInCatalog		This plugin is not in your loaded catalogs, so it cannot be installed here.	当前已加载的目录里找不到这个插件，无法直接安装。
+actionCardAccessDenied		This session does not have permission to install plugins. Open the local desktop or host app to install it.	当前会话没有安装权限，请在本地桌面或主控端操作。
+actionCardUnconfirmed		The outcome could not be confirmed. Refresh to check the installed list.	操作结果未能确认，请刷新页面核对安装状态。
+actionCardUnavailable		This action is currently unavailable. Try installing from the Plugin Market.	当前无法执行该操作，请到插件市场重试。
+hostUpdateHint		Installed and updated by the desktop app; update it there.	本市场由桌面端安装和更新，新版本请在桌面端更新
+hostUpdateBlockedBeside		DSH incompatible	DSH 不兼容
+hostUpdateBlockedBesideRequirement	0	Needs DSH {0}	需要 DSH {0}
+hostUpdateBlockedRequirement	0,1	Version {0} requires DSH {1}. No compatible update is currently available.	{0} 需要 DSH {1}，当前 DSH 没有兼容的更新。
+hostUpdateBlockedUnknown	0	Version {0} does not support this DSH. No compatible update is currently available.	{0} 不支持当前 DSH，没有兼容的更新。
+updateTargetChanged		The update target changed, so this task was skipped. Choose the update again.	更新目标已变化，已跳过。请重新选择更新。
+notesLink		What changed	更新内容
+notesRelease		Release notes	版本说明
+notesHistory		This update	本次更新
+notesHistoryPartial		Some release notes are missing.	部分版本的说明暂缺。
+notesHistoryEmpty		Release notes for this update are unavailable right now.	暂时读不到本次更新的版本说明。
+notesHistoryReleasePage		View release page	查看发布页
+notesHistoryRetry		Try again later.	请稍后重试。
+notesHistoryVersionMissing		Release notes for this version are missing.	这个版本暂无更新说明。
+notesHeldRelease		Not yet available to install	暂不可安装
+notesBeyondTarget	0,1	These are the notes for {0}, which cannot be installed yet. Update installs {1}.	下面是 {0} 的说明，这个版本还不能装。现在更新到的是 {1}。
+notesCommits		Commits	提交记录
+notesCommitsRecent		Recent commits (update range unconfirmed, for reference only)	最近提交（无法确认本次更新范围，仅供参考）
+notesNpm		Version publish times	版本发布时间
+notesNone		This plugin does not publish update notes.	该插件未提供更新说明。
+notesSource		The market doesn't have update notes for this plugin yet.	市场还没收录这个插件的更新说明。
+notesSourceUnreadable		This plugin was not installed from GitHub, so the market cannot read its change history.	这个插件不是从 GitHub 装的，市场读不到它的改动记录。
+notesSourceLink		See what changed in the repository	去仓库看改了什么
+notesSourceNoLink		You can ask the plugin author what changed.	可以问问插件作者改了什么。
+notesLoadFail		Update notes are unavailable right now — try again later.	暂时读不到更新说明，稍后再试。
+migrateNpm		Use npm version	换用 npm 版本
+migrateTitle		Use npm version?	换用 npm 版本？
+migrateDescription		This changes the plugin\'s install source rather than its version.	这会更改插件的安装来源，而不是普通版本更新。
+migrateCurrentSource		Current source	当前来源
+migrateTargetSource		New npm source	新的 npm 来源
+migrateWarning		The npm package may be published by someone else and not be the same plugin. Continue only if you trust it.	该 npm 包可能由其他人发布，并非同一插件；确认可信后再继续。
+migrateContinue		Confirm switch	确认换用
+migrateFail		Source switch failed	换用来源失败
+renameRowAction		Migrate to new name	迁移到新名字
+renameTitle		Migrate to the new name and update?	迁移到新名字并更新？
+renameDescription		This plugin has a new npm package name, and the old one no longer gets new versions. Migrating moves the install to the new name; switches, groups and notes stay.	这个插件换了 npm 包名，旧名字不再发新版本。迁移会把安装换成新名字，开关、分组和备注都保留。
+renameCurrentPackage		Current package	现在的包
+renameTargetPackage		New package	新的包
+renameWarning		Data the plugin saved itself (personas, habits, bindings) is not part of the market; migrating leaves it alone.	插件自己保存的数据（人格、习惯、绑定）不归市场管，迁移不会动它们。
+renameContinue		Migrate and update	迁移并更新
+restoreOnline		Use online version	换用线上版本
+restoreHint		This uninstalls the local version and installs the online version. Update checks continue as usual. This cannot be undone.	将卸载本地版本并安装线上版本，之后照常检查更新。此操作无法撤销。
+hostIncompatibleTitle		This plugin release is incompatible with your DSH	这个插件版本与当前 DSH 不兼容
+hostIncompatibleBody	host,plugin,requirement	{plugin} declares that it needs DSH {requirement}, and you are running {host}. Installing it would most likely break the plugin, leaving a manual downgrade as the only way back. Nothing was changed — the plugin is still on its current version. If you know the version number is wrong (a bundled DSH that does not report one, for example), you can update anyway.	{plugin} 声明需要 DSH {requirement}，而你现在运行的是 {host}。装上去很可能用不了，只能手动装回旧版。 已停止，插件仍是原来的版本。 如果你确定这个版本号不准（例如桌面端自带的 DSH 不报告版本），仍可继续更新。
+hostIncompatibleUnknown		an unknown version	未知版本
+hostIncompatibleSearching		Looking for a version that still supports this DSH…	正在查找还兼容当前 DSH 的版本…
+hostIncompatibleFoundInstall	version	You can install {version} — it declares support for this DSH.	可以装 {version}：它声明兼容当前 DSH。
+hostIncompatibleFoundUpdate	version	You can update to {version} — it declares support for this DSH.	可以更新到 {version}：它声明兼容当前 DSH。
+hostIncompatibleHeldTarget	hours,version,window	{version} does declare support for this DSH, but it is still inside the release-age wait — a new release has to settle for {window} hours, so about {hours} more to go.	可以选 {version}：它声明兼容当前 DSH，但还在发布等待期——新版本发布后要等 {window} 小时才算稳定，还差约 {hours} 小时。
+hostIncompatibleHeldTargetUnknown	version	{version} does declare support for this DSH, but it is still inside the release-age wait, and this host cannot work out how long is left.	可以选 {version}：它声明兼容当前 DSH，但还在发布等待期，暂时算不出还要等多久。
+hostIncompatibleHeldButton	hours	Still waiting ({hours}h)	还在等待期（约 {hours} 小时）
+hostIncompatibleHeldButtonUnknown		Still waiting	还在等待期
+hostIncompatibleNoCompat		No version declares support for this DSH.	没有找到声明兼容当前 DSH 的版本。
+hostIncompatibleSearchFailed		Could not look up compatible versions.	暂时查不到兼容版本。
+hostIncompatibleInstallCompat	version	Install {version}	安装 {version}
+hostIncompatibleUpdateCompat	version	Update to {version}	更新到 {version}
+hostIncompatibleRetry		Retry	重试
+hostIncompatibleKeep		Keep the current version	保持现在的版本
+hostIncompatibleAnyway		Update anyway	仍然更新
+hostStatusCompatible		Host requirement satisfied (declared)	符合宿主要求（依据声明）
+hostStatusIncompatible		Confirmed incompatible with this DSH	确证与当前 DSH 不兼容
+hostIncompatibleBodyInstall	host,plugin,requirement	{plugin} declares that it needs DSH {requirement}, and you are running {host}. Installing it would most likely break the plugin. Nothing was installed. If you know the version number is wrong (a bundled DSH that does not report one, for example), you can install anyway.	{plugin} 声明需要 DSH {requirement}，而你现在运行的是 {host}。装上去很可能用不了。 已停止，没有安装任何东西。 如果你确定这个版本号不准（例如桌面端自带的 DSH 不报告版本），仍可继续安装。
+hostIncompatibleCancel		Cancel install	取消安装
+hostIncompatibleInstallAnyway		Install anyway	仍然安装
+installedIncompatTitle		Incompatible with this DSH	与当前 DSH 不兼容
+installedIncompatWhy	0,1	It needs DSH {0}; you are running {1}.	它需要 DSH {0}，你正在运行 {1}。
+installedIncompatNextUpdate		Try updating the plugin first; if it still fails, upgrade DSH.	可以先试更新插件；若仍不行再升级 DSH。
+installedIncompatNextHost		Upgrade DSH before this plugin can run.	需要升级 DSH 后才能用。
+installedIncompatNextUnknown		Update the plugin or upgrade DSH, then check here again.	更新插件或升级 DSH 后再看这里。
+restoreNameOnlyHint		Your local copy does not name its source repository, so the market could only match it by package name. The plugin below may be another author\'s plugin with the same name, not the source of your copy. Check the owner and repository before confirming. This uninstalls the local version, installs that plugin, and cannot be undone.	本地副本未注明来源仓库，市场只能按包名在精选目录中匹配。下方插件可能是其他作者的同名插件，并非你本地副本的来源。确认前请核对作者和仓库地址。此操作会卸载本地版本并安装该插件，无法撤销。
+restoreContinue		Continue update	继续更新
+restoreProceed		Confirm restore	确认恢复
+restoreNoCatalogTitle		Cannot restore	无法恢复
+restoreNoCatalog		This plugin is not in the curated catalog, so it cannot be restored. Uninstall the local copy, or keep developing it locally.	精选目录里没有这个插件，无法恢复到线上版本。可以卸载本地版，或继续用本地开发。
+restoreNoMatch		A same-named plugin exists in the catalog, but it does not match your local repository, so restore is not safe. Uninstall the local copy, or keep developing it locally.	精选目录里有同名插件，但与你本地仓库不一致，无法安全恢复。可以卸载本地版，或继续用本地开发。
+restoreFail		Restore failed	恢复失败
+exportLog		Export log	导出日志
+crashTitle		The plugin market could not be displayed	插件市场无法显示
+crashHint		The market could not be displayed. Your plugins are unaffected and nothing was changed. Reload usually fixes this. If it keeps happening, export the log and attach it to an issue — the log records where the error occurred. If your browser is translating this page, turn translation off and reload. This is a known cause.	市场界面未能正常显示，你的插件不受影响，也没有任何改动。 点击「重新加载」通常即可恢复。如反复出现，请导出日志并提交 issue，日志会记录出错位置。 如果开启了浏览器网页翻译，请关闭后重试，这是已知原因之一。
+crashReload		Reload	重新加载
+crashDetails		Error details	错误详情
+exportingLog		Exporting…	导出中…
+exportedLog		Log exported: dsh-market-log.txt — please attach it to your issue	日志已导出：dsh-market-log.txt，请将其附在 issue 中
+exportLogFail		Log export failed	日志导出失败
+readme		README	使用说明
+comments		Comments	评论
+commentsTitle		Comments	评论
+commentsNote		Comments come from GitHub Discussions. Opening this connects to giscus.app and GitHub; posting needs a GitHub account.	评论来自 GitHub Discussions。打开后会连接 giscus.app 与 GitHub；发表评论需要 GitHub 账号。
+commentsLoginHint		Signing in here leaves this page; you will need to reopen dsh web — nothing is broken. Post on GitHub; this page is for reading only.	在这里登录会离开本页，返回时需重新打开 dsh web——这不是故障。发表评论请到 GitHub，本页只用于阅读。
+commentsLoading		Loading comments…	正在加载评论…
+commentsError		Comments could not be loaded. Check your connection and try again.	评论加载失败。请检查网络连接后重试。
+commentsRetry		Try again	重试
+commentsOnGitHub		Sign in and join on GitHub	在 GitHub 登录并参与讨论
+conflictTitle		Cannot install: conflicts with an installed plugin	无法安装：与已安装的插件冲突
+conflictBody		It conflicts with an installed plugin — only one can stay:	和已安装的插件冲突，只能留一个：
+conflictReverted		Reverted automatically; nothing was changed	已自动撤销，未改动任何插件
+conflictKeep		Keep existing plugins	保留现有插件
+conflictKeepNote			
+conflictSwap		Switch to this one	改为安装这个
+conflictSwapNote		Settings of the uninstalled plugins are kept, so you can reinstall later	被卸载的插件配置会保留，可以再装回来
+conflictDetails		Details	详情
+conflictOutcomeInstall		install	安装
+conflictOutcomeSkip		skip	不安装
+conflictOutcomeKeep		keep	保留
+conflictOutcomeRemove		uninstall	卸载
+conflictWhy		cordis rejects duplicate entry ids; keeping this plugin would stop DeepSeek Harness from starting.	cordis 不接受重复的条目 id，保留它会让 DeepSeek Harness 下次启动失败。
+opTitle		Tasks	任务
+startupRepairBadge		Startup recovery	启动恢复
+startupRepairTitle		Interrupted updates at startup	启动时处理的中断更新
+startupRepairReinstalled		Reinstalled.	已重新装好。
+startupRepairVerified		The installed version is intact.	已核对，现有版本完整。
+startupRepairPending		The next start will check whether another retry is available.	下次启动时会检查是否还能重试。
+startupRepairAbandoned		Automatic retries stopped. If you still need this plugin, reinstall it from Settings → Plugins.	已停止自动重试。仍需此插件时，可从「设置 → 插件」重新安装。
+startupRepairClear		Clear record	清除记录
+startupRepairClearFailed		Could not clear this record. Please try again.	未能清除记录，请重试。
+startupRepairVersion		The installed version differs from the planned update and has been kept. DSH will check it again on the next start. Check Installed for the current version.	现有版本与原计划不同，已保留现有版本。下次启动时会重新核对。请到「已安装」检查。
+startupRepairRefused		The desktop app refused to reinstall the plugin. Check whether it can be installed in Settings → Plugins.	桌面端拒绝重新安装。请到「设置 → 插件」检查是否可以安装该插件。
+startupRepairNotComposed		The files are installed. The desktop app could not load the plugin. Check its status in Installed.	文件已装好，桌面端未能加载插件。请到「已安装」检查插件状态。
+startupRepairKeptOld		The update did not install. You are still on the old version, and it works. To update, try again from the market.	这次更新没有装上，现在仍是原来的版本，可以正常使用。想更新可以回到市场再点一次。
+startupRepairTimeout		Timed out waiting for the desktop app. When the operation finishes, check Installed.	等待桌面端操作完成时超时。请等操作结束后到「已安装」确认结果。
+startupRepairUnknown		Reinstalling failed. Export the log to see why.	重新安装失败。导出日志可查看原因。
+checkoutRecoveryTitle		Local link needs attention	本地链接未恢复
+checkoutSourceRetained		The source files are still there. The link was not restored.	源码仍在，链接未恢复。
+checkoutSourceUnconfirmed		The source location could not be confirmed. Check the local directory.	无法确认源码位置。请检查本地目录。
+checkoutRecoveryBusy		The market could not confirm that the plugin operation had finished.	市场无法确认插件操作已结束。
+checkoutRecoveryRun		The market could not confirm that the package manager had finished.	市场无法确认包管理器已结束。
+checkoutRecoveryLock		The lock on the plugin settings is still present.	插件设置的写入锁仍在。
+checkoutRecoveryCheck		The market could not confirm that it was safe to restore the original link.	市场无法核实原链接能否安全接回。
+checkoutRecoveryRetry		Reopen DSH after the plugin operation has finished.	请在插件操作结束后重启 DSH。
+opInstalling		Installing	正在安装
+opUninstalling		Uninstalling	正在卸载
+opUpdating		Updating	正在更新
+opWorking		Working on	正在处理
+opNeedsYou		need attention	项需处理
+opQueued		Queued	排队中
+opQueuedAhead		ahead:	前面还有
+opQueuedWaitingAgents	0	waiting for {0} running session(s)	等待 {0} 个会话空闲
+opWaitingAgents	0	{0} task(s) waiting for agents to go idle	{0} 个任务等待 agent 空闲
+opRunning		In progress	正在处理
+opNeedsChoice		Cannot install · reverted automatically, nothing changed	无法安装 · 已自动撤销，未改动任何插件
+opDone		Done	已完成
+opDoneRefresh		Installed · refresh the page to apply	已安装 · 刷新页面后生效
+opLeaveHint		You can leave this page; you will be notified when it finishes	可离开本页面，完成后将通知你
+opLeaveHintAgents		Starts on its own once the agents go idle	Agent 空闲后自动开始
+opEmpty		No operations in progress	暂无进行中的操作
+opEmptyHint		Install, update and uninstall progress appears here	安装、更新与卸载的进度将显示在这里
+opClose		Collapse	收起
+opClear		Clear finished	清空已完成
+opDequeue		Remove from queue	移出队列
+opRunNow		Run now	立即执行
+opUpdateNow		Update now	现在更新
+opUninstallNow		Uninstall now	现在卸载
+agentsRunningConfirm		Continue anyway?	仍要继续？
+agentsRunningRisk		Sessions are running. This operation replaces or removes plugin files, so running sessions may fail mid-turn. Cancel and wait for them to finish if you do not want to take this risk.	有会话正在运行。此操作会替换或删除插件文件。运行中的会话可能中途报错。不想冒险可取消，等会话结束再试。
+opRetry		Retry	重试
+opKind_install		Install	安装
+opKind_update		Update	更新
+opKind_uninstall		Uninstall	卸载
+opBlockedCard		Cannot install · details	无法安装 · 查看详情
+conflictDeclined		You kept the installed plugins; this one was not installed	已选择保留现有插件，未安装
+conflictReplacing		Replacing…	正在替换…
+conflictReplaceFailed		Replace did not finish. These plugins were uninstalled and not restored — reinstall them:	替换未完成。下列插件已卸载且未恢复，请重新安装：
+lightboxClose		Close preview	关闭预览
+lightboxPrev		Previous	上一张
+lightboxNext		Next	下一张
+envMissing		pnpm needs to be set up before installing plugins	安装插件前需要先配置 pnpm 环境
+envFix		Set up automatically	自动配置
+envFixing		Setting up…	正在配置…
+envFixFail		Automatic setup failed. Export the log and attach it to your issue.	自动配置失败。请导出日志并附在 issue 中。
+loading		Loading the catalog…	正在加载插件目录…
+backTop		Back to top	回到顶部
+confirm		Confirm	确认
+confirmInstall		Confirm install	确认安装
+cmdDetails		Install command	安装命令
+cmdCopy		Copy install command	复制安装命令
+cmdDesktopUnavailable		The desktop app installs plugins itself — use the Install button above; `dsh plugin` refuses this profile.	桌面端的插件由应用自己安装（用上面的「安装」按钮）；`dsh plugin` 不接受桌面端这个 profile。
+cmdCopied		Copied	已复制
+catsMore		More categories	更多分类
+catsLess		Fewer categories	收起
+filterCategory	0	Show only {0}	只看{0}
+filter		Filter	筛选
+filterSort		Sort field	排序字段
+filterDir		Order	排序方向
+filterTime		Released within	发布时间范围
+filterHost		Host version	宿主版本
+hostAll		Show all	显示全部
+hostCompatible	0	Compatible with current DSH {0}	兼容当前 DSH {0}
+hostDetecting		Detecting host version…	正在识别宿主版本…
+hostUnknown		Host version unknown	宿主版本未知
+hostFilterActive	0,1	Hid {1} plugins on this page that are incompatible with DSH {0}. Plugins with unknown requirements stay visible.	本页已隐藏 {1} 个与 DSH {0} 不兼容的插件。要求未知的插件仍会显示。
+hostFilterEmpty		All plugins on this page are incompatible with the current DSH.	本页插件均与当前 DSH 不兼容。
+hostFilterIncomplete	0,1,2	Hid {1} plugins on this page that are incompatible with DSH {0}. {2} could not be checked and are still shown.	本页已隐藏 {1} 个与 DSH {0} 不兼容的插件。另有 {2} 个暂时无法确认，仍会显示。
+hostRequirement	0	DSH {0}	DSH {0}
+hostRequirementLoading		Reading host requirement…	正在读取宿主要求…
+hostRequirementUndeclared		Host requirement undeclared	未声明宿主要求
+hostRequirementUnavailable		Host requirement unknown	宿主要求未知
+sortDownloads		Downloads (30d)	下载量（近 30 天）
+downloadsPeriod		30d	近30天
+downloadsMeaning	0	Last 30 days on npm: {0}	近 30 天 npm 下载：{0}
+downloadsMeaningCombined	0,1,2	Last 30 days downloads: {0} (npm {1} + npmmirror {2})	近 30 天下载：{0}（npm {1} + npmmirror {2}）
+githubReleaseDownloadsMeaning	0	GitHub Release asset downloads, all time: {0} (packages, checksums and companion files)	GitHub 发行附件累计下载：{0}（包括安装包、校验和配套文件）
+starsMeaning	0	GitHub stars: {0}	GitHub Star：{0}
+statisticCheckedAt	0	; checked {0}	；采集于 {0}
+downloadsWindow	0,1	 ({0} – {1})	（{0} 至 {1}）
+catalogNpmLatest		npm latest	npm 当前 latest
+catalogVersionDated	0	the installable version as of the catalog's last refresh ({0}); a release published since then appears after the next refresh	目录（{0} 更新）记录的安装版本；新发行需等待目录更新
+catalogVersionUndated		the installable version as of the catalog's last refresh — the catalog updates daily, so newer project releases may not appear yet	目录记录的安装版本；可能滞后于项目的新发行
+sortStars		Stars	Star 数
+sortAdded		Date added	收录时间
+recentlyAdded		Recently added	最近收录
+recentPrev		Previous	上一组
+recentNext		Next	下一组
+recentHide		Hide this block	隐藏这一块
+recentShow		Show recently added	显示最近收录
+sortDesc		Descending	降序
+sortAsc		Ascending	升序
+sortNewest		Newest	最新
+sortOldest		Oldest	最旧
+timeAll		Any time	全部时间
+timeDay		Last day	最近 1 天
+timeWeek		Last 7 days	最近 7 天
+timeMonth		Last 30 days	最近 30 天
+timeQuarter		Last 90 days	最近 90 天
+timeYear		Last year	最近 1 年
+published		Date added	收录时间
+prevPage		Previous	上一页
+nextPage		Next	下一页
+loadMore		Load more	加载更多
+pageInfo	0,1	Page {0} of {1}	第 {0} / {1} 页
+perPage		Per page	每页
+marketUpdate		Update the plugin market	更新插件市场
+updateAll		Update all	全部更新
+disabledUpdates	0	Also updatable but switched off: {0}	另有 {0} 个已停用的插件可更新
+disabledUpdatesHint		Switched-off plugins are not part of Update all. Update each from its own card.	已停用的插件不在「全部更新」里，请在它自己的卡片上更新。
+updateCheckFailed		Could not check for updates	暂时无法检查更新
+sponsorsLabel		Sponsor	赞助
+sponsorsPopTitle		Thanks to the sponsors of this market	感谢这些赞助商支持插件市场
+updateCheckRetry		Retry update check	重试检查更新
+heldReleaseNotice	0,1	Installed, but not the newest: this profile\'s minimumReleaseAge held {0} back, so {1} was installed.	已安装，但不是最新版：这个 profile 的 minimumReleaseAge 挡住了 {0}，安装的是 {1}。
+versionUnverifiedNote	0	Installed, but the version could not be confirmed: both registry lookups failed, so {0} is what pnpm chose. The plugin page shows the version actually on disk.	已安装，但版本没能确认：registry 两次都查不到，这次装的是 {0}。插件页会显示实际版本，可以在那里核对。
+versionUnverifiedNoteUnknown		Installed, but the version could not be confirmed: both registry lookups failed. The plugin page shows the version actually on disk.	已安装，但版本没能确认：registry 两次都查不到。插件页会显示实际版本，可以在那里核对。
+installedDependencyNote	0	{0} more packages are plugin dependencies or built-in host components without separate switches, so they are not listed above.	另有 {0} 个包没有单独的开关，属于插件依赖或宿主内置组件，未列在上方。
+heldReleaseAction	0	Install {0} anyway	仍安装 {0}
+ignoreUpdateNotice		Don't remind until restart	重启前不再提醒
+openInHostPage		View in Plugins	在插件页查看
+updateNoticeIgnored		No reminders until restart	重启前不再提醒
+updateExemptAdd		Never remind about updates	一直不提醒更新
+updateExemptRemove		Resume update reminders	恢复更新提醒
+updateExemptMark		Reminders off	提醒已关闭
+updateExemptRestore		Remind again	恢复提醒
+updateExemptHint		New versions stay listed. Only the reminder stops.	新版本仍会列出，只是不再提醒。
+updateExemptOn		Update reminders are off. New versions stay listed.	更新提醒已关闭。新版本仍会列出。
+updateExemptOff		Update reminders are back on.	已恢复更新提醒。
+updateExemptFailed		Couldn't save that. Try again.	无法保存，请重试。
+updateAvailableShort		New version	有新版本
+copyPath		Copy path	复制路径
+pathCopied		Copied	已复制
+tabThemes		Themes	主题
+tabBackup		Backup & Restore	备份与恢复
+backupLocal		Local file	本地文件
+localFolderTitle		Sync to a local folder	同步到本地目录
+localFolderHint		Reads and writes dsh-profile-backup.json inside a folder so Syncthing, Nutstore, or Qsync can sync it without storing cloud passwords.	直接读写目录里的 dsh-profile-backup.json，可配合 Syncthing、坚果云或 Qsync 自动同步，无需保存网盘密码。
+localFolderPlaceholder		Enter or choose a folder (e.g. ~/Sync/dsh)	填写或选择本地目录（如 ~/Sync/dsh）
+chooseFolder		Choose folder	选择目录
+localFolderSave		Save to folder	写入目录
+localFolderRestore		Restore from folder	从目录恢复
+localBackupSaved		Backup written to local folder.	已写入本地目录。
+localFolderFailed		Local folder backup did not finish; the folder may be inaccessible or the host did not respond. Check the path and try again.	本地目录备份未完成，可能是目录不可访问或宿主未响应。请确认路径有效后重试。
+localFolderLastSaved	0	Last saved: {0} (dsh-profile-backup.json)	上次写入：{0}（dsh-profile-backup.json）
+localFolderHasFile		dsh-profile-backup.json found in this folder.	目录里已有 dsh-profile-backup.json，可直接恢复。
+backupExportFailed		Backup export failed	导出备份失败
+backupDownload		Export backup	导出备份
+backupImport		Import and preview	导入并预览
+backupHint		Includes the plugin list and profile configuration, not the plugin files. Restore reinstalls them from the list.	仅包含插件清单和 profile 配置，不含插件文件；恢复时按清单重新安装。
+webdav		WebDAV	WebDAV
+webdavPreset		Provider preset	服务商预设
+webdavUrl		Backup file URL	备份文件 URL
+webdavUser		Username (optional)	用户名（可选）
+webdavPassword		Password (optional)	密码（可选）
+webdavRemember		Remember password (kept on this computer only)	记住密码（只保存在这台电脑上）
+webdavUpload		Upload backup	上传备份
+webdavRestore		Restore from WebDAV	从 WebDAV 恢复
+autoBackup		Back up daily (when the market opens)	每天自动备份（打开市场时）
+webdavNote		The WebDAV URL and username stay in this browser only. The password is not saved by default, so it has to be entered again after a reload or restart. Turn on "Remember password" to skip that.	WebDAV 地址与用户名只保存在当前浏览器。密码默认不保存，刷新或重启后要重新输入；想省去这一步，可勾选「记住密码」。
+webdavAutoBackupPaused		Daily backup is waiting for your password. Enter it and press Upload backup. Turn on "Remember password" so you will not be asked again.	需要重新输入密码，才能继续每天自动备份。填好后点「上传备份」即可；想以后不用再输，勾选「记住密码」。
+webdavPathHint		Give the whole file path, name included: the backup writes that file and restore reads it back. With automatic backup on it uploads at most once a day.	填完整的文件地址（含文件名）：备份写进这个文件，恢复也从它读。开启自动备份后每天最多上传一次。
+localOnly		The WebDAV URL and username stay in this browser only.	WebDAV 地址和用户名只保存在此浏览器。
+credsWarning		Note: backups include profile configuration and files that may hold secrets (config.toml, .env, …). Local exports are unmodified, so upload only to a WebDAV target you trust.	请注意：备份包含 profile 配置，以及可能含密钥的文件（config.toml、.env 等）。本地导出的文件会原样包含这些内容，上传 WebDAV 前请确认目标可信。
+gist		GitHub Gist	GitHub Gist
+gistToken		GitHub token (session memory only — re-enter after refresh; leave empty to use server-side DSH_GITHUB_TOKEN or a logged-in gh CLI)	GitHub token（仅本次会话内存，刷新后需重新输入；留空则使用服务端 DSH_GITHUB_TOKEN 或已登录的 gh CLI）
+gistId		Gist ID or URL	Gist ID 或链接
+gistVerify		Verify connection	验证连接
+gistExport		Export to Gist…	导出到 Gist…
+gistImport		Import from Gist	从 Gist 导入
+gistExportDone		Exported to Gist	已导出到 Gist
+gistVerifySource	0	Verified — token source: {0}	验证通过（Token 来源：{0}）
+gistSrcToken		manually entered	手动输入
+gistSrcEnv		DSH_GITHUB_TOKEN env var	环境变量 DSH_GITHUB_TOKEN
+gistSrcGh		gh CLI	gh CLI
+gistExportSelect		Select plugins to export	选择要导出的插件
+gistExportHint		All checked = full backup (config included); otherwise only the checked plugins are exported, plus “include config” if ticked.	全选 = 完整备份（含配置文件）；否则只导出勾选的插件，可另勾「包含配置文件」。
+gistSelectAll		Select all	全选
+gistSelectNone		Select none	全不选
+gistIncludeConfig		Include config files (may contain secrets)	包含配置文件（可能含密钥）
+gistConfigWarning		This backup includes configuration files that may contain secrets. Anyone with the link can view it.	备份包含可能含有密钥的配置文件。持有链接的人可以查看备份。
+bundleTag		Bundle	插件包（Bundle）
+gistNoPlugins		This profile has no plugins to export	当前 profile 没有可导出的插件
+gistSpecLocal		local	本地
+gistExportGo		Export	导出
+gistCreated		Exported:	已导出：
+gistErrTimeout		GitHub request timed out — check your network and retry	GitHub 请求超时，请检查网络后重试
+gistErrNetwork		Cannot reach GitHub — check your network or proxy	无法连接 GitHub，请检查网络或代理设置
+gistErrAuth		GitHub authentication failed: invalid/expired token, or gh CLI not logged in	GitHub 认证失败：Token 无效、已过期，或 gh CLI 未登录
+gistErrNotFound		Gist not found — check the ID or URL	未找到该 Gist，请检查 ID 或链接
+gistErrRateLimit		GitHub rate limit hit, or the token lacks the gist scope	GitHub 限流或 Token 权限不足
+gistErrInvalid		Gist content is invalid or uses an unsupported backup format	Gist 内容无效或备份格式不受支持
+gistModeUpdate		Update the Gist in the field	更新到输入框中的 Gist
+gistModeCreate		Create a secret Gist	新建 Secret Gist
+gistErrNoId		Update mode needs a Gist ID — fill it in, or switch to “Create”	更新模式需要 Gist ID：请填写，或切换为「新建」
+gistNote		Export to a Gist and import it on another computer with the same account to reuse your plugins. Anyone with the link can view the new Gist. The token lives in this session's memory only and is never written to browser storage; a logged-in gh CLI or DSH_GITHUB_TOKEN skips entering it. The limit is 1 MB per file.	Gist 用于跨机器同步：导出后，可在其他电脑用同一账号导入复用。持有链接的人可以查看新建的 Gist。Token 仅保存在本次会话内存中，绝不写入浏览器存储；已登录 gh CLI 或设置 DSH_GITHUB_TOKEN 则无需输入。单文件上限 1 MB。
+backupWorking		In progress…	处理中…
+backupDone		Backup uploaded	备份已上传
+restoreDone		Restore complete — restart DeepSeek Harness	恢复完成，请重启 DeepSeek Harness
+restorePartial		Restore completed, but these plugins failed to install:	恢复已完成，但下列插件安装失败：
+restoreUnportable		installs from a path on another computer that does not exist here — reinstall or point it to a local path	安装来源是另一台电脑上的本地路径，本机找不到。请重新安装该插件，或改为本机路径
+restoreSelfPinned		the market keeps its own version during a restore — swapping it mid-restore would replace the running market. Update it separately when you want the newer one	市场自身的版本不会随恢复改变（否则会在恢复途中替换掉正在运行的自己）。需要时请用「更新」单独升级
+restoreBootError		Still cannot boot after the restore:	恢复后仍无法启动：
+orphanBundle		⚠️ The next start will fail: the profile declares these plugins but they are not installed. Reinstall them, or remove them from dsh.profile.bundles in the profile package.json:	⚠️ 下次启动会失败：profile 声明了这些插件，但它们没有安装。请重新安装，或从 profile 的 package.json 的 dsh.profile.bundles 中删除：
+bundleRowsLostNote	0	⚠️ The update went through, but these plugins lost their dsh.profile.bundles row: {0}. They work for now and will not load after DSH restarts — add them back to dsh.profile.bundles, or uninstall and reinstall them, to recover	⚠️ 更新成功了，但这些插件从 dsh.profile.bundles 里掉了：{0}。它们现在还能用，重启 DSH 后不再加载——把它们加回 dsh.profile.bundles，或卸载后重新安装，即可恢复
+installBundleRowsLostNote	0	⚠️ The install went through, but these plugins lost their dsh.profile.bundles row: {0}. They work for now and will not load after DSH restarts — add them back to dsh.profile.bundles, or uninstall and reinstall them, to recover	⚠️ 安装完成了，但这些插件从 dsh.profile.bundles 里掉了：{0}。它们现在还能用，重启 DSH 后不再加载——把它们加回 dsh.profile.bundles，或卸载后重新安装，即可恢复
+uninstallBundleRowsLostNote	0	⚠️ The uninstall went through, but these plugins lost their dsh.profile.bundles row: {0}. They work for now and will not load after DSH restarts — add them back to dsh.profile.bundles, or uninstall and reinstall them, to recover	⚠️ 卸载完成了，但这些插件从 dsh.profile.bundles 里掉了：{0}。它们现在还能用，重启 DSH 后不再加载——把它们加回 dsh.profile.bundles，或卸载后重新安装，即可恢复
+restoreConfirm		Restore will overwrite this profile configuration and reinstall plugins. Continue?	恢复将覆盖当前 profile 配置并重新安装插件，确定继续吗？
+restorePreviewDone		Backup imported. Review Installed, then start restore.	备份已导入，请在「已安装」中确认后开始恢复
+restoreMissing	0	{0} plugins from this backup are not installed	备份中有 {0} 个插件尚未安装
+restoreStart		Start restore	开始恢复
+notInstalled		Not installed	未安装
+themeApply		Use	使用
+themeActive		Active	使用中
+themeDeactivate		Deactivate	停用
+themeEmpty		No themes in the catalog yet	目录中暂无主题
+themePreview		Preview	预览
+themePreviewLoading		Finding preview…	正在查找预览…
+themePreviewMissing		Preview unavailable	暂无预览
+themePreviewCount	0	{0} previews	{0} 张预览
+themeResultCount	0	{0} themes	{0} 款主题
+themeFullscreen		Browse full screen	全屏浏览
+themeExitFullscreen		Exit full screen	退出全屏
+progressHint		First installs download the plugin and its dependencies — large plugins can take 1-3 minutes	首次安装需下载插件的依赖包，大型插件可能需 1-3 分钟
+progressSlow		Taking longer than usual. A dependency that downloads or compiles can need a few minutes. Cancel and retry on another network if you cannot wait	比平常久。有依赖在下载或编译时，要等几分钟；等不及可以取消，换个网络再试
+toastReady		installed and live	已安装并已生效
+toastTheme		is now active. Switch any time in Settings → Plugin Market → Themes	已启用。可在「设置 → 插件市场 → 主题」中随时切换
+toastToggledOn		is now on	已启用
+toastToggledOff		is now off; it stopped working immediately	已停用，功能立即失效
+gotIt		Dismiss	关闭
+detailClose		Close	关闭
+headMore		More options	更多选项
+stateLive		Active	已生效
+stateRestart		Installed — restart to apply	已安装，重启后生效
+stateIncompatible		Installed — incompatible with this dsh	已安装，与当前 dsh 不兼容
+stateInert		Installed, not active	已安装，未生效
+stateLibrary		Library	依赖库
+libraryUseHint		Shared code for other plugins. No need to enable it.	供其他插件使用，无需启用。
+stateDependencyLibrary	0	Library for {0}	{0} 的依赖库
+stateLoadedByProfile		Loaded by your setup	由你的配置加载
+stateBroken		Installed, verification failed	已安装，校验未通过
+stateFailed		Did not load at start	启动时没能加载
+stateDisabled		Disabled	已停用
+phaseResolving		Preparing dependencies	准备依赖
+phaseDownloading		Downloading	下载中
+phaseLinking		Linking	链接依赖
+phaseBuilding		Running build scripts	运行构建脚本
+cancelling		Cancelling…	正在取消…
+packagesDone	0	{0} packages processed	已处理 {0} 个包
+updatedLive		✓ Updated — live	✓ 已更新，已生效
+updatedLibrary		✓ Updated	✓ 已更新
+partialNote		Cancelled — some changes were applied	已取消，部分更改已应用
+reconciledNote		Removed, but pnpm reported an error while finishing up (usually a locked file). Your settings are already in sync — no retry needed.	已卸载，但 pnpm 在收尾阶段报错（通常是文件被占用）；配置已同步，无需重试
+actWhy		Why is it not active?	为什么未生效？
+tabList		List	列表
+tabGroups		Groups	分组
+installedSort		Sort	排序
+installedSortLabel		Installed order	已安装列表排序
+installedSortDefault		Default (running first)	默认（运行中优先）
+installedSortName		Name	名称
+installedSortNewest		Install time: newest	安装时间：新→旧
+installedSortOldest		Install time: oldest	安装时间：旧→新
+installedAtLabel		Installed	安装于
+updatedAtLabel		Last updated	最近更新
+installedAtUnknown		The market did not record an install time (installed another way)	市场没有记录安装时间（不是通过市场安装的）
+repoLink		View the repository on GitHub	在 GitHub 上查看仓库
+viewSourceRepo		View the repository↗	查看仓库↗
+disabledState		Disabled	已停用
+noteAdd		Add note	添加备注
+noteEdit		Edit note	编辑备注
+noteTheirs		Original	原文
+noteMine		My note	我的备注
+noteSave		Save	保存
+notePlaceholder		Describe it in your own words. This replaces the author description.	用你自己的话描述这个插件，将代替作者简介显示
+noteSeeTheirs		Show the author description	查看作者简介
+noteSeeMine		Back to my note	返回我的备注
+switchOnLabel		Enabled	启用中
+enable		Enable	启用
+disable		Disable	停用
+toggleFail		Toggle failed	切换失败
+deprecatedBadge		Deprecated	已废弃
+deprecatedWarn		This plugin is marked as deprecated by the catalog; new users are advised against installing it.	该插件已被目录标记为废弃，不建议新用户安装。
+configNamespaceNotice	0,1,2	{0}\'s settings panel cannot read its config: it asks for "{1}", and no entry id in this environment has that name. Its own entry is "{2}", which is what the plugin\'s client should ask for — the mistake is in the plugin, and the market cannot change it.	{0} 的设置面板读不到配置：它按「{1}」读取，而这个环境里没有这个名字的条目 id。它自己的条目是「{2}」，插件客户端应该改成读那个——这是插件自身的问题，市场无法代改。
+brokenPluginTitle	0	{0} was removed after a failed update	{0} 更新失败后被移除了
+brokenPluginBody		The running DSH blocked the update, and the version it was replacing was already damaged. The market removed it from the profile so the next start does not fail. Its directory is untouched — quit DSH and install it again.	DSH 正在运行时无法更新，而更新前的版本也已经损坏。为避免下次启动卡住，市场把它从 profile 里移除。插件目录还在原处，退出 DSH 后重新安装即可。
+brokenPluginTitleCancelled	0	{0} was removed after an update was cancelled	{0} 取消更新后被移除了
+brokenPluginBodyCancelled		The update was cancelled after the old version had been partly cleared. The market removed it from the profile so the next start does not fail. Its directory is untouched — install it again; if that fails, quit DSH first.	取消时，旧版本已被清掉一部分。为避免下次启动卡住，市场把它从 profile 里移除。插件目录还在原处，重新安装即可；若再次失败，先退出 DSH 再装。
+brokenPluginRemovedTitle	0	{0}'s declaration was removed	{0} 的声明已被移除
+brokenPluginRemovedBody		The market could not find loadable plugin files. It removed both declarations so DSH skips those entries at startup. Any leftover plugin folder and patch rows were kept. You can reinstall from the market. If DSH fails to start after a restart, check cordis.patch.yml and remove any leftover rows for this plugin.	找不到可加载的插件文件。市场已移除两处安装声明。启动时会跳过这两处记录。残留的插件目录和补丁行已保留。可从市场重装。若重启后无法启动，请检查 cordis.patch.yml，清理该插件的残留行。
+brokenPluginAction		Find this plugin	查找这个插件
+brokenPluginDismiss		Stop showing this	不再显示这条
+viewReplacement		View replacement	查看替代品
+installReplacement		Install replacement	安装替代品
+replacementHint		Catalog suggests	目录建议改用
+groupNew		New group	新建分组
+groupOrganize		Group by category	按类别整理
+groupOrganizing		Organizing…	正在整理…
+groupOrganizeHint		Group ungrouped plugins by catalog category. Groups with the same name are merged.	把未分组插件按目录分类归组，同名分组会并入
+groupOrganizeEmpty		Nothing to organize	没有可整理的插件
+groupNamePh		Group name	分组名称
+groupRename		Rename	重命名
+groupDelete		Delete group	删除分组
+groupConfirmDelete		Delete group?	删除分组？
+groupExpand	0	Expand {0}	展开 {0}
+groupFold	0	Collapse {0}	收起 {0}
+groupCollapseAll		Collapse all	全部收起
+groupExpandAll		Expand all	全部展开
+groupThemeTaken		Already has a theme	已有主题
+groupSearchEmpty		No matching plugins	没有匹配的插件
+groupStateInert		Not active	未生效
+groupStateRestart		Restart to apply	重启后生效
+groupStateBroken		Verification failed	校验未通过
+ungrouped		Ungrouped	未分组
+groupAssign		Assign to	分配到
+groupRemove		Remove	移出
+groupEmpty		No members yet	该组暂无成员
+groupMixed		Partially enabled	部分启用
+noGroups		No groups yet. Create one to begin.	尚无分组，请先新建
+groupCreate		Create	创建
+groupAdd		Add members	添加成员
+groupAddEmpty		No ungrouped plugin available to add	没有未分组的插件可加入
+groupAddPick		Add	加入
+groupAddSearchPh		Search plugins…	搜索插件…
+groupAddTitle	0	Add to “{0}”	添加到「{0}」
+groupAddSelected	0	{0} selected	已选择 {0} 项
+groupAddConfirm	0	Add {0}	添加 {0} 项
+groupAddHint		Adding to a group does not enable plugins	加入分组不会自动启用插件
+groupPickTheme		Choose theme	选择主题
+groupChangeTheme		Change theme	更换主题
+groupThemeTitle	0	Choose a theme for “{0}”	为「{0}」选择主题
+groupThemeUse		Use	使用
+groupThemeEmpty		No ungrouped theme	没有未分组的主题
+groupThemeHint		A group holds one theme. Choosing one does not enable it. Replacing moves the previous theme out of the group.	一组只有一个主题。选择不会启用它，更换会把原来的主题移出该组。
+groupThemeCurrent		Current	当前
+groupThemeRemove		Remove theme	移出主题
+groupThemeBadge		Theme	主题
+groupOrgHint		Groups are for organization only and do not change enable state	分组仅用于整理，不会改变插件启用状态
+groupMembersMeta	0,1	{0} · {1} enabled	{0} 个 · {1} 个已启用
+groupMore		More	更多
+groupRenameSave		Save	保存
+groupRenameTitle		Rename group	重命名分组
+groupRenameHint		Only the group name changes — members and enable state stay the same	只改分组名称，组内插件与启用状态不受影响
+tabDiagnostics		Diagnostics	诊断
+checkIssues		Issues found	发现问题
+checkErrors		Errors	错误
+checkWarnings		Warnings	警告
+checkLoading		Analyzing the profile…	正在分析 profile…
+checkLoadFail		Failed to load diagnostics: 	诊断加载失败：
+checkProfile		profile	profile
+checkErrorsEmpty		No errors	没有错误
+checkWarningsEmpty		No warnings	没有警告
+checkBundles		Plugin load order (bundles)	插件加载顺序（bundle）
+checkBundlesEmpty		No plugin packages configured	未配置任何插件包
+checkOfficial		official	官方
+checkCommunity		community	社区
+checkSource		source	来源
+checkEntries		entries (loader ids)	加载条目（loader id）
+checkPatch		patch file	patch 文件
+checkDir		directory	目录
+checkDuplicates		Duplicate plugin entries	重复的插件条目
+checkDuplicatesEmpty		No duplicate plugin entries	没有重复的插件条目
+checkHoisted		top level	顶层
+checkPeerMismatches		Dependency version mismatches	依赖版本不匹配
+checkPeerEmpty		No dependency version mismatches	没有依赖版本不匹配
+checkPeerInfo	0	{0} more unconfirmed entries	另有 {0} 条待确认信息
+checkPeerOverview	0,1	{0} mismatch(es) · {1} informational	{0} 不匹配 · {1} 条信息
+checkRange		required version	要求版本
+checkResolved		resolved version	实际版本
+checkSatisfied		satisfied	满足
+checkUnsatisfied		not satisfied	不满足
+checkUnknown		unknown	未知
+checkPeerRisk		Dependency risks	依赖风险
+checkPeerRiskEmpty		No dependency risks	没有依赖风险
+checkPeerWarning		Dependency warnings	依赖警告
+checkPeerWarningEmpty		No dependency warnings	没有依赖警告
+checkPeerInfoTier		Dependency info	依赖信息
+checkPeerInfoTierEmpty		No dependency info	没有依赖信息
+checkPeerSatisfied		Satisfied dependencies	已满足的依赖
+checkPeerSatisfiedEmpty		No satisfied dependency entries	没有已满足的依赖条目
+peerRiskBelowMin		below declared minimum	低于声明下限
+peerRiskAboveMax		above explicit maximum	高于显式上限
+peerWarnOptional		optional peer	可选依赖
+peerWarnAboveMax		above declared upper bound	超出声明上限
+peerInfoUnverified		unverified	未确认
+checkMultiVersion		Multi-version core packages	核心包多版本
+checkMultiEmpty		No multi-version core packages	没有多版本核心包
+checkOverrides		Overrides	覆盖关系
+checkOverridesEmpty		No overrides	没有覆盖关系
+checkOverridden		overrides	覆盖了
+checkResiduals		Leftover directories	残留目录
+checkResidualsEmpty		No leftover directories.	没有发现残留目录。
+checkResidualsHint		No plugin uses these directories and they do not stop DSH from starting: an interrupted update left them behind. Quit DSH, then delete them or reinstall the affected plugin.	这些目录不被任何插件使用，也不影响启动，是更新中断后留下的。退出 DSH 后可以删除，或重新安装对应的插件。
+checkResidualTmp		pnpm temp directory	pnpm 临时目录
+checkResidualIncomplete		incomplete package (no package.json)	残缺的包目录（缺少 package.json）
+checkResidualEmpty		empty directory	空目录
+checkConfigNamespaces		Plugins whose settings read the wrong name	设置面板读不到配置的插件
+checkConfigNamespacesEmpty		No plugin does this.	没有发现这类插件。
+checkConfigNamespacesHint		A plugin panel reads its own config by ENTRY ID. A wrong name there reports nothing: the panel is blank and cannot save, and the plugin falls back to whatever default it hardcoded (a canvas panel shows a white screen). The name is wrong inside the plugin\'s own client bundle — the market cannot fix it, its author has to change one line.	插件面板按「条目 id」读自己的配置，写错名字不会报错，只会静默读不到值：面板空白、存不进去，插件会退回它写死的默认值（画布类插件因此白屏）。这是插件客户端里的名字写错了，市场改不了它，需要插件作者改一行代码。
+checkConfigNamespaceRow	0	it reads its config from "{0}", which is not an entry id	它按「{0}」读配置，但这不是任何条目 id
+checkConfigNamespaceOwn		its own entry id	它自己的条目 id
+checkConfigNamespaceNone		it declares no entry id of its own	它自己没有声明任何条目 id
+checkOrphans		Invalid config entries	无效的配置条目
+checkOrphansEmpty		No invalid config entries	没有无效配置条目
+orphanInsertNotArray		malformed	格式错误
+orphanInsertTargetMissing		target not found	目标不存在
+orphanInsertTargetNotGroup		target is not a group	目标不是分组
+orphanIdRequired		missing id	缺少标识
+orphanPatchTargetMissing		target not found	目标不存在
+orphanNameMismatch		name mismatch	名称不匹配
+orphanReasonOther		other	其他
+diagExplain		Glossary	术语说明
+diagExplainText		This page checks for plugin conflicts, mismatched dependencies and wrong load order. Terms used:	本页检查插件冲突、依赖版本不匹配与加载顺序问题。常用术语：
+diagTermBundle		bundle = one plugin package, applied in order	bundle = 一个插件包，会按顺序叠加加载
+diagTermEntry		entry = one item a plugin registers in the running composition	加载条目 = 插件在运行组合里注册的每一项
+diagTermPeer		peer dependency = another package a plugin requires from the host	对等依赖 = 插件要求宿主环境提供的另一个包
+diagTermShadow		shadowing = a plugin\u2019s old copy covers the host\u2019s newer one	遮蔽 = 插件自带的旧版包盖住了宿主的新版
+diagTermOrphan		invalid entry = config references something that does not exist	无效条目 = 配置里引用了不存在的东西
+diagTermOrder		load order = the order plugins activate; the later one may override the earlier	加载顺序 = 插件被激活的先后，后加载者可能覆盖先加载者
+orderSection		Ordering	排序
+orderUp		↑	↑
+orderDown		↓	↓
+orderApply		Apply order	应用顺序
+orderDrag		Drag to reorder	拖拽排序
+orderDragHint		Drag ⠿ to reorder. Changes are saved when you apply the order.	拖动 ⠿ 调整顺序，选择「应用顺序」后才会保存
+orderConflicts		before/after conflicts in the current order	当前顺序的 before/after 冲突
+orderApplied		✓ Applied — restart to apply	✓ 已应用，重启后生效
+orderSuggestApply		Apply suggested order	采用建议顺序
+orderSuggestHint		Suggested order (auto-sorted by before/after rules):	建议顺序（按 before/after 规则自动排序）：
+orderAutoSort		Auto-sort	自动排序
+orderAlreadyOptimal		Current order already satisfies every rule and plugin dependency — nothing to reorder	当前顺序已满足全部规则与插件依赖，无需调整
+orderTrialFail	0	Order check failed: {0}	顺序检查未通过：{0}
+orderDiffHint	0,1,2	This order would change the composition: {0} override(s), {1} orphan(s), {2} duplicate(s)	该顺序会改变组合：{0} 处覆盖、{1} 个无效条目、{2} 个重复条目
+duplicateNames		Same-name plugins (informational only, not a conflict)	同名插件（仅供参考，不算冲突）
+orderReset		Reset draft	重置草稿
+checkRefresh		Re-check	重新检查
+aiFix		AI fix	AI 修复
+aiFixHint		Hand the diagnostics to a new Agent session (copied to the clipboard; you decide whether to send)	将诊断问题交由新对话中的 Agent 修复（内容已复制到剪贴板，由你决定是否发送）
+aiFixIntro	0	Please help me fix the plugin issues of DeepSeek Harness (profile: {0}). Diagnostics found:	请帮我修复 DeepSeek Harness 的插件问题（profile：{0}）。诊断发现如下：
+aiFixDetect		Step 1 — identify yourself first. Before touching anything, determine whether the process you are running in IS the DeepSeek Harness process this profile belongs to (i.e. this diagnosed composition is the one you are running in right now). Check whether the cwd / $DSH_HOME / command line points at this profile, or whether you are running inside a deepseek-harness process. If you cannot tell, assume the answer is "yes" (the safe choice).	【第一步·先判断身份】开始前先判断：当前 Agent 所运行的进程，是否就是这个 profile 对应的 DeepSeek Harness 本机进程（即：诊断出的这套组合，就是你现在运行中的组合）？判断依据：当前工作目录 / $DSH_HOME / 进程命令行是否指向该 profile，或你是否运行在 deepseek-harness 进程内。若无法确定，一律按【是你】处理（更安全）。
+aiFixIfSelf		If YES — you are this harness: never change the live composition, the harness or core packages in place (don\'t edit cordis.patch.yml, don\'t reorder/enable/disable bundles, don\'t install/remove/upgrade a plugin, don\'t reinstall deps, don\'t upgrade/restart dsh). Three steps: 1) read-only analysis only, change nothing; 2) produce apply.sh/.bat (this fix\'s changes) and rollback.sh/.bat (fully reverts it); both are safe to re-run — apply snapshots only when none exists yet and never overwrites an existing snapshot (an existing one means apply already ran, so roll back or confirm before re-running), while rollback restores from that snapshot, so a half-run apply can still be rolled back and repeated rollback is safe; 3) have me run apply in an external terminal and paste the output back to you. State the reason and wait for my confirmation at each step — never run these yourself.	【是 → 你就是这个 harness】严禁原地改动组合、harness 或核心包：不修改 cordis.patch.yml、不调整 bundle 顺序或启停、不安装/卸载/升级插件、不重新安装依赖、不升级或重启 dsh。三步：① 先只读分析，不改任何东西；② 给出 apply.sh/.bat（本次修复的改动）与 rollback.sh/.bat（完整撤销 apply）；两者都可重复执行——apply 只在没有快照时创建快照（不覆盖；已有快照说明 apply 跑过，先回滚或确认再重跑），rollback 从快照恢复，因此 apply 跑到一半失败也能回滚、重复回滚也安全；③ 由我在外部终端执行 apply，并将 stdout/stderr 回贴给你判断。每步先说明理由、等我确认；绝不自行执行。
+aiFixScope		If NO — you are a process outside the target harness: you may then consider reordering dsh.profile.bundles, disabling / enabling plugins, or adjusting cordis.patch.yml. Note: official bundles are fixed; state your plan before changing anything.	【否 → 保守执行】你要是判定自己并非运行在目标 harness 内（独立进程），才可考虑：修改 dsh.profile.bundles 顺序、停用/启用插件、调整 cordis.patch.yml。注意：官方 bundle 不可移动；动手前先说明计划。
+aiFixConservative		Be conservative: only fix the clear errors listed above (boot failures / duplicate entries / risk-level dependency mismatches). Treat warnings and informational entries (e.g. optional or unconfirmed peer ranges) only when they relate to a clear error. Do not perform unnecessary upgrades or reordering; explain each change and wait for confirmation.	请保持保守：只修复上面列出的明确错误（启动失败/重复条目/风险级依赖不匹配）。警告和信息级问题（如可选依赖、未确认的依赖范围）仅在它们与明确错误相关时处理。不要做不必要的升级或重新排序；每项改动前说明理由并等待确认。
+aiFixCopied		Fix prompt copied — paste it into a new conversation and send when ready	已复制修复说明，请粘贴到新对话中发送
+aiFixFail		Clipboard unavailable — copy the diagnostics below manually	无法访问剪贴板，请手动复制下面的诊断内容
+catConflict		Conflicts	冲突
+catDeps		Dependencies	依赖
+catRisk		Risk	风险
+catWarn		Warning	警告
+catInfo		Info	信息
+catOrder		Order	顺序
+checkOrderTip		community bundle load order conflicts with declared before/after rules	社区 bundle 加载顺序与插件声明的 before/after 规则冲突
+diagOkAll		No conflict, dependency or ordering issues found	未发现冲突、依赖或加载顺序问题
+presetSection		Plugin presets	插件组合
+presetHint		Save the current plugin order and disabled plugins as a preset and switch anytime; applying runs a trial start and creates a snapshot first.	把当前的插件顺序和已停用的插件保存为组合，随时切换；应用前会先试启动一次并自动创建快照。
+presetName		Preset name	组合名称
+presetSave		Save current state	保存当前状态
+presetSaving		Saving…	保存中…
+presetSaved		Preset saved	组合已保存
+presetApply		Apply	应用
+presetApplied		Applied — restart to take effect	已应用，重启后生效
+presetDelete		Delete	删除
+presetDeleted		Preset deleted	组合已删除
+presetEmpty		No presets saved yet	还没有保存过组合
+presetNameEmpty		Enter a preset name	请输入组合名称
+presetFail		Preset operation failed: 	组合操作失败：
+presetListFail		Failed to load presets: 	组合列表加载失败：
+presetBundleCount	0	{0} plugins	{0} 个插件
+presetPreview		Preview	预览
+presetPreviewTitle		Applying this preset will:	应用此组合将：
+presetReorder	0	reorder {0} plugins	重排 {0} 个插件的位置
+presetEnable	0	enable {0} plugins	启用 {0} 个插件
+presetDisable	0	disable {0} plugins	停用 {0} 个插件
+presetNoop		no changes	无变更
+presetPreviewFail		Preview failed: 	预览失败：
+snapSection		Snapshots & Rollback	快照与回滚
+snapHint		Snapshots are taken automatically before applying changes; you can also create one manually and roll back anytime.	应用变更前会自动创建快照；也可手动创建，随时回滚到任意状态。
+snapCreate		Create snapshot	创建快照
+snapCreating		Creating…	创建中…
+snapCreated		Snapshot created	快照已创建
+snapEmpty		No snapshots yet	还没有快照
+snapListFail		Failed to load snapshots: 	快照列表加载失败：
+snapCreateFail		Failed to create snapshot: 	创建快照失败：
+snapRestore		Restore	回滚
+snapRestoring		Restoring…	回滚中…
+snapRestored		Restored — restart to apply	已回滚，重启后生效
+snapRestoreFail		Failed to restore: 	回滚失败：
+snapRestoreConfirm		Confirm restore	确认回滚
+snapRestoreConfirmText		Restoring overwrites the current plugins and configuration from the snapshot; this cannot be undone (create a new snapshot first if unsure).	回滚会用快照覆盖当前的插件与配置，且不可撤销（可先创建新快照再回滚）。
+snapFiles		files	包含文件
+snapDelete		Delete	删除
+snapDeleting		Deleting…	删除中…
+snapDeleted		Snapshot deleted	快照已删除
+snapDeleteFail		Failed to delete snapshot: 	删除快照失败：
+snapDeleteConfirm		Confirm delete	确认删除
+snapDeleteConfirmText		This snapshot cannot be recovered after deletion.	删除后该快照将无法恢复。
+marketNoToggle		The market itself cannot be disabled	市场自身不能停用
+hostDependencyWarning		A plugin lists packages that DSH already provides, so two copies may clash (declaration only — not confirmed):	插件把 DSH 自带的公共包列进了依赖，可能和 DSH 自己的版本互相干扰（仅依据声明，未确认）：
+hostDependencyMore	0	{0} more omitted	另有 {0} 项已省略
+recoveryTitle		Boot failed — adjust plugins	启动失败——调整插件
+recoveryLead		This restart never came up, and dsh has exited. Tick the plugins to enable at the next start; the ones this boot blamed are marked in red and left unticked.	本次重启没有成功，dsh 已经退出。勾选你希望下次启动时启用的插件；本次启动报错的插件已标红并取消勾选。
+recoveryOption		Adjust plugins	调整插件
+recoveryBanner		Boot failed: 	启动失败：
+recoveryOpening		Reading the failure details…	正在读取失败详情…
+recoveryNoSummary		The log does not say why	日志里没有说明具体原因
+recoveryRawLog		The raw dsh output (tail)	dsh 的原始输出（结尾部分）
+recoveryBlamedHint		The plugins marked in red failed during this boot; unticking them disables them on the next start.	下面标红的插件在本次启动时报了错，取消勾选后下次启动不再启用它们。
+recoveryNoBlameHint		The log named no plugin in particular; below is what can be adjusted, as it stands now.	日志没有指出具体插件，下面按启用状态列出可调整的插件。
+recoveryCarrier		disables others	停用其他
+recoveryNotToggleable		cannot be switched here	本页无法开关
+recoveryUnmatched		Named by DSH but not switchable here: 	DSH 指出但本页无法开关的插件：
+recoveryLogPath		Full log: 	完整日志：
+recoveryApply		Save and restart	保存并重启
+recoveryApplying		Saving and restarting…	正在保存并重启…
+recoveryStandalone		Open the standalone recovery page	打开独立恢复页
+recoveryRestarting		Restarting: this page reloads once dsh is up; if it fails again you come back here with the new error.	正在重启：dsh 启动后本页会刷新；若又失败，会带着新的报错回到这里。
+recoveryApplyFailed		Could not save: 	保存失败：
+recoveryWriteFailed		The last choice was not saved in full, so nothing was restarted: 	上次的选择没有全部保存，因此没有重启：
+recoveryTimeout		Timed out waiting for DeepSeek Harness to start. "Adjust plugins" can tell you whether one of them is what stops it.	等待 DeepSeek Harness 启动超时。可点「调整插件」，检查是否某个插件导致无法启动。
+hostRecoveryTitle		Your configuration was replaced	配置被换成了空壳
+hostRecoveryBody	0	After the last failed start, DSH\'s recovery replaced your configuration with a default one. The previous {0} settings are still in the backup.	上次启动失败后，DSH 的恢复流程把配置换成了默认的。原来的 {0} 条还在备份里。
+hostRecoverySource	0,1	Backup: {0}, {1}	备份：{0}，{1}
+hostRecoveryRestore		Restore configuration	恢复配置
+hostRecoveryRestored	0	Restored {0} settings. Refresh the page to see them.	已恢复 {0} 条设置。刷新页面就能看到。
+hostRecoveryFail		Restore failed: 	恢复失败：
+hostRecoveryNote		A snapshot is taken first, so you can roll this back.	恢复前会自动存快照，随时能退回。
