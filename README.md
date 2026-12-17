@@ -262,3 +262,31 @@ would be the difference between "failed silently" and "flagged":
    `0.3.0-rc.3`. Reading the manifest before the tag fixes it; no non-semver handling needed. Measured, not
    inferred: npm's own rules make this class impossible on the registry (2,535 packages scanned, every
    `dist-tags.latest` a valid semver), so it only ever comes from a release tag or a hand-maintained list.
+
+## What happens when 0.3.0 ships without `-rc`
+
+The range that looks safest today is the one that breaks tomorrow. Same published index, two targets:
+
+| target | refused | of 3,956 declared ranges |
+|---|---|---|
+| `0.3.0-rc.3` (current) | 837 | 21.2% |
+| `0.3.0` (first stable) | **1,459** | **36.9%** |
+
+**622 entries that install today will stop installing the moment `0.3.0` loses its `-rc`.** The reason is a trap
+that reads like caution:
+
+```jsonc
+"engines": { "dsh": ">=0.2.1-rc.2 <0.3.0" }     // 1,157 entries use an upper bound like this
+```
+
+`<0.3.0` accepts every `0.3.0-rc.*`, because a pre-release sorts below its release — so `0.3.0-rc.1`, `rc.2` and
+`rc.3` all keep those packages installable, and nothing appears wrong. `0.3.0` itself is not `< 0.3.0`, so the whole
+group falls out at once on the first stable release. Measured on the real runtime, not inferred:
+
+| `engines.dsh` | on `0.3.0-rc.3` | on `0.3.0` |
+|---|---|---|
+| `0.3.0-rc.1 \|\| 0.3.0-rc.2` (`dsh-remote`) | refused | refused |
+| `>=0.2.2-rc.5 <0.3.0 \|\| 0.3.0-rc.1 \|\| 0.3.0-rc.2` (`@beacon-ai-labs/dsh-explore`) | **installs** | refused |
+| `>=0.2.2-rc.1 \|\| >=0.3.0-0 <0.4.0-0` (this repo's packages) | installs | installs |
+
+The last row is the only shape that survives both, and it is what the 622 need before the stable tag lands.
