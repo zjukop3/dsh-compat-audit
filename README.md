@@ -371,3 +371,16 @@ So the advice to the 837 is a ranking, not one line:
 | avoid | `… <0.3.0` | nothing — drops at `0.3.0` |
 | avoid | `… <0.3.0-0` | nothing — drops at `0.3.0-rc.1` |
 | avoid | `0.3.0-rc.1 \|\| 0.3.0-rc.2` | nothing — drops at the next `rc` |
+
+## Where this has been raised
+
+| where | what | state |
+|---|---|---|
+| [deepseek-ai/deepseek-harness#15901](https://github.com/deepseek-ai/deepseek-harness/discussions/15901) (Ideas) | the 837 → 1,459 numbers, the `<0.3.0` cliff, and a request that `engines.dsh` pre-release semantics be documented for plugin authors | open |
+| [awesome-dsh-plugin#23851](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/23851) | `scripts/check-engines.mjs` + tests, so the catalog can evaluate the field it already records | CI green, awaiting review |
+| [dshplugin/dsh-plugin-hub#1166](https://github.com/dshplugin/dsh-plugin-hub/issues/1166) | `dsh-compat.ts` compares only the floor: 4 of 5 real ranges judged "sufficient" while the runtime refuses them | open |
+| [dshplugin/dsh-plugin-hub#1164](https://github.com/dshplugin/dsh-plugin-hub/issues/1164) | a plugin reported as unfindable: not a version-parsing bug, it was simply not in the catalog (entry PR #23879) | corrected |
+
+The official repository does not accept external pull requests, but `CONTRIBUTING.md` names GitHub Discussions as the
+channel the team reads when allocating attention — so that is where the request for documentation went, phrased as a
+request for a paragraph, not for a code change.
