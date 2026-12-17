@@ -1,0 +1,134 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Which version of a DSH plugin can I install?</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font: 16px/1.6 system-ui, sans-serif; max-width: 46rem; margin: 3rem auto; padding: 0 1.5rem; }
+  h1 { font-size: 1.4rem; margin-bottom: .3rem; }
+  .sub { color: #666; margin-top: 0; font-size: .95rem; }
+  label { display: block; margin: 1.4rem 0 .35rem; font-size: .85rem; color: #555; text-transform: uppercase; letter-spacing: .04em; }
+  input, select { font: inherit; padding: .5rem .6rem; width: 100%; box-sizing: border-box; border: 1px solid #ccc; border-radius: 6px; background: canvas; color: inherit; }
+  input:focus, select:focus { outline: 2px solid #0b5cd5; outline-offset: 1px; }
+  .answer { margin-top: 1.4rem; padding: 1rem 1.1rem; border-radius: 8px; background: #f4f6f9; border: 1px solid #e2e6ec; }
+  .ok { font-size: 1.15rem; font-weight: 600; }
+  .bad { color: #b3261e; font-weight: 600; }
+  code { background: #eef0f3; padding: .1rem .35rem; border-radius: 4px; font-size: .92em; }
+  .answer code { background: #fff; }
+  table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; margin-top: .6rem; }
+  th, td { text-align: left; padding: .3rem .5rem; border-bottom: 1px solid #e5e5e5; font-size: .92rem; }
+  td.n { text-align: right; }
+  .hint { color: #666; font-size: .88rem; margin-top: .6rem; }
+  ul#matches { list-style: none; padding: 0; margin: .5rem 0 0; }
+  ul#matches li { padding: .3rem 0; border-bottom: 1px solid #eee; cursor: pointer; }
+  ul#matches li:hover { background: #f2f5fa; }
+  ul#matches li code { font-weight: 600; }
+</style>
+<h1>Which version of a DSH plugin can I install?</h1>
+<p class="sub">dsh refuses an install outright when a release's <code>engines.dsh</code> does not cover your version.
+This says which release to use instead — including when the newest one is the one that fails.
+<span id="meta"></span></p>
+
+<label for="host">Your dsh version</label>
+<select id="host"><option>loading…</option></select>
+
+<label for="q">Plugin (npm package name)</label>
+<input id="q" placeholder="dsh-remote" autocomplete="off" spellcheck="false">
+<ul id="matches"></ul>
+
+<div id="answer" class="answer" hidden></div>
+
+<p class="hint" id="coverage"></p>
+
+<script type="module">
+const hostSelect = document.getElementById('host')
+const queryInput = document.getElementById('q')
+const matchesList = document.getElementById('matches')
+const answerBox = document.getElementById('answer')
+const coverage = document.getElementById('coverage')
+
+const index = await (await fetch('compat/index.json')).json()
+document.getElementById('meta').textContent = `Generated ${index.generatedAt.slice(0, 10)}.`
+hostSelect.innerHTML = ''
+for (const row of index.hosts) {
+  const option = document.createElement('option')
+  option.value = row.host
+  option.textContent = `${row.host}  —  ${row.installable.toLocaleString('en-US')} of ${row.total.toLocaleString('en-US')} installable`
+  hostSelect.append(option)
+}
+
+let table = {}
+let tableHost = ''
+async function loadHost(host) {
+  if (host === tableHost) return
+  const response = await fetch(`compat/${encodeURIComponent(host)}.json`)
+  const payload = await response.json()
+  table = payload.plugins
+  tableHost = host
+  const row = index.hosts.find(entry => entry.host === host)
+  coverage.textContent = row === undefined ? ''
+    : `${row.installable.toLocaleString('en-US')} of ${row.total.toLocaleString('en-US')} plugins have a release that installs on ${host}. `
+      + `${row.rescued.toLocaleString('en-US')} of those need an older release than the newest one.`
+  render()
+}
+
+function render() {
+  const needle = queryInput.value.trim().toLowerCase()
+  matchesList.innerHTML = ''
+  answerBox.hidden = true
+  if (needle === '') return
+
+  const names = Object.keys(table)
+  const exact = names.find(name => name === needle)
+  if (exact !== undefined) return show(exact)
+
+  const starts = names.filter(name => name.toLowerCase().startsWith(needle))
+  const contains = names.filter(name => name.toLowerCase().includes(needle) && !starts.includes(name))
+  const candidates = [...starts, ...contains].slice(0, 12)
+  if (candidates.length === 0) {
+    answerBox.hidden = false
+    answerBox.innerHTML = `<span class="bad">No plugin matches “${escapeHtml(needle)}”.</span>
+      <div class="hint">It may not be published to npm, or not be in the catalog.</div>`
+    return
+  }
+  for (const name of candidates) {
+    const item = document.createElement('li')
+    const installable = table[name]
+    item.innerHTML = `<code>${escapeHtml(name)}</code> → ${installable === null
+      ? '<span class="bad">no release installs</span>'
+      : `install <code>${escapeHtml(installable)}</code>`}`
+    item.addEventListener('click', () => { queryInput.value = name; render() })
+    matchesList.append(item)
+  }
+}
+
+async function show(name) {
+  matchesList.innerHTML = ''
+  const installable = table[name]
+  answerBox.hidden = false
+  if (installable === null) {
+    answerBox.innerHTML = `<span class="bad">${escapeHtml(name)} cannot be installed on ${escapeHtml(tableHost)} at any release.</span>
+      <div class="hint">Every published release either declares a range that excludes this version, or the package has no installable release left.</div>`
+    return
+  }
+  const spec = `${name}@${installable}`
+  answerBox.innerHTML = `
+    <div class="ok">Install <code>${escapeHtml(spec)}</code></div>
+    <div class="hint">
+      <code>dsh plugin add ${escapeHtml(spec)}</code>
+      <div>${installable === name ? '' : ''}</div>
+    </div>`
+}
+
+function escapeHtml(text) {
+  return String(text).replace(/[&<>"']/g, character => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[character]))
+}
+
+hostSelect.addEventListener('change', () => loadHost(hostSelect.value))
+queryInput.addEventListener('input', render)
+const preferred = new URLSearchParams(location.search).get('host')
+hostSelect.value = preferred !== null && index.hosts.some(row => row.host === preferred) ? preferred : index.hosts[0].host
+await loadHost(hostSelect.value)
+const fromQuery = new URLSearchParams(location.search).get('pkg')
+if (fromQuery !== null) { queryInput.value = fromQuery; render() }
+</script>
