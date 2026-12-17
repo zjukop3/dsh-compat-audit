@@ -1,0 +1,11 @@
+{
+  "name": "dsh-compat-audit",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "gather": "node gather.mjs",
+    "audit": "node audit.mjs",
+    "report": "node report.mjs",
+    "outreach": "node outreach.mjs"
+  }
+}

@@ -1,0 +1,93 @@
+# dsh-compat-audit
+
+Which DSH plugins can actually be installed on the current harness release.
+
+Since `0.3.0`, DeepSeek Harness validates `engines.dsh` **at install time** and refuses the install outright:
+
+```
+dsh: installation rejected: Plugin dsh-remote@1.6.11 is incompatible with dsh 0.3.0-rc.3:
+requirements {"engines.dsh":"... || 0.3.0-rc.1 || 0.3.0-rc.2"}
+dsh: nothing was installed.
+```
+
+A package that declares no `engines.dsh` is let through. A package whose range does not cover the running
+version cannot be installed at all — not warned about, refused.
+
+This repo recomputes that verdict for every npm package that looks like a DSH plugin, on every harness release.
+
+DSH 0.3.0 起在安装期校验 `engines.dsh`，不满足就**直接拒绝安装**；没声明的放行。这个仓库在每次 DSH 发版时重算一遍全量判定。
+
+## Current result — `0.3.0-rc.3`, 2026-12-17
+
+| | |
+|---|---|
+| packages scanned | 2,519 |
+| **cannot be installed** | **191** |
+| of which: enumerate individual `rc` pins | 31 |
+| declare no `engines.dsh` (installable) | 1,125 |
+| unreachable on npm | 4 |
+
+Top of the rejected list by weekly downloads (`data/rejected-top.txt`):
+
+```
+ 152346/wk  dsh-remote@1.6.11                [rc pins]
+  84920/wk  dsh-agent-compare@4.0.0
+  41687/wk  dsh-ops@0.5.8                    [rc pins]
+  16733/wk  dsh-auto-archive-cleaner@1.11.3
+   9366/wk  @qianhaoq/dsh-dota2ai@0.2.208
+   8917/wk  @lincyaw/dsh@0.2.0-rc.198
+```
+
+## The failure mode that keeps repeating
+
+Ranges that enumerate pre-releases —
+
+```
+"... || 0.3.0-rc.1 || 0.3.0-rc.2"
+```
+
+— fall out of the installable set the moment the next `rc` ships. `0.3.0-rc.1` (12-12) → `rc.2` (12-14) →
+`rc.3` (12-16) moved that set three times in five days. A floor range does not:
+
+```jsonc
+"engines": { "dsh": ">=0.3.0-0 <0.4.0-0" }
+```
+
+If you still support the `0.2` line, keep it as a separate branch:
+
+```jsonc
+"engines": { "dsh": ">=0.2.2-rc.1 || >=0.3.0-0 <0.4.0-0" }
+```
+
+## Run it
+
+```sh
+node gather.mjs                       # npm search → data/packages.json
+TARGET_DSH=0.3.0-rc.3 node audit.mjs  # → data/audit-<target>-<date>.json
+TARGET_DSH=0.3.0-rc.3 node report.mjs # → data/rejected-ranked.json, data/rejected-top.txt
+TARGET_DSH=0.3.0-rc.3 LIMIT=20 node outreach.mjs   # → data/issues/*.md
+```
+
+`audit.mjs` reads registry metadata and evaluates `engines.dsh` with semver; it never installs anything.
+That is deliberate: a real install of `dsh-mnemon` took 362 s and then failed on a registry timeout, so
+installation is not usable as a survey method. Registry + semver reproduces the runtime's decision exactly —
+verified against three hand-measured cases: `dsh-remote` rejected, this repo's own `dsh-plugin-healthcheck`
+rejected, `dsh-pet` (no `engines.dsh`) accepted.
+
+The registry is rate-limited: 16 concurrent requests get `429` and look like "unpublished". The scanner runs 4
+workers with backoff and caches metadata for 6 h (`data/registry-cache.json`, git-ignored).
+
+## Files
+
+| path | what |
+|---|---|
+| `data/audit-0.3.0-rc.3-2026-12-17.json` | full verdict per package for that target |
+| `data/rejected-ranked.json` | rejected packages, ordered by weekly downloads |
+| `data/rejected-top.txt` | the same, plain text |
+| `data/issues/*.md` | ready-to-send reports, one per package, with the real CLI output captured on a clean profile |
+
+## Scope
+
+Covers packages discoverable through npm search for DSH keywords — 2,519 at the time of writing, including
+every package on the weekly-download leaderboard. Packages that exist only as a git repository are not
+included, because there is no `engines.dsh` to read before installing.
