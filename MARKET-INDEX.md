@@ -19,9 +19,37 @@ DSH 0.3.0 起，**插件市场的 UI 由宿主自己提供**：`@deepseek-ai/dsh
    https://zjukop3.github.io/dsh-compat-audit/market-index.json
    ```
 
+   国内网络打不开 Pages 时用 jsDelivr 的镜像（同一份文件）：
+
+   ```
+   https://cdn.jsdelivr.net/gh/zjukop3/dsh-compat-audit@main/docs/market-index.json
+   ```
+
 3. 搜、排序、安装。安装走 `plugin_manager` 的 `install_bundle`，仍要审批。
 
 也可以用 `settings.json` 写死的等价做法：给 `plugin-market` 服务行的 `indexes` 加同一个 URL。
+
+## 这份索引现在是什么样
+
+用宿主自己的 `parseMarketIndex` 校验通过的实测数（2026-12-17）：
+
+| | |
+|---|---|
+| 插件 | 8,355（目录 16,018 条里发布到 npm 的那些） |
+| 版本 | 62,253 |
+| 分类 | 23 |
+| 声明了 `engines.dsh` | 5,747；其余 2,608 不声明，宿主按「任意 DSH 版本」处理 |
+| 体积 | 15.4 MB，gzip 3.8 MB（宿主上限 128 MB） |
+
+按宿主同一套 `semver.satisfies(host, range, { includePrerelease: true })` 算，**每个插件的默认（最新）版本**能不能装：
+
+| 宿主版本 | 可装 | 被拒 |
+|---|---|---|
+| `0.3.0-rc.2` | 6,788 / 8,355 | 1,567 |
+| `0.3.0-rc.3` | 6,757 / 8,355 | 1,598 |
+| `0.3.0` | 6,039 / 8,355 | 2,316 |
+
+想看自己那一版：`node scripts/probe-installable.mjs 0.3.0-rc.2`。被拒的样本都是同一形态——`^0.2.2-rc.1`、`>=0.2.1 <0.3.0-0` 这类明确写了 0.3.0 之前的上界。
 
 ## 数据口径
 
