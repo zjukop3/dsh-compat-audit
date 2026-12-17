@@ -27,6 +27,12 @@ DSH 0.3.0 起，**插件市场的 UI 由宿主自己提供**：`@deepseek-ai/dsh
 
 3. 搜、排序、安装。安装走 `plugin_manager` 的 `install_bundle`，仍要审批。
 
+只要最新版的精简版（9.3 MB，gzip 3.0 MB，装不了的情况少一些但加载快）：
+
+```
+https://zjukop3.github.io/dsh-compat-audit/market-index-latest.json
+```
+
 也可以用 `settings.json` 写死的等价做法：给 `plugin-market` 服务行的 `indexes` 加同一个 URL。
 
 ## 这份索引现在是什么样
