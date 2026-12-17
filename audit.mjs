@@ -9,10 +9,7 @@
 // 所以 registry + semver 就够，不需要真的安装（真装太慢：dsh-mnemon 362s 后超时失败）。
 import fs from 'node:fs'
 import path from 'node:path'
-import { createRequire } from 'node:module'
-
-const require = createRequire(import.meta.url)
-const semver = require('../dsh-vertical-kit/node_modules/semver')
+import semver from 'semver'
 
 const TARGET = process.env.TARGET_DSH ?? '0.3.0-rc.3'
 // 目录名里有中文，new URL().pathname 会百分号编码，必须用 import.meta.dirname

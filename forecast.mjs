@@ -3,10 +3,20 @@
 // 与 check-engines.mjs 分开的原因：那个文件已经提给目录当 PR（#23851），
 // 分支上保持它现在的样子，不要为一个本地新需求去动别人的 review 上下文。
 import fs from 'node:fs'
+// 没给路径时从已发布的目录 index 拉一份：clone 下来就能跑，不需要先准备本地文件。
+async function loadIndex(argvPath) {
+  if (argvPath) return JSON.parse(fs.readFileSync(argvPath, 'utf8'))
+  const meta = await (await fetch('https://registry.npmjs.org/dsh-plugin-catalog/latest')).json()
+  const url = `https://cdn.jsdelivr.net/npm/dsh-plugin-catalog@${meta.version}/index.json`
+  const res = await fetch(url)
+  if (!res.ok) throw new Error(`index fetch answered ${res.status} for ${url}`)
+  return res.json()
+}
+
 import semver from './node_modules/semver/index.js'
 import { rowsOf, evaluate } from './scripts/check-engines.mjs'
 
-const doc = JSON.parse(fs.readFileSync(process.argv[2] ?? '/tmp/cat-index.json', 'utf8'))
+const doc = await loadIndex(process.argv[2])
 const current = process.env.CURRENT ?? '0.3.0-rc.3'
 const next = process.env.NEXT ?? '0.3.0'
 

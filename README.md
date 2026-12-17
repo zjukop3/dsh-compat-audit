@@ -62,20 +62,30 @@ If you still support the `0.2` line, keep it as a separate branch:
 ## Run it
 
 ```sh
-node gather.mjs                       # npm search → data/packages.json
-TARGET_DSH=0.3.0-rc.3 node audit.mjs  # → data/audit-<target>-<date>.json
-TARGET_DSH=0.3.0-rc.3 node report.mjs # → data/rejected-ranked.json, data/rejected-top.txt
-TARGET_DSH=0.3.0-rc.3 LIMIT=20 node outreach.mjs   # → data/issues/*.md
+git clone https://github.com/zjukop3/dsh-compat-audit && cd dsh-compat-audit
+npm install          # one dependency: semver
+
+node scripts/check-engines.mjs   # evaluate the published catalog index — no local files needed
+node matrix.mjs                  # the same index against six harness versions
+node forecast.mjs                # what stops installing when the next release line ships
+node gather.mjs                  # npm search → data/packages.json
+node audit.mjs                   # verdict per npm package (not per catalog entry)
+node report.mjs                  # rejected packages ranked by weekly downloads
 ```
 
-`audit.mjs` reads registry metadata and evaluates `engines.dsh` with semver; it never installs anything.
+Everything that reads the catalog fetches the published `index.json` by default; passing a path as the first
+argument reads a local copy instead (`node matrix.mjs ./index.json`). Nothing writes outside `data/`.
+
+`check-engines.mjs` reads registry metadata and evaluates `engines.dsh` with semver; it never installs anything.
 That is deliberate: a real install of `dsh-mnemon` took 362 s and then failed on a registry timeout, so
 installation is not usable as a survey method. Registry + semver reproduces the runtime's decision exactly —
-verified against three hand-measured cases: `dsh-remote` rejected, this repo's own `dsh-plugin-healthcheck`
-rejected, `dsh-pet` (no `engines.dsh`) accepted.
+verified against three hand-measured cases (`dsh-remote` refused, this repo's own `dsh-plugin-healthcheck`
+refused, `dsh-pet` with no `engines.dsh` accepted) and, for the full matrix, against the runtime's own
+`evaluatePluginCompatibility`.
 
 The registry is rate-limited: 16 concurrent requests get `429` and look like "unpublished". The scanner runs 4
-workers with backoff and caches metadata for 6 h (`data/registry-cache.json`, git-ignored).
+workers with backoff and caches metadata for 6 h (`data/registry-cache.json`, git-ignored). `NO_CACHE=1` skips
+the cache, which matters right after publishing a fix — otherwise the old manifest keeps being reported.
 
 ## Files
 

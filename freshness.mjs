@@ -1,9 +1,19 @@
 // 目录里记的 engines.dsh 与 npm 上现在的相比，差多少？
 // 这决定「目录快照能不能当兼容性数据用」——如果差得多，任何基于 index.json 的判断都会过时。
 import fs from 'node:fs'
+// 没给路径时从已发布的目录 index 拉一份：clone 下来就能跑，不需要先准备本地文件。
+async function loadIndex(argvPath) {
+  if (argvPath) return JSON.parse(fs.readFileSync(argvPath, 'utf8'))
+  const meta = await (await fetch('https://registry.npmjs.org/dsh-plugin-catalog/latest')).json()
+  const url = `https://cdn.jsdelivr.net/npm/dsh-plugin-catalog@${meta.version}/index.json`
+  const res = await fetch(url)
+  if (!res.ok) throw new Error(`index fetch answered ${res.status} for ${url}`)
+  return res.json()
+}
+
 import { rowsOf } from './scripts/check-engines.mjs'
 
-const doc = JSON.parse(fs.readFileSync(process.argv[2] ?? '/tmp/cat-index.json', 'utf8'))
+const doc = await loadIndex(process.argv[2])
 const rows = rowsOf(doc).filter((r) => typeof r.range === 'string')
 const q = [...rows]
 const out = []

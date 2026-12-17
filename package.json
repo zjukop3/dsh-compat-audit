@@ -2,10 +2,17 @@
   "name": "dsh-compat-audit",
   "private": true,
   "type": "module",
+  "description": "Which DSH plugins can actually be installed on the current harness release — engines.dsh audit, recomputed each release",
   "scripts": {
+    "check": "node scripts/check-engines.mjs",
+    "matrix": "node matrix.mjs",
+    "forecast": "node forecast.mjs",
     "gather": "node gather.mjs",
     "audit": "node audit.mjs",
-    "report": "node report.mjs",
-    "outreach": "node outreach.mjs"
-  }
+    "report": "node report.mjs"
+  },
+  "dependencies": {
+    "semver": "^7.7.1"
+  },
+  "license": "MIT"
 }
