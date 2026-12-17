@@ -1,7 +1,7 @@
 {
  "target": "0.3.0-rc.3",
- "at": "2026-12-17T01:29:15.580Z",
- "count": 191,
+ "at": "2026-12-17T05:46:51.263Z",
+ "count": 180,
  "rows": [
   {
    "name": "dsh-remote",
@@ -58,17 +58,6 @@
    "repository": "git+https://github.com/dafeiyu-dev-coder/dsh-auto-archive-cleaner.git",
    "description": "DSH 插件：定时检查已归档会话并在宽限期后彻底删除（会话目录 + 归档注册表 + 投影缓存），带 dryRun 与 24 小时后悔期。",
    "weekly": 16733
-  },
-  {
-   "name": "@qianhaoq/dsh-dota2ai",
-   "version": "0.2.208",
-   "range": ">=0.2.1-rc.3 <0.3.0-0",
-   "installable": false,
-   "reason": "not-satisfied",
-   "fragile": null,
-   "repository": "git+https://github.com/qianhaoq/dota2.ai.git",
-   "description": "dota2.ai for DSH: standalone replay review page, DSH host-model agent, coach tools and skill",
-   "weekly": 9366
   },
   {
    "name": "@lincyaw/dsh",
@@ -165,17 +154,6 @@
    "weekly": 2824
   },
   {
-   "name": "@south-windyeshen/dsh-crew",
-   "version": "0.18.3",
-   "range": "^0.2.3-alpha.4",
-   "installable": false,
-   "reason": "not-satisfied",
-   "fragile": null,
-   "repository": "git+https://gitee.com/south-windyeshen/dsh-crew.git",
-   "description": "Configurable multi-crew dispatch: per-crew rosters, flow stages, lead settings and boards; the lead lives in crew settings (not a role), sessions pick a crew be",
-   "weekly": 2822
-  },
-  {
    "name": "memory-eternal",
    "version": "0.49.11",
    "range": ">=0.1.5-alpha.2 <0.3.0-0",
@@ -185,23 +163,6 @@
    "repository": "git+https://github.com/EternalNight996/memory-eternal.git",
    "description": "记忆核心（Memory Eternal）：自研的 DeepSeek Harness 记忆插件，不移植任何既有记忆框架——对话结束后自动沉淀知识卡到本地 Markdown Vault（自研去重、自研 CJK 检索、可 git 管理），设置页提供图形化知识库（统计 / 搜索 / 知识图谱 + 侧边栏一键弹窗），Agent ",
    "weekly": 2484
-  },
-  {
-   "name": "@polza-ai/dsh-plugin-polza",
-   "version": "0.3.9",
-   "range": ">=0.2.2-rc.1 <0.3.0-0 || 0.3.0-rc.1 || 0.3.0-rc.2",
-   "installable": false,
-   "reason": "not-satisfied",
-   "fragile": {
-    "kind": "rc-enumerated",
-    "pins": [
-     "0.3.0-rc.1",
-     "0.3.0-rc.2"
-    ]
-   },
-   "repository": "git+https://github.com/polza-ai/dsh-plugin-polza.git",
-   "description": "Polza.ai — российский LLM-агрегатор как провайдер моделей DeepSeek Harness",
-   "weekly": 2305
   },
   {
    "name": "dsh-github-copilot",
@@ -405,17 +366,6 @@
    "weekly": 1416
   },
   {
-   "name": "@xiaoyuyu6420/dsh-backup",
-   "version": "0.14.8",
-   "range": "^0.1.1-rc.2 || ^0.1.2-rc.1 || ^0.1.5-rc.1 || ^0.1.6-alpha.1 || ^0.1.7-alpha.1 || ^0.2.0-rc.1",
-   "installable": false,
-   "reason": "not-satisfied",
-   "fragile": null,
-   "repository": "git+https://github.com/xiaoyuyu6420/dsh-backup.git",
-   "description": "一条命令备份、恢复与迁移 DeepSeek Harness（dsh）的全部数据（~/.dsh：会话、设置、插件、MCP、技能）：定时自动备份、升级前快照、换机迁移、会话日志体检修复、宿主起不来也能用的进程外救援；凭据默认脱敏只存本机。 Backup, restore & migrate all DeepSeek Har",
-   "weekly": 1374
-  },
-  {
    "name": "@benz-ai-x/dsh-24pa",
    "version": "0.3.0-rc.1.2",
    "range": "0.3.0-rc.1",
@@ -535,17 +485,6 @@
    "repository": "git+https://github.com/PABIPRG/investment-research-agent.git",
    "description": "火火 DSH 插件：在同一 DSH 中准备业务组件并使用投研工作空间",
    "weekly": 1159
-  },
-  {
-   "name": "@yangdcm/dsh-expert-team",
-   "version": "1.8.0",
-   "range": ">=0.2.2-rc.1 <0.3.0-0",
-   "installable": false,
-   "reason": "not-satisfied",
-   "fragile": null,
-   "repository": "git+https://github.com/yangdcm/dsh-expert-team.git",
-   "description": "dsh「专家团」bundle：一句自然语言组建角色化多智能体「数字员工」团队，按九阶段门控流水线协作交付，实现者直接改代码并产出持久工件；带 live 团队浮层。 · Role-based multi-agent expert team for DeepSeek Harness: one sentence in, a ",
-   "weekly": 1152
   },
   {
    "name": "dsh-mianban-yunzhou",
@@ -1283,28 +1222,6 @@
    "weekly": 564
   },
   {
-   "name": "@ryuu-64/dsh-session-tools",
-   "version": "0.11.2",
-   "range": "0.2.0-rc.2 || 0.2.1-rc.2 || 0.2.2-rc.1 || 0.2.2-rc.3 || 0.2.2-rc.5 || 0.3.0-rc.1 || 0.3.0-rc.2",
-   "installable": false,
-   "reason": "not-satisfied",
-   "fragile": {
-    "kind": "rc-enumerated",
-    "pins": [
-     "0.2.0-rc.2",
-     "0.2.1-rc.2",
-     "0.2.2-rc.1",
-     "0.2.2-rc.3",
-     "0.2.2-rc.5",
-     "0.3.0-rc.1",
-     "0.3.0-rc.2"
-    ]
-   },
-   "repository": "git+https://github.com/Ryuu-64/dsh-session-tools.git",
-   "description": "Create sessions in DeepSeek Harness, delegate tasks across sessions, send follow-ups, and bring replies back to the original session.",
-   "weekly": 562
-  },
-  {
    "name": "dsh-go-presetboard",
    "version": "1.0.1",
    "range": ">=0.2.1-rc.2 <0.3.0-0",
@@ -1376,6 +1293,17 @@
    "repository": "git+https://github.com/tangyixiao/dsh-task-signal.git",
    "description": "DSH task completion sounds: native background playback, event controls, persistent settings and quiet subagents.",
    "weekly": 514
+  },
+  {
+   "name": "dsh-codecraft",
+   "version": "0.5.8",
+   "range": ">=0.2.2-rc.3 <0.2.3",
+   "installable": false,
+   "reason": "not-satisfied",
+   "fragile": null,
+   "repository": "git+https://github.com/lllirunze/dsh-codecraft.git",
+   "description": "A precise, safe code editor inside DSH's native file tabs.",
+   "weekly": 510
   },
   {
    "name": "dsh-memory-assistant",
@@ -1475,17 +1403,6 @@
    "repository": "git+https://github.com/JayYuen666/dsh-lesson-loop.git",
    "description": "Self-evolution lesson loop for dsh: unified lesson bus (danger-guard / quality-gate / session-rescue reporters) + rule cards with human-confirmed promotion, vio",
    "weekly": 434
-  },
-  {
-   "name": "dsh-plugin-healthcheck",
-   "version": "0.3.3",
-   "range": ">=0.2.2-rc.1 <0.3.0-0",
-   "installable": false,
-   "reason": "not-satisfied",
-   "fragile": null,
-   "repository": "git+https://github.com/zjukop3/dsh-vertical-kit.git",
-   "description": "Updated DSH and a plugin stopped loading? `dsh plugin add` exits 1 and you can't tell which package is at fault? This reads the profile on this machine and name",
-   "weekly": 400
   },
   {
    "name": "dsh-markitdown",
@@ -1831,17 +1748,6 @@
    "weekly": 248
   },
   {
-   "name": "@thebtf/dsh-cliproxyapi-provider",
-   "version": "0.5.6",
-   "range": ">=0.2.2-rc.3 <0.2.3-0 || >=0.2.3-alpha.2 <0.2.4-0",
-   "installable": false,
-   "reason": "not-satisfied",
-   "fragile": null,
-   "repository": "git+https://github.com/thebtf/dsh-cliproxyapi-provider.git",
-   "description": "GUI-configurable CLIProxyAPI provider for DeepSeek Harness with a selectable wire protocol",
-   "weekly": 241
-  },
-  {
    "name": "dsh-exomind",
    "version": "0.7.7",
    "range": ">=0.1.0-rc.6 <0.2.3",
@@ -1875,17 +1781,6 @@
    "weekly": 234
   },
   {
-   "name": "dsh-agreement-check",
-   "version": "0.1.5",
-   "range": ">=0.2.2-rc.1 <0.3.0-0",
-   "installable": false,
-   "reason": "not-satisfied",
-   "fragile": null,
-   "repository": "git+https://github.com/zjukop3/dsh-vertical-kit.git",
-   "description": "Contract structure checks for Chinese agreements: parties, date, amount consistency (uppercase vs digits), signature blocks, dispute resolution, breach clauses.",
-   "weekly": 227
-  },
-  {
    "name": "dsh-plugin-update-entry",
    "version": "1.0.5",
    "range": "^0.2.2-rc.1",
@@ -1895,17 +1790,6 @@
    "repository": "git+https://github.com/createjy/dsh-plugin-update-entry.git",
    "description": "Update entry before each DSH plugin card switch: pick a version and read its release notes without opening the detail page.",
    "weekly": 227
-  },
-  {
-   "name": "dsh-check-suite",
-   "version": "0.1.20",
-   "range": ">=0.2.2-rc.1 <0.3.0-0",
-   "installable": false,
-   "reason": "not-satisfied",
-   "fragile": null,
-   "repository": "git+https://github.com/zjukop3/dsh-vertical-kit.git",
-   "description": "One install for 34 document and delivery checks: commit messages, PR descriptions, release notes, ADRs, runbooks, handovers, invoices, expense claims, resumes, ",
-   "weekly": 226
   },
   {
    "name": "dsh-artel",
@@ -1930,17 +1814,6 @@
    "weekly": 221
   },
   {
-   "name": "dsh-document-check",
-   "version": "0.1.12",
-   "range": ">=0.2.2-rc.1 <0.3.0-0",
-   "installable": false,
-   "reason": "not-satisfied",
-   "fragile": null,
-   "repository": "git+https://github.com/zjukop3/dsh-vertical-kit.git",
-   "description": "One agent tool, 31 document checks: the model verifies a document it produced against a genre's structural rules before delivering it, and gets findings with ru",
-   "weekly": 214
-  },
-  {
    "name": "dsh-feiyu-memgate",
    "version": "0.5.2",
    "range": ">=0.2.0-rc.1 <0.2.1-0 || >=0.2.1-alpha.1 <0.2.2-0 || >=0.2.2-alpha.1 <0.2.3-0",
@@ -1950,17 +1823,6 @@
    "repository": "git+https://github.com/N0rmal-114/feiyu-memgate.git",
    "description": "DeepSeek Harness (DSH) plugin for the feiyu-memgate memory gateway: automatic recall, remember and search tools, with a bundled gateway.",
    "weekly": 199
-  },
-  {
-   "name": "dsh-onboarding-check",
-   "version": "0.3.8",
-   "range": ">=0.2.2-rc.1 <0.3.0-0",
-   "installable": false,
-   "reason": "not-satisfied",
-   "fragile": null,
-   "repository": "git+https://github.com/zjukop3/dsh-vertical-kit.git",
-   "description": "Onboarding doc hygiene: what must be installed first, a pasteable command, what success looks like, where to ask when it fails, and how long it takes — a doc wi",
-   "weekly": 191
   },
   {
    "name": "oh-my-dsh-fleet",
@@ -1985,28 +1847,6 @@
    "weekly": 183
   },
   {
-   "name": "dsh-resume-check",
-   "version": "0.1.7",
-   "range": ">=0.2.2-rc.1 <0.3.0-0",
-   "installable": false,
-   "reason": "not-satisfied",
-   "fragile": null,
-   "repository": "git+https://github.com/zjukop3/dsh-vertical-kit.git",
-   "description": "Resume hygiene from markdown: a reachable contact block, valid email and phone shapes, a work timeline that never overlaps itself, and an education section.",
-   "weekly": 181
-  },
-  {
-   "name": "dsh-plugin-entry-check",
-   "version": "0.1.5",
-   "range": ">=0.2.2-rc.1 <0.3.0-0",
-   "installable": false,
-   "reason": "not-satisfied",
-   "fragile": null,
-   "repository": "git+https://github.com/zjukop3/dsh-vertical-kit.git",
-   "description": "Check an awesome-dsh-plugin catalog entry before submitting it: filename, name/url agreement, subpackage path, the 23 categories, a bilingual description, the i",
-   "weekly": 180
-  },
-  {
    "name": "dsh-threadlight",
    "version": "0.1.0",
    "range": ">=0.2.1-rc.2 <0.3.0-0",
@@ -2016,61 +1856,6 @@
    "repository": "git+https://github.com/Blank-not-black/dsh-threadlight.git",
    "description": "A DSH plugin for documenting Git projects and exploring source-linked workflows.",
    "weekly": 177
-  },
-  {
-   "name": "dsh-meeting-notes-check",
-   "version": "0.1.6",
-   "range": ">=0.2.2-rc.1 <0.3.0-0",
-   "installable": false,
-   "reason": "not-satisfied",
-   "fragile": null,
-   "repository": "git+https://github.com/zjukop3/dsh-vertical-kit.git",
-   "description": "Meeting-note hygiene from markdown: a date, the people in the room, recorded decisions, and every action item carrying an owner and a deadline.",
-   "weekly": 176
-  },
-  {
-   "name": "dsh-handover-check",
-   "version": "0.2.7",
-   "range": ">=0.2.2-rc.1 <0.3.0-0",
-   "installable": false,
-   "reason": "not-satisfied",
-   "fragile": null,
-   "repository": "git+https://github.com/zjukop3/dsh-vertical-kit.git",
-   "description": "Handover-document hygiene: who is leaving, who takes over, when it is effective, what is listed, which accounts and permissions move, what is unfinished, and th",
-   "weekly": 173
-  },
-  {
-   "name": "dsh-release-notes-check",
-   "version": "0.3.3",
-   "range": ">=0.2.2-rc.1 <0.3.0-0",
-   "installable": false,
-   "reason": "not-satisfied",
-   "fragile": null,
-   "repository": "git+https://github.com/zjukop3/dsh-vertical-kit.git",
-   "description": "Release-note hygiene from markdown: a version heading, a date, breaking changes paired with an upgrade path, and reverse-chronological ordering.",
-   "weekly": 167
-  },
-  {
-   "name": "dsh-test-report-check",
-   "version": "0.1.7",
-   "range": ">=0.2.2-rc.1 <0.3.0-0",
-   "installable": false,
-   "reason": "not-satisfied",
-   "fragile": null,
-   "repository": "git+https://github.com/zjukop3/dsh-vertical-kit.git",
-   "description": "Test-report hygiene from markdown: the counts must add up (passed + failed + skipped = total), the environment must be stated, and each failure needs somewhere ",
-   "weekly": 158
-  },
-  {
-   "name": "dsh-weekly-report-check",
-   "version": "0.1.5",
-   "range": ">=0.2.2-rc.1 <0.3.0-0",
-   "installable": false,
-   "reason": "not-satisfied",
-   "fragile": null,
-   "repository": "git+https://github.com/zjukop3/dsh-vertical-kit.git",
-   "description": "Weekly-report hygiene from markdown: what was done separated from what is planned, risks and blockers named, and at least one quantified item so progress is tel",
-   "weekly": 149
   },
   {
    "name": "dsh-act",
@@ -2128,6 +1913,56 @@
    "weekly": 38
   },
   {
+   "name": "@polza-ai/dsh-plugin-polza",
+   "version": "0.3.9",
+   "range": ">=0.2.2-rc.1 <0.3.0-0 || 0.3.0-rc.1 || 0.3.0-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "fragile": {
+    "kind": "rc-enumerated",
+    "pins": [
+     "0.3.0-rc.1",
+     "0.3.0-rc.2"
+    ]
+   },
+   "repository": "git+https://github.com/polza-ai/dsh-plugin-polza.git",
+   "description": "Polza.ai — российский LLM-агрегатор как провайдер моделей DeepSeek Harness",
+   "weekly": null
+  },
+  {
+   "name": "@qianhaoq/dsh-dota2ai",
+   "version": "0.2.208",
+   "range": ">=0.2.1-rc.3 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "fragile": null,
+   "repository": "git+https://github.com/qianhaoq/dota2.ai.git",
+   "description": "dota2.ai for DSH: standalone replay review page, DSH host-model agent, coach tools and skill",
+   "weekly": null
+  },
+  {
+   "name": "@ryuu-64/dsh-session-tools",
+   "version": "0.11.2",
+   "range": "0.2.0-rc.2 || 0.2.1-rc.2 || 0.2.2-rc.1 || 0.2.2-rc.3 || 0.2.2-rc.5 || 0.3.0-rc.1 || 0.3.0-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "fragile": {
+    "kind": "rc-enumerated",
+    "pins": [
+     "0.2.0-rc.2",
+     "0.2.1-rc.2",
+     "0.2.2-rc.1",
+     "0.2.2-rc.3",
+     "0.2.2-rc.5",
+     "0.3.0-rc.1",
+     "0.3.0-rc.2"
+    ]
+   },
+   "repository": "git+https://github.com/Ryuu-64/dsh-session-tools.git",
+   "description": "Create sessions in DeepSeek Harness, delegate tasks across sessions, send follow-ups, and bring replies back to the original session.",
+   "weekly": null
+  },
+  {
    "name": "@shuind/dsh-codex-harness",
    "version": "0.3.11",
    "range": ">=0.3.0-rc.1 <=0.3.0-rc.2",
@@ -2147,6 +1982,17 @@
    "fragile": null,
    "repository": "git+https://github.com/Sophiacyl/dsh-plugin-waves.git",
    "description": "鸣潮 dsh-go 原生测试适配：查询、面板、练度与设置；基于 Loping151/dsh-plugin-waves",
+   "weekly": null
+  },
+  {
+   "name": "@south-windyeshen/dsh-crew",
+   "version": "0.18.3",
+   "range": "^0.2.3-alpha.4",
+   "installable": false,
+   "reason": "not-satisfied",
+   "fragile": null,
+   "repository": "git+https://gitee.com/south-windyeshen/dsh-crew.git",
+   "description": "Configurable multi-crew dispatch: per-crew rosters, flow stages, lead settings and boards; the lead lives in crew settings (not a role), sessions pick a crew be",
    "weekly": null
   },
   {
@@ -2193,6 +2039,17 @@
    },
    "repository": "git+https://github.com/takboo/dsh-coopanion.git",
    "description": "DeepSeek Whale desktop companion and task notifications for DeepSeek Harness",
+   "weekly": null
+  },
+  {
+   "name": "@thebtf/dsh-cliproxyapi-provider",
+   "version": "0.5.6",
+   "range": ">=0.2.2-rc.3 <0.2.3-0 || >=0.2.3-alpha.2 <0.2.4-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "fragile": null,
+   "repository": "git+https://github.com/thebtf/dsh-cliproxyapi-provider.git",
+   "description": "GUI-configurable CLIProxyAPI provider for DeepSeek Harness with a selectable wire protocol",
    "weekly": null
   },
   {
@@ -2251,6 +2108,17 @@
    "weekly": null
   },
   {
+   "name": "@xiaoyuyu6420/dsh-backup",
+   "version": "0.14.8",
+   "range": "^0.1.1-rc.2 || ^0.1.2-rc.1 || ^0.1.5-rc.1 || ^0.1.6-alpha.1 || ^0.1.7-alpha.1 || ^0.2.0-rc.1",
+   "installable": false,
+   "reason": "not-satisfied",
+   "fragile": null,
+   "repository": "git+https://github.com/xiaoyuyu6420/dsh-backup.git",
+   "description": "一条命令备份、恢复与迁移 DeepSeek Harness（dsh）的全部数据（~/.dsh：会话、设置、插件、MCP、技能）：定时自动备份、升级前快照、换机迁移、会话日志体检修复、宿主起不来也能用的进程外救援；凭据默认脱敏只存本机。 Backup, restore & migrate all DeepSeek Har",
+   "weekly": null
+  },
+  {
    "name": "@xmoon76/dsh-pi-tui",
    "version": "0.6.0",
    "range": ">=0.2.2-rc.3 <0.2.3-0",
@@ -2270,6 +2138,17 @@
    "fragile": null,
    "repository": "git+https://github.com/yangda611/dsh-scriptor-full.git",
    "description": "网文写作工作台完整版入口：与主包相同，检索增强已包含在主包内",
+   "weekly": null
+  },
+  {
+   "name": "@yangdcm/dsh-expert-team",
+   "version": "1.8.0",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "fragile": null,
+   "repository": "git+https://github.com/yangdcm/dsh-expert-team.git",
+   "description": "dsh「专家团」bundle：一句自然语言组建角色化多智能体「数字员工」团队，按九阶段门控流水线协作交付，实现者直接改代码并产出持久工件；带 live 团队浮层。 · Role-based multi-agent expert team for DeepSeek Harness: one sentence in, a ",
    "weekly": null
   },
   {
