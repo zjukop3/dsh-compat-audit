@@ -91,3 +91,15 @@ workers with backoff and caches metadata for 6 h (`data/registry-cache.json`, gi
 Covers packages discoverable through npm search for DSH keywords — 2,519 at the time of writing, including
 every package on the weekly-download leaderboard. Packages that exist only as a git repository are not
 included, because there is no `engines.dsh` to read before installing.
+
+## What this repo is not
+
+It does not open issues on plugin repositories. That channel is already occupied and better served: the
+`dsh-plugin-hub` marketplace files an issue automatically when a user's install fails, with the real
+environment attached (harness version, hub version, node/pnpm, the exact command). Seen on `T-Auto/dsh-ops`
+as four identical `plugin does not support the DSH version in use` reports. Duplicating them from a scan would
+be noise, and a scan cannot beat a report that carries the user's own failure.
+
+What a scan can do that a failure-triggered report cannot: see the packages **nobody has tried to install yet** —
+the ones that are quietly dead. That is what this repo produces, and the consumer for it is the catalog
+(entry-level compatibility data), not the plugin author.
