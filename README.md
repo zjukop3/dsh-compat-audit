@@ -103,3 +103,24 @@ be noise, and a scan cannot beat a report that carries the user's own failure.
 What a scan can do that a failure-triggered report cannot: see the packages **nobody has tried to install yet** —
 the ones that are quietly dead. That is what this repo produces, and the consumer for it is the catalog
 (entry-level compatibility data), not the plugin author.
+
+## Against the catalog's own index (the number that matters)
+
+`check-engines.mjs` reads the **published** `dsh-plugin-catalog` index — the same document a reader of the
+site receives — and evaluates every declared range:
+
+```
+$ node scripts/check-engines.mjs
+837 of 3956 entries that declare engines.dsh refuse DSH 0.3.0-rc.3 (21.2%);
+4444 declare none and are let through; 0 declare a range semver cannot read.
+
+66 pin individual pre-releases, so they drop out again on every rc release:
+  @ash-qw/dsh-theme-prts@5.1.0  0.3.0-rc.1 || 0.3.0-rc.2
+  @lostgost/dsh-timezone-set@0.5.3  0.3.0-rc.1 || 0.3.0-rc.2
+```
+
+Full list: `data/catalog-compat-0.3.0-rc.3.json` (837 rows with range, version and category).
+
+Those two files are what the catalog needs but does not have: `probe-npm.mjs` already records
+`engines.dsh` and `market-index.mjs` copies it into `index.json`, but no step evaluates it. Proposed there
+as [awesome-dsh-plugin#23851](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/23851).

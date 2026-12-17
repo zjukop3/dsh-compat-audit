@@ -1,0 +1,8004 @@
+{
+ "target": "0.3.0-rc.3",
+ "generatedAt": "2026-12-17T01:55:03.339Z",
+ "source": "dsh-plugin-catalog index.json (format 1)",
+ "entries": 8400,
+ "withEngines": 3956,
+ "rejected": 837,
+ "rejectedShare": 21.2,
+ "rcEnumerated": 66,
+ "byCategory": [
+  [
+   "tools",
+   149
+  ],
+  [
+   "ui",
+   138
+  ],
+  [
+   "session",
+   86
+  ],
+  [
+   "workflow",
+   70
+  ],
+  [
+   "model",
+   53
+  ],
+  [
+   "memory",
+   40
+  ],
+  [
+   "dev",
+   36
+  ],
+  [
+   "usage",
+   32
+  ],
+  [
+   "theme",
+   24
+  ],
+  [
+   "skill",
+   24
+  ],
+  [
+   "docs",
+   23
+  ],
+  [
+   "fun",
+   21
+  ],
+  [
+   "remote",
+   20
+  ],
+  [
+   "browser",
+   19
+  ],
+  [
+   "security",
+   16
+  ],
+  [
+   "notify",
+   16
+  ],
+  [
+   "identity",
+   15
+  ],
+  [
+   "vision",
+   14
+  ],
+  [
+   "voice",
+   14
+  ],
+  [
+   "agi",
+   11
+  ],
+  [
+   "git",
+   10
+  ],
+  [
+   "market",
+   5
+  ],
+  [
+   "wsl",
+   1
+  ]
+ ],
+ "rows": [
+  {
+   "name": "@0disoft/dsh-chatgpt-connect",
+   "version": "0.32.1",
+   "range": "0.2.2-rc.5 || 0.3.0-alpha.1 || 0.3.0-rc.1",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": [
+    "0.2.2-rc.5",
+    "0.3.0-rc.1"
+   ],
+   "category": "model"
+  },
+  {
+   "name": "dsh-theme-holo",
+   "version": "1.0.11",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "theme"
+  },
+  {
+   "name": "dsh-plugin-rightbar-divider",
+   "version": "0.1.0",
+   "range": ">=0.2.0-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-plugin-ui-zoom",
+   "version": "0.1.2",
+   "range": ">=0.2.0-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-post-owner",
+   "version": "1.1.1",
+   "range": ">=0.2.0-rc.0 <0.3.0-0 || 0.3.0-rc.1",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "session"
+  },
+  {
+   "name": "@2019wakeup/dsh-reader",
+   "version": "0.16.6",
+   "range": ">=0.2.2-rc.5 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "docs"
+  },
+  {
+   "name": "dsh-opencode-routing",
+   "version": "2.12.1",
+   "range": "^0.2.0-rc.1",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "usage"
+  },
+  {
+   "name": "@2jumpsina/dsh-context-guard",
+   "version": "0.7.7",
+   "range": ">=0.1.6-alpha.2 <0.2.0 || >=0.2.0-0 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "session"
+  },
+  {
+   "name": "dsh-dream-wander",
+   "version": "0.1.4",
+   "range": ">=0.2.2-rc.3 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "identity"
+  },
+  {
+   "name": "dsh-skill-frontend-atlas",
+   "version": "0.8.0",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "skill"
+  },
+  {
+   "name": "dsh-openfin",
+   "version": "0.5.0",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-computer-use",
+   "version": "0.3.4",
+   "range": "0.2.2-rc.5 || 0.2.3-alpha.2 || 0.2.3-alpha.3",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-api-free-image",
+   "version": "1.1.3",
+   "range": ">=0.2.1-rc.5 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-conversation-trash",
+   "version": "0.4.0",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "session"
+  },
+  {
+   "name": "dsh-type-tune",
+   "version": "0.1.0",
+   "range": ">=0.1.7-rc.2 <0.2.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-action-progress",
+   "version": "1.7.0",
+   "range": ">=0.2.2-rc.5 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-gesture-control",
+   "version": "0.1.9",
+   "range": ">=0.2.1-rc.2 <0.2.2-0 || >=0.2.2-rc.1 <0.2.3-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "vision"
+  },
+  {
+   "name": "dsh-latex-input",
+   "version": "0.1.3",
+   "range": "0.2.2-rc.5",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-plugin-dualtransfer",
+   "version": "0.2.16",
+   "range": "0.2.1-rc.2 || >=0.2.2-rc.1 <0.2.3-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "remote"
+  },
+  {
+   "name": "dsh-study-tools",
+   "version": "0.2.6",
+   "range": "0.2.2-rc.5",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-prompt-optimizer-button",
+   "version": "0.7.0",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "@adenxie/dsh-vercel",
+   "version": "0.4.1",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-sidepanel-web",
+   "version": "0.5.5",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "browser"
+  },
+  {
+   "name": "dsh-living",
+   "version": "0.4.2",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "agi"
+  },
+  {
+   "name": "dsh-expert-hub",
+   "version": "0.4.1",
+   "range": ">=0.2.0-rc.2 <0.2.1-0 || >=0.2.1-0 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "skill"
+  },
+  {
+   "name": "dsh-auto-click",
+   "version": "0.1.4",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-memory-observer",
+   "version": "0.1.0",
+   "range": "^0.2.1-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "memory"
+  },
+  {
+   "name": "dsh-roam-planner",
+   "version": "0.2.3",
+   "range": "^0.2.1-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-mcp-and-tools-manager",
+   "version": "0.7.9",
+   "range": ">=0.2.2-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-simple-chat-edit",
+   "version": "0.6.1",
+   "range": ">=0.2.2-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-plugin-wallpaper-machine",
+   "version": "0.1.1",
+   "range": "^0.2.0-rc.1",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "theme"
+  },
+  {
+   "name": "dsh-ask-first",
+   "version": "1.0.1",
+   "range": ">=0.1.7-rc.1 <0.2.0 || >=0.2.0-rc.1 <0.2.1 || >=0.2.1-rc.1 <0.2.2 || >=0.2.2-alpha.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-custom-mode",
+   "version": "2.3.2",
+   "range": ">=0.1.5-rc.2 <0.2.0-0 || >=0.1.6-alpha.1 <0.2.0-0 || >=0.1.7-alpha.1 <0.2.0-0 || >=0.2.0-0 <0.3.0-0 || >=0.2.1-alpha.1 <0.3.0-0 || >=0.2.2-alpha.2 <0.3.0-0 || >=0.2.3-alpha.3 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "identity"
+  },
+  {
+   "name": "@bananasoldier01/dsh-tidychat",
+   "version": "0.4.0",
+   "range": ">=0.2.0-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "session"
+  },
+  {
+   "name": "@bangbang-03/dsh-memory",
+   "version": "0.10.0",
+   "range": ">=0.2.0-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "memory"
+  },
+  {
+   "name": "dsh-plan-checkup",
+   "version": "0.1.1",
+   "range": ">=0.2.0-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "workflow"
+  },
+  {
+   "name": "@littlepress/dsh",
+   "version": "1.2.0",
+   "range": "0.2.2-rc.3 || 0.2.2-rc.5 || 0.2.3-alpha.3",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": [
+    "0.2.2-rc.3",
+    "0.2.2-rc.5"
+   ],
+   "category": "ui"
+  },
+  {
+   "name": "dsh-md-studio",
+   "version": "1.3.17",
+   "range": ">=0.2.2-rc.5 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "docs"
+  },
+  {
+   "name": "dsh-pane-find",
+   "version": "0.1.1",
+   "range": ">=0.2.2-rc.5 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-superagent-ptc",
+   "version": "0.1.12",
+   "range": ">=0.2.2-rc.5 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-token-tally",
+   "version": "0.2.2",
+   "range": ">=0.2.2-rc.5 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-threadlight",
+   "version": "0.1.0",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "docs"
+  },
+  {
+   "name": "dsh-watch-phone",
+   "version": "0.1.9",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "voice"
+  },
+  {
+   "name": "dsh-group-mode",
+   "version": "0.3.5",
+   "range": "0.2.2-rc.5",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-tm-guard",
+   "version": "0.2.10",
+   "range": ">=0.1.0-rc.1 <0.1.0 || >=0.1.0 <0.1.2-0 || >=0.1.2-0 <0.2.0-0 || >=0.2.0-0 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "security"
+  },
+  {
+   "name": "dsh-project-starter",
+   "version": "1.0.0",
+   "range": "0.2.2-rc.5",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "skill"
+  },
+  {
+   "name": "dsh-vibe-math",
+   "version": "2.8.5",
+   "range": ">=0.1.2-alpha.4 <0.1.3-0 || >=0.1.3-alpha.2 <0.1.5-0 || >=0.1.5-alpha.1 <0.1.6-0 || >=0.1.6-alpha.1 <0.1.7-0 || >=0.1.7-alpha.1 <0.2.0-0 || >=0.2.0-alpha.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-prompt-reforge",
+   "version": "0.3.0",
+   "range": ">=0.2.1-rc.1 <0.3.0-0 || >=0.2.2-0 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-umbrella-hive-theme",
+   "version": "1.1.0",
+   "range": ">=0.2.1-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "theme"
+  },
+  {
+   "name": "dsh-umbrella-theme",
+   "version": "1.0.2",
+   "range": ">=0.2.1-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "theme"
+  },
+  {
+   "name": "dsh-trading-workbench",
+   "version": "0.1.0",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-session-notifier",
+   "version": "1.0.3",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "notify"
+  },
+  {
+   "name": "dsh-quire",
+   "version": "0.2.0",
+   "range": "^0.2.3-alpha.3",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "@crosery/dsh-viewer",
+   "version": "0.3.7",
+   "range": ">=0.0.1-rc.0 <0.0.2-0 || >=0.1.0-rc.0 <0.1.1-0 || >=0.1.1-rc.0 <0.1.2-0 || >=0.1.2-alpha.0 <0.1.3-0 || >=0.1.3-alpha.0 <0.1.4-0 || >=0.1.5-alpha.0 <0.1.6-0 || >=0.1.6-alpha.0 <0.1.7-0 || >=0.1.7-alpha.0 <0.1.8-0 || >=0.2.0-rc.1 <0.2.1-0 || >=0.2.1-alpha.0 <0.2.2-0 || >=0.2.2-alpha.0 <0.2.3-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-depth-tool-gate",
+   "version": "0.20.0",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-moa-native",
+   "version": "4.6.5",
+   "range": ">=0.2.1-rc.3 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "agi"
+  },
+  {
+   "name": "dsh-soul-seed",
+   "version": "0.20.1",
+   "range": ">=0.2.1-rc.3 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "identity"
+  },
+  {
+   "name": "@dshj/dsh-oauth",
+   "version": "0.1.2",
+   "range": "^0.2.3-alpha.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "identity"
+  },
+  {
+   "name": "dsh-hide-update-badge",
+   "version": "1.0.1",
+   "range": ">=0.2.1-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-billing-bar",
+   "version": "0.1.3",
+   "range": ">=0.2.0-rc.1 <0.2.2 || >=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "usage"
+  },
+  {
+   "name": "dsh-bot-model-switch",
+   "version": "0.4.1",
+   "range": ">=0.2.1-0 <0.3.0-0 || >=0.2.2-alpha.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "model"
+  },
+  {
+   "name": "dsh-doc-router",
+   "version": "0.6.3",
+   "range": ">=0.2.0-rc.1 <0.3.0-0 || >=0.2.1-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "docs"
+  },
+  {
+   "name": "dsh-cache-monitor",
+   "version": "0.1.2",
+   "range": "0.2.2-rc.5",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "usage"
+  },
+  {
+   "name": "dsh-agent-foreman",
+   "version": "0.5.1",
+   "range": ">=0.2.1-rc.2 <0.3.0-0 || >=0.2.2-0 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-coding-time",
+   "version": "0.1.2",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "usage"
+  },
+  {
+   "name": "dsh-bundle-cursor-acp",
+   "version": "0.1.1",
+   "range": ">=0.2.0-rc.1 <0.2.1-0 || >=0.2.1-0 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "model"
+  },
+  {
+   "name": "dsh-cursor-dev",
+   "version": "0.12.15",
+   "range": "0.2.0-rc.1 || 0.2.0-rc.2 || 0.2.1-rc.1 || >=0.2.1-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": [
+    "0.2.0-rc.1",
+    "0.2.0-rc.2",
+    "0.2.1-rc.1"
+   ],
+   "category": "dev"
+  },
+  {
+   "name": "dsh-lark-studio",
+   "version": "1.5.2",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-syn-config",
+   "version": "0.8.14",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-file-context-menu",
+   "version": "0.4.0",
+   "range": "^0.2.1-rc.1",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "@hanxu131/dsh-zotero",
+   "version": "0.2.3",
+   "range": ">=0.2.3-alpha.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-plugin-sim",
+   "version": "0.2.1",
+   "range": ">=0.2.1-rc.3 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "memory"
+  },
+  {
+   "name": "dsh-error-lessons",
+   "version": "0.1.5",
+   "range": ">=0.2.2-rc.1 <0.2.3-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "memory"
+  },
+  {
+   "name": "dsh-comfy-suite",
+   "version": "1.6.4",
+   "range": ">=0.2.1-rc.5 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "vision"
+  },
+  {
+   "name": "dsh-pulse",
+   "version": "0.6.2",
+   "range": ">=0.2.0-rc.2 <0.3",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "usage"
+  },
+  {
+   "name": "dsh-jenkins-plugin",
+   "version": "0.2.0",
+   "range": ">=0.2.1-rc.3 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "dev"
+  },
+  {
+   "name": "@ethanyoq/dsh-invoice-downloader",
+   "version": "0.2.1",
+   "range": "0.2.1-rc.5 || >=0.2.2-rc.1 <=0.2.2-rc.5 || 0.2.3-alpha.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-prompt-lab",
+   "version": "1.2.1",
+   "range": ">=0.2.2-rc.2 <0.2.2-rc.6",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "session"
+  },
+  {
+   "name": "@tnnevol/dsh-codex-auth",
+   "version": "10.0.1",
+   "range": "0.3.0-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "identity"
+  },
+  {
+   "name": "@tnnevol/dsh-failover-search",
+   "version": "10.0.1",
+   "range": "0.3.0-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "@tnnevol/dsh-fnos",
+   "version": "10.0.1",
+   "range": "0.3.0-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "dev"
+  },
+  {
+   "name": "@tnnevol/dsh-midscene",
+   "version": "10.0.1",
+   "range": "0.3.0-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "@tnnevol/dsh-semi-ui-showcase",
+   "version": "10.0.1",
+   "range": "0.3.0-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "dev"
+  },
+  {
+   "name": "dsh-im-companion",
+   "version": "0.2.27",
+   "range": ">=0.1.2-alpha.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-preview-theme",
+   "version": "0.1.0",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "theme"
+  },
+  {
+   "name": "dsh-plugin-llm-balance",
+   "version": "0.4.3",
+   "range": "^0.2.0-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "usage"
+  },
+  {
+   "name": "dsh-rws-tarot",
+   "version": "0.4.1",
+   "range": ">=0.2.2-rc.1 <0.2.3",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "fun"
+  },
+  {
+   "name": "@gm-hz/agent-dag-workflow",
+   "version": "1.2.0",
+   "range": "0.2.0-rc.2 || 0.2.2-rc.5 || 0.2.3-alpha.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": [
+    "0.2.0-rc.2",
+    "0.2.2-rc.5"
+   ],
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-browser-favorites",
+   "version": "0.1.0",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-plugin-drag-reference",
+   "version": "0.1.3",
+   "range": ">=0.2.1-rc.5 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-agy-cli",
+   "version": "0.19.5",
+   "range": ">=0.2.2-rc.5 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "model"
+  },
+  {
+   "name": "gemus-dsh-plugin",
+   "version": "0.2.13",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "@spinejit/dsh-spinejit",
+   "version": "0.1.5",
+   "range": "^0.2.1-rc.2 || ^0.2.2-0 || ^0.2.3-0 || ^0.2.4-0 || ^0.2.5-0 || ^0.2.6-0 || ^0.2.7-0 || ^0.2.8-0 || ^0.2.9-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "session"
+  },
+  {
+   "name": "dsh-ace-music",
+   "version": "0.2.0",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "voice"
+  },
+  {
+   "name": "@gnanesh/dsh-menubar",
+   "version": "0.1.8",
+   "range": "^0.2.1-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-mqtt-tools",
+   "version": "0.3.15",
+   "range": ">=0.1.7-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-remote-local-plugin",
+   "version": "0.8.24",
+   "range": ">=0.2.2-rc.2 <0.3.0-0 || 0.3.0-rc.1",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "remote"
+  },
+  {
+   "name": "dsh-browserpaw",
+   "version": "5.2.0",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "browser"
+  },
+  {
+   "name": "dsh-linko",
+   "version": "0.1.0-alpha.2",
+   "range": "0.2.2-rc.5 || 0.2.3-alpha.3",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "workflow"
+  },
+  {
+   "name": "deepseek-ducktor",
+   "version": "0.2.4",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "skill"
+  },
+  {
+   "name": "dsh-state-notifier",
+   "version": "0.7.0",
+   "range": ">=0.2.0-rc.2 <0.3.0-0 || >=0.2.1-0 <0.3.0-0 || >=0.2.2-0 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "notify"
+  },
+  {
+   "name": "dsh-model-context-catalog",
+   "version": "0.6.0",
+   "range": ">=0.2.0-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "model"
+  },
+  {
+   "name": "dsh-jev-progress",
+   "version": "0.5.5",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-ark-stronghold",
+   "version": "0.1.2",
+   "range": "^0.2.0-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "fun"
+  },
+  {
+   "name": "@mpd-dsh/mpd",
+   "version": "0.22.0",
+   "range": ">=0.2.1-rc.5 <0.3.0-0 || 0.3.0-alpha.1 || 0.3.0-rc.1",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-reasoning-adapter",
+   "version": "0.1.0",
+   "range": "^0.2.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "model"
+  },
+  {
+   "name": "dsh-task-console",
+   "version": "0.24.0",
+   "range": ">=0.1.5-rc.1 <0.2.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-bilingual",
+   "version": "0.1.3",
+   "range": ">=0.2.1-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-herta",
+   "version": "0.1.11",
+   "range": ">=0.1.7-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "identity"
+  },
+  {
+   "name": "@hermitkit/dsh-hermitkit-channel-connector",
+   "version": "0.3.10",
+   "range": ">=0.2.0-0 <0.2.1-0 || >=0.2.1-0 <0.2.2-0 || >=0.2.2-0 <0.2.3-0 || >=0.2.3-0 <0.2.4-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "remote"
+  },
+  {
+   "name": "dsh-tvkt-vi",
+   "version": "0.5.2",
+   "range": "0.2.2-rc.2 || 0.2.2-rc.5",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": [
+    "0.2.2-rc.2",
+    "0.2.2-rc.5"
+   ],
+   "category": "docs"
+  },
+  {
+   "name": "dsh-little-widgets",
+   "version": "0.7.2",
+   "range": ">=0.2.2-rc.3 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "@cold777/dsh-takeover",
+   "version": "0.30.0",
+   "range": ">=0.2.0-rc.2 <0.2.1-0 || >=0.2.1-alpha.0 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "session"
+  },
+  {
+   "name": "dsh-mobile-connector",
+   "version": "0.1.36",
+   "range": "=0.2.2-rc.5 || =0.3.0-rc.1 || =0.3.0-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "remote"
+  },
+  {
+   "name": "dsh-redo",
+   "version": "0.8.0",
+   "range": "0.2.2-rc.5 || 0.3.0-rc.1 || 0.3.0-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": [
+    "0.2.2-rc.5",
+    "0.3.0-rc.1",
+    "0.3.0-rc.2"
+   ],
+   "category": "session"
+  },
+  {
+   "name": "dsh-onebot-genji",
+   "version": "0.18.0",
+   "range": ">=0.1.5-rc.1 <0.1.6-0 || >=0.1.6-alpha.1 <0.1.7-0 || >=0.1.7-alpha.1 <0.2.0-0 || >=0.2.0-rc.1 <0.3.0-0 || >=0.2.1-0 <0.3.0-0 || >=0.2.2-0 <0.2.3-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "notify"
+  },
+  {
+   "name": "dsh-eva-skins",
+   "version": "2.1.6",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "theme"
+  },
+  {
+   "name": "@huoweifang/dsh-ops-pro",
+   "version": "1.1.1",
+   "range": ">=0.2.2-rc.1 <0.2.3-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-egress-ghost",
+   "version": "1.1.0",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "security"
+  },
+  {
+   "name": "jacky-creator",
+   "version": "0.1.0-beta.9",
+   "range": "0.2.0-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-github-copilot-accounts",
+   "version": "0.3.8-dsh-0.2.2-rc.3",
+   "range": "^0.2.2-rc.1",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "usage"
+  },
+  {
+   "name": "dsh-command-code-review",
+   "version": "0.6.0",
+   "range": "^0.2.2-rc.4",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "git"
+  },
+  {
+   "name": "@jayyuen66/dsh-danger-guard",
+   "version": "0.1.26",
+   "range": "^0.2.3-alpha.4",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "security"
+  },
+  {
+   "name": "@jayyuen66/dsh-dir-prep-organize",
+   "version": "0.1.19",
+   "range": "^0.2.3-alpha.4",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "@jayyuen66/dsh-lesson-loop",
+   "version": "0.1.20",
+   "range": "^0.2.3-alpha.4",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "memory"
+  },
+  {
+   "name": "@jayyuen66/dsh-ocr-review",
+   "version": "0.1.26",
+   "range": "^0.2.3-alpha.4",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "git"
+  },
+  {
+   "name": "@jayyuen66/dsh-quality-gate",
+   "version": "0.1.17",
+   "range": "^0.2.3-alpha.4",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "dev"
+  },
+  {
+   "name": "@jayyuen66/dsh-session-rescue",
+   "version": "0.1.21",
+   "range": "^0.2.3-alpha.4",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "session"
+  },
+  {
+   "name": "@jayyuen66/dsh-zvec-grep",
+   "version": "0.1.25",
+   "range": "^0.2.3-alpha.4",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-plugin-dshm",
+   "version": "0.1.5",
+   "range": "0.2.1-rc.3 || 0.2.1-rc.5 || 0.2.2-rc.1",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": [
+    "0.2.1-rc.3",
+    "0.2.1-rc.5",
+    "0.2.2-rc.1"
+   ],
+   "category": "remote"
+  },
+  {
+   "name": "@jwbo6/dsh-rea",
+   "version": "7.0.0",
+   "range": "^0.1.5-rc.3 || ^0.2.0-rc.2 || ^0.2.1-rc.1 || ^0.2.2-rc.1 || ^0.2.3-alpha.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-dumate-provider",
+   "version": "1.7.0",
+   "range": ">=0.1.7-rc.1 <0.2.0-0 || >=0.2.0-rc.1 <0.2.1-0 || >=0.2.1-rc.1 <0.2.2-0 || >=0.2.2-alpha.1 <0.2.3-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "model"
+  },
+  {
+   "name": "dsh-workspaces-scroll",
+   "version": "0.1.3",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-theme-neo-brutalist",
+   "version": "0.1.0",
+   "range": ">=0.2.1-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "theme"
+  },
+  {
+   "name": "dsh-theme-stripe-style",
+   "version": "0.1.0",
+   "range": ">=0.2.1-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "theme"
+  },
+  {
+   "name": "@jiyr0119/dsh-plugin-starter",
+   "version": "0.6.0",
+   "range": ">=0.2.2-rc.5 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "dev"
+  },
+  {
+   "name": "dsh-github-search",
+   "version": "1.0.0",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-personal-model-picker",
+   "version": "1.1.7",
+   "range": ">=0.2.0-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-packer",
+   "version": "0.7.2",
+   "range": ">=0.2.0-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "codex-dsh-dispatch",
+   "version": "0.3.2",
+   "range": ">=0.2.2-rc.3 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-git-badge",
+   "version": "0.23.0",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "git"
+  },
+  {
+   "name": "dsh-windows-screenshot",
+   "version": "1.0.3",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-deepseek-chat-panel",
+   "version": "0.2.0",
+   "range": ">=0.2.1-rc.1 <0.2.2-0 || >=0.2.2-rc.1 <0.2.3-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "browser"
+  },
+  {
+   "name": "@aryacode/dsh-plugin-arya-computer-use",
+   "version": "1.0.18",
+   "range": ">=0.2.1-rc.3 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-hindsight-gui",
+   "version": "1.4.11",
+   "range": ">=0.2.2-rc.3 <0.2.3-0 || >=0.2.3-alpha.4 <0.2.4-0 || 0.3.0-alpha.1 || 0.3.0-rc.1 || 0.3.0-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": [
+    "0.3.0-rc.1",
+    "0.3.0-rc.2"
+   ],
+   "category": "memory"
+  },
+  {
+   "name": "dsh-opendesign-corouter",
+   "version": "0.3.7",
+   "range": ">=0.2.1-rc.3 <0.2.2-0 || >=0.2.2-0 <0.3.0-0 || 0.2.3-alpha.4 || 0.3.0-alpha.1 || 0.3.0-rc.1 || 0.3.0-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": [
+    "0.3.0-rc.1",
+    "0.3.0-rc.2"
+   ],
+   "category": "model"
+  },
+  {
+   "name": "dsh-snap-line",
+   "version": "1.4.0",
+   "range": "^0.2.0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-btw-marginalia",
+   "version": "0.2.2",
+   "range": ">=0.2.1-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-live-terminal",
+   "version": "1.3.2",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-skill-prompt-injector",
+   "version": "0.2.0",
+   "range": ">=0.2.1-rc.3 <0.2.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "@leaf233/dsh-model-gateway",
+   "version": "1.2.2",
+   "range": "0.1.2-rc.1 || ^0.1.5-rc.2 || ^0.1.6-alpha.1 || ^0.1.7-alpha.1 || ^0.2.0-rc.1",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "model"
+  },
+  {
+   "name": "dsh-hero-theme",
+   "version": "0.2.16",
+   "range": "^0.2.2-rc.1",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "theme"
+  },
+  {
+   "name": "dsh-neu-theme",
+   "version": "0.2.0",
+   "range": "^0.2.0-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "theme"
+  },
+  {
+   "name": "dsh-scholar-digest",
+   "version": "0.1.6",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "skill"
+  },
+  {
+   "name": "@libraqg/dsh-memories",
+   "version": "0.1.0",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "memory"
+  },
+  {
+   "name": "ultra-documents",
+   "version": "0.2.0",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "docs"
+  },
+  {
+   "name": "dsh-enter-newline",
+   "version": "1.6.0",
+   "range": ">=0.2.2-rc.5 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-magpie-hub",
+   "version": "0.2.10",
+   "range": ">=0.2.0-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "model"
+  },
+  {
+   "name": "dsh-jump",
+   "version": "0.3.0",
+   "range": ">=0.2.0-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-plugin-heartbeat",
+   "version": "0.8.1",
+   "range": "^0.2.1-rc.5 || ^0.2.2-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-lean-context",
+   "version": "0.1.2",
+   "range": "0.2.2-rc.1",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "@lovedolove/veyra",
+   "version": "0.9.5",
+   "range": ">=0.1.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "memory"
+  },
+  {
+   "name": "dsh-command-context",
+   "version": "0.4.6",
+   "range": ">=0.2.1-rc.5 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "usage"
+  },
+  {
+   "name": "@lovenndme/dsh-skill-panel",
+   "version": "0.1.3",
+   "range": ">=0.2.1-rc.5 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "skill"
+  },
+  {
+   "name": "@lovenndme/dsh-workspace-memory",
+   "version": "0.8.5",
+   "range": ">=0.2.1-rc.5 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "memory"
+  },
+  {
+   "name": "dsh-trip-agent",
+   "version": "1.0.1",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-inkvault",
+   "version": "0.3.1",
+   "range": ">=0.2.1-rc.2 <0.2.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "memory"
+  },
+  {
+   "name": "dsh-workspace-gate",
+   "version": "0.1.1",
+   "range": "^0.2.1-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-gokifu-compact",
+   "version": "1.20.1",
+   "range": "^0.2.0-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "memory"
+  },
+  {
+   "name": "dsh-second-look",
+   "version": "0.1.6",
+   "range": ">=0.2.1-rc.5 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "security"
+  },
+  {
+   "name": "dsh-insurance-advisor",
+   "version": "0.1.0",
+   "range": ">=0.2.1-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-better-classifier",
+   "version": "0.2.2",
+   "range": "0.2.2-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "session"
+  },
+  {
+   "name": "dsh-ai-session-title",
+   "version": "0.4.6",
+   "range": "^0.2.1-rc.3",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "session"
+  },
+  {
+   "name": "dsh-rea-gp",
+   "version": "0.1.0",
+   "range": "^0.2.2-rc.1",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "skill"
+  },
+  {
+   "name": "dsh-cloud-backup",
+   "version": "0.1.145",
+   "range": ">=0.2.0-0 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-better-notice",
+   "version": "5.3.8",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "notify"
+  },
+  {
+   "name": "dsh-better-setting-page",
+   "version": "0.1.10",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-toolfold",
+   "version": "0.1.10",
+   "range": ">=0.1.2-rc.1 <0.1.3 || >=0.1.5-rc.1 <0.1.6",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-app-controls",
+   "version": "0.6.0",
+   "range": "^0.2.2-rc.1",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-powertools",
+   "version": "0.6.1",
+   "range": "0.3.0-rc.1 || 0.2.3-alpha.2 || 0.2.2-rc.5",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": [
+    "0.3.0-rc.1",
+    "0.2.2-rc.5"
+   ],
+   "category": "tools"
+  },
+  {
+   "name": "dsh-visual",
+   "version": "0.1.1",
+   "range": ">=0.1.0-rc.1 <0.2.0-0 || >=0.2.0-rc.1 <0.3.0-0 || >=0.2.1-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-plugin-star-radar",
+   "version": "3.2.0",
+   "range": ">=0.2.0-rc.1 <0.3.0-0 || >=0.2.1-0 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "market"
+  },
+  {
+   "name": "@morsewayne/dsh-agy-acp",
+   "version": "2.6.2",
+   "range": "^0.2.3-alpha.4",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "model"
+  },
+  {
+   "name": "dsh-octopus",
+   "version": "3.0.3",
+   "range": "0.3.0-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "agi"
+  },
+  {
+   "name": "@morsewayne/dsh-permission",
+   "version": "0.2.0",
+   "range": "0.2.3-alpha.3",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "security"
+  },
+  {
+   "name": "dsh-composer-assistant",
+   "version": "0.4.1",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-plugin-remote-access",
+   "version": "1.6.2",
+   "range": "^0.2.1-rc.1",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "remote"
+  },
+  {
+   "name": "dsh-feiyu-memgate",
+   "version": "0.5.2",
+   "range": ">=0.2.0-rc.1 <0.2.1-0 || >=0.2.1-alpha.1 <0.2.2-0 || >=0.2.2-alpha.1 <0.2.3-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "memory"
+  },
+  {
+   "name": "muche-dsh-plugin",
+   "version": "0.8.16",
+   "range": "0.2.3-alpha.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "agi"
+  },
+  {
+   "name": "dsh-voice-realtime",
+   "version": "0.1.0",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "voice"
+  },
+  {
+   "name": "@nanchengyezi/dsh-envdoctor",
+   "version": "0.2.3",
+   "range": ">=0.2.1-rc.1 <0.2.2-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "@nanoshiki/dsh-anki",
+   "version": "2.3.2",
+   "range": "^0.2.1-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-subagent-arg-guard",
+   "version": "0.3.9",
+   "range": ">=0.2.2-rc.1 <0.3.0-0 || 0.2.3-alpha.1 || 0.2.3-alpha.2 || 0.2.3-alpha.3 || 0.2.3-alpha.4 || 0.3.0-rc.1",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "security"
+  },
+  {
+   "name": "@neptune810/dsh-model-router",
+   "version": "1.1.2",
+   "range": ">=0.1.7-rc.2 <0.2.0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "model"
+  },
+  {
+   "name": "plugin-patch-keeper",
+   "version": "0.1.0",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "dev"
+  },
+  {
+   "name": "@nicematrix/omnifire-dsh-plugin",
+   "version": "0.1.1",
+   "range": ">=0.2.3-alpha.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-tavily-mcp",
+   "version": "0.1.2",
+   "range": ">=0.2.1-rc.2 <0.3.0-0 || >=0.2.2-0 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-rewind-chat",
+   "version": "0.9.1",
+   "range": "0.3.0-rc.2 || 0.3.0-rc.1 || >=0.2.2-rc.2 <=0.2.2-rc.5",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": [
+    "0.3.0-rc.2",
+    "0.3.0-rc.1"
+   ],
+   "category": "session"
+  },
+  {
+   "name": "dsh-codexlike-projectless",
+   "version": "2.0.0",
+   "range": "0.2.2-rc.5",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "session"
+  },
+  {
+   "name": "dsh-nonead-prompt-recall",
+   "version": "0.8.14",
+   "range": ">=0.2.1-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-session-rollover",
+   "version": "1.2.1",
+   "range": "0.2.1-rc.5 || >=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "session"
+  },
+  {
+   "name": "dsh-todo-progress",
+   "version": "1.2.3",
+   "range": "0.2.1-rc.5 || >=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-plugin-deploy",
+   "version": "0.2.2",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "dev"
+  },
+  {
+   "name": "dsh-ledger-watch",
+   "version": "0.3.1",
+   "range": ">=0.1.7-rc.2 <0.2.0-0 || >=0.2.0-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "memory"
+  },
+  {
+   "name": "@opsingularity/dsh-turn-recycle",
+   "version": "2.2.4",
+   "range": ">=0.2.1-rc.5 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "session"
+  },
+  {
+   "name": "dsh-vault",
+   "version": "1.10.76",
+   "range": "^0.2.3-alpha.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "security"
+  },
+  {
+   "name": "dsh-presets-plan-native-act-ptc",
+   "version": "0.1.4",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-plugin-agentos",
+   "version": "0.22.0",
+   "range": ">=0.2.1-rc.3 <0.2.2-0 || >=0.2.2-rc.0 <0.2.3-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "model"
+  },
+  {
+   "name": "@rivus/dsh-estela",
+   "version": "0.4.0",
+   "range": ">=0.2.2-rc.5 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "session"
+  },
+  {
+   "name": "dsh-allow",
+   "version": "0.4.0",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "security"
+  },
+  {
+   "name": "dsh-subagent-antigravity",
+   "version": "0.1.0",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-prompt-assembler",
+   "version": "1.1.2",
+   "range": ">=0.2.1-rc.2 <0.2.2-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "session"
+  },
+  {
+   "name": "pmp-dsh-tavern",
+   "version": "3.0.5",
+   "range": ">=0.2.1-rc.2 <0.2.2-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "fun"
+  },
+  {
+   "name": "dsh-replay-reset",
+   "version": "0.1.3",
+   "range": "0.2.2-rc.1",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "session"
+  },
+  {
+   "name": "dsh-session-link",
+   "version": "0.2.5",
+   "range": "^0.1.7-rc.1 || ^0.2.0-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "session"
+  },
+  {
+   "name": "dsh-mcp-context7",
+   "version": "0.3.0",
+   "range": ">=0.1.5-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "docs"
+  },
+  {
+   "name": "dsh-mcp-firecrawl",
+   "version": "0.3.0",
+   "range": ">=0.1.5-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "browser"
+  },
+  {
+   "name": "@pymodel/dsh-tavily",
+   "version": "0.4.0",
+   "range": ">=0.1.5-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "browser"
+  },
+  {
+   "name": "@qwqbig/dsh-archive-delete",
+   "version": "0.0.10",
+   "range": "0.2.1-rc.3 || 0.2.1-rc.5 || 0.2.2-rc.3 || 0.2.2-rc.5 || 0.3.0-rc.1",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": [
+    "0.2.1-rc.3",
+    "0.2.1-rc.5",
+    "0.2.2-rc.3",
+    "0.2.2-rc.5",
+    "0.3.0-rc.1"
+   ],
+   "category": "session"
+  },
+  {
+   "name": "dsh-qwenwork-connector",
+   "version": "0.2.1",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "model"
+  },
+  {
+   "name": "dsh-aside-note",
+   "version": "1.2.2",
+   "range": ">=0.2.1-alpha.3 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "@rainybox/dsh-computer-control",
+   "version": "0.1.0",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "@rainybox/dsh-session-delete",
+   "version": "1.1.0",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "session"
+  },
+  {
+   "name": "@rainybox/dsh-session-repair",
+   "version": "0.1.0",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "session"
+  },
+  {
+   "name": "@rainybox/dsh-vision-relay",
+   "version": "0.1.1",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "vision"
+  },
+  {
+   "name": "dsh-brief-session-title",
+   "version": "0.2.2",
+   "range": ">=0.2.1-0 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "session"
+  },
+  {
+   "name": "dsh-tree-view",
+   "version": "1.3.1",
+   "range": ">=0.1.5-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "session"
+  },
+  {
+   "name": "dsh-daicat-pet",
+   "version": "0.1.0",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "@ryuu-64/dsh-session-tools",
+   "version": "0.11.2",
+   "range": "0.2.0-rc.2 || 0.2.1-rc.2 || 0.2.2-rc.1 || 0.2.2-rc.3 || 0.2.2-rc.5 || 0.3.0-rc.1 || 0.3.0-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": [
+    "0.2.0-rc.2",
+    "0.2.1-rc.2",
+    "0.2.2-rc.1",
+    "0.2.2-rc.3",
+    "0.2.2-rc.5",
+    "0.3.0-rc.1",
+    "0.3.0-rc.2"
+   ],
+   "category": "session"
+  },
+  {
+   "name": "dsh-notice-center",
+   "version": "1.4.2",
+   "range": ">=0.1.7-rc.2 <0.2.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "notify"
+  },
+  {
+   "name": "dsh-token-viz",
+   "version": "1.1.3",
+   "range": ">=0.2.2-rc.5 <0.3.0-0 || 0.3.0-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "usage"
+  },
+  {
+   "name": "dsh-science-plugin",
+   "version": "0.15.1",
+   "range": ">=0.2.2-rc.3 <0.2.3-0 || >=0.2.3-alpha.2 <0.2.4-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-science-review",
+   "version": "0.4.1",
+   "range": ">=0.2.2-rc.5 <0.2.3-0 || >=0.2.3-alpha.2 <0.2.4-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-billing-stats",
+   "version": "1.1.2",
+   "range": ">=0.2.0-rc.2 <0.2.1",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "usage"
+  },
+  {
+   "name": "dsh-event-fix",
+   "version": "0.3.2",
+   "range": ">=0.2.0-rc.2 <0.2.1",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "usage"
+  },
+  {
+   "name": "dsh-plugin-polish",
+   "version": "0.1.1",
+   "range": ">=0.2.0-rc.2 <0.2.1",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-memory-shield",
+   "version": "0.1.16",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "memory"
+  },
+  {
+   "name": "dsh-decisions-board",
+   "version": "0.4.0",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-plugin-deepsearch",
+   "version": "0.2.0",
+   "range": ">=0.1.7-rc.1 <0.2.0 || >=0.2.0-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "@jhcai11/oh-my-dsh",
+   "version": "0.1.9",
+   "range": "^0.2.1-rc.5",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "workflow"
+  },
+  {
+   "name": "@sieuno/dsh-native-collab",
+   "version": "0.5.0",
+   "range": "=0.3.0-rc.1",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-astro-plan",
+   "version": "0.4.37",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-offwork",
+   "version": "1.2.6",
+   "range": ">=0.2.1-rc.5 <0.3.0-0 || 0.3.0-rc.1",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-input-assistant",
+   "version": "0.1.5",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-session-smart-rename",
+   "version": "0.3.4",
+   "range": ">=0.2.2-0 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "session"
+  },
+  {
+   "name": "dsh-find-session",
+   "version": "0.1.4",
+   "range": ">=0.2.1-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "session"
+  },
+  {
+   "name": "dsh-human-wait",
+   "version": "0.2.6",
+   "range": ">=0.2.1-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "dev"
+  },
+  {
+   "name": "dsh-subagent-route",
+   "version": "1.0.3",
+   "range": ">=0.2.1-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "model"
+  },
+  {
+   "name": "dsh-team-limits",
+   "version": "2.2.0",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "dev"
+  },
+  {
+   "name": "dsh-subagent-control",
+   "version": "1.1.1",
+   "range": ">=0.2.1-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-plugin-rollout-scout",
+   "version": "1.9.5",
+   "range": ">=0.2.0-rc.2 <0.3.0-0 || 0.2.1-rc.2 || 0.2.1-rc.5 || 0.2.2-rc.1 || 0.2.2-rc.3 || 0.2.2-rc.4 || 0.2.2-rc.5 || 0.2.3-alpha.1 || 0.2.3-alpha.2 || 0.2.3-alpha.3",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": [
+    "0.2.1-rc.2",
+    "0.2.1-rc.5",
+    "0.2.2-rc.1",
+    "0.2.2-rc.3",
+    "0.2.2-rc.4",
+    "0.2.2-rc.5"
+   ],
+   "category": "model"
+  },
+  {
+   "name": "dsh-fast-pdf",
+   "version": "0.3.2",
+   "range": ">=0.2.0-0 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "@stmol/dsh-prompt-lib",
+   "version": "1.0.2",
+   "range": ">=0.2.2-rc.5 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "session"
+  },
+  {
+   "name": "dsh-plugin-logicmargin",
+   "version": "0.9.19",
+   "range": "0.2.2-rc.1",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-minimax-voice",
+   "version": "0.2.1",
+   "range": ">=0.2.0 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "voice"
+  },
+  {
+   "name": "dsh-trackpad-zoom",
+   "version": "0.1.1",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-smart-selection-translate",
+   "version": "0.1.2",
+   "range": "^0.2.0-rc.1",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-hide-workspaces",
+   "version": "1.0.1",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-prompt-library",
+   "version": "1.0.0",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-whale-musume",
+   "version": "2.5.3",
+   "range": ">=0.1.0-rc.6 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "fun"
+  },
+  {
+   "name": "dsh-ops",
+   "version": "0.5.8",
+   "range": "0.3.0-alpha.1 || 0.3.0-rc.1 || 0.3.0-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": [
+    "0.3.0-rc.1",
+    "0.3.0-rc.2"
+   ],
+   "category": "tools"
+  },
+  {
+   "name": "dsh-better-choice",
+   "version": "1.2.3",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-image-formats",
+   "version": "0.1.1",
+   "range": ">=0.2.1-rc.5 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "vision"
+  },
+  {
+   "name": "dsh-opencode-go-router",
+   "version": "0.7.1",
+   "range": ">=0.2.1-rc.5 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "model"
+  },
+  {
+   "name": "dsh-sidebar-row-menu",
+   "version": "1.13.2",
+   "range": ">=0.2.1-rc.5 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "@dsh-llsa/web-collab",
+   "version": "0.2.2",
+   "range": "0.2.2-rc.1",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-cloudq",
+   "version": "0.5.0",
+   "range": ">=0.2.0-0 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "skill"
+  },
+  {
+   "name": "tdsh-emoji",
+   "version": "0.3.0",
+   "range": "0.2.0-rc.2 || 0.2.1-alpha.1 || 0.2.1-alpha.2 || 0.2.1-alpha.3 || 0.2.1-alpha.4 || 0.2.1-alpha.5 || 0.2.1-rc.1 || 0.2.1-rc.2 || 0.2.1-rc.3",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": [
+    "0.2.0-rc.2",
+    "0.2.1-rc.1",
+    "0.2.1-rc.2",
+    "0.2.1-rc.3"
+   ],
+   "category": "fun"
+  },
+  {
+   "name": "dsh-kaomoji",
+   "version": "0.3.0",
+   "range": "0.2.0-rc.2 || 0.2.1-alpha.1 || 0.2.1-alpha.2 || 0.2.1-alpha.3 || 0.2.1-alpha.4 || 0.2.1-alpha.5 || 0.2.1-rc.1 || 0.2.1-rc.2 || 0.2.1-rc.3",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": [
+    "0.2.0-rc.2",
+    "0.2.1-rc.1",
+    "0.2.1-rc.2",
+    "0.2.1-rc.3"
+   ],
+   "category": "fun"
+  },
+  {
+   "name": "@tianbuyu-wwx/dsh-formatforge",
+   "version": "3.0.0",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-diy-workflow",
+   "version": "0.2.2",
+   "range": "0.2.2-rc.1",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-jot",
+   "version": "0.2.14",
+   "range": "^0.2.0-rc.2 || ^0.2.1-alpha.1",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-plugin-bridge",
+   "version": "0.5.2",
+   "range": ">=0.1.0-rc.7 <0.2.0-0 || 0.2.0-rc.2 || >=0.2.1-alpha.1 <0.2.2-0 || >=0.2.2-alpha <0.2.3-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "session"
+  },
+  {
+   "name": "dsh-retry",
+   "version": "1.2.0",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "session"
+  },
+  {
+   "name": "dsh-voice-input-ru",
+   "version": "0.1.1",
+   "range": ">=0.2.1-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "voice"
+  },
+  {
+   "name": "dsh-workspace-tints",
+   "version": "1.0.0",
+   "range": "^0.2.1-rc.5",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "@venshell/dsh-workbuddy-connect",
+   "version": "0.8.4",
+   "range": ">=0.2.1-rc.3 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "model"
+  },
+  {
+   "name": "dsh-whale-voyage",
+   "version": "0.1.3",
+   "range": ">=0.2.1-rc.5 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "fun"
+  },
+  {
+   "name": "dsh-year-report",
+   "version": "0.1.1",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "usage"
+  },
+  {
+   "name": "dsh-deephub-share",
+   "version": "0.0.21",
+   "range": "^0.2.0-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "session"
+  },
+  {
+   "name": "dsh-pet-eyes",
+   "version": "0.3.0",
+   "range": "0.2.1-rc.5",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "vision"
+  },
+  {
+   "name": "dsh-tidal-memory",
+   "version": "1.0.3",
+   "range": "0.2.2-rc.5",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "memory"
+  },
+  {
+   "name": "dsh-pomodoro-box",
+   "version": "1.2.4",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-quota-cordis",
+   "version": "0.8.0",
+   "range": ">=0.2.2-rc.1 <0.2.3-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "usage"
+  },
+  {
+   "name": "dsh-web-search-yuanbao",
+   "version": "0.2.2-rc.5",
+   "range": ">=0.2.1-rc.2 <=0.2.2-rc.5 || 0.2.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "browser"
+  },
+  {
+   "name": "dsh-recycle-bin",
+   "version": "1.4.1",
+   "range": "0.2.0-rc.1 || 0.2.0-rc.2 || 0.2.1-rc.1 || 0.2.1-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": [
+    "0.2.0-rc.1",
+    "0.2.0-rc.2",
+    "0.2.1-rc.1",
+    "0.2.1-rc.2"
+   ],
+   "category": "session"
+  },
+  {
+   "name": "@whiteplusms/dsh-redis",
+   "version": "0.1.3",
+   "range": "0.2.2-rc.1 || 0.2.2-rc.5",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": [
+    "0.2.2-rc.1",
+    "0.2.2-rc.5"
+   ],
+   "category": "tools"
+  },
+  {
+   "name": "@wilshi/dsh-agent-deck",
+   "version": "0.2.0",
+   "range": ">=0.1.5-rc.3 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-context-graph",
+   "version": "0.17.1",
+   "range": ">=0.2.1-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "memory"
+  },
+  {
+   "name": "@wisdoverse/dsh-inline-media-viewer",
+   "version": "1.0.16",
+   "range": ">=0.1.7-rc.2 <=0.2.2-rc.5 || 0.2.3-alpha.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "session"
+  },
+  {
+   "name": "@wisdoverse/dsh-skills-manager",
+   "version": "1.0.10",
+   "range": ">=0.1.1-rc.2 <0.1.2 || >=0.1.2-alpha.3 <0.2.0-0 || >=0.1.3-alpha.1 <0.2.0-0 || 0.2.0-rc.2 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.5 || 0.2.2-rc.1 || 0.2.2-rc.3 || 0.2.2-rc.5 || 0.2.3-alpha.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": [
+    "0.2.0-rc.2",
+    "0.2.1-rc.2",
+    "0.2.1-rc.3",
+    "0.2.1-rc.5",
+    "0.2.2-rc.1",
+    "0.2.2-rc.3",
+    "0.2.2-rc.5"
+   ],
+   "category": "skill"
+  },
+  {
+   "name": "@wuxiaomu/dsh-quick-reply",
+   "version": "1.0.0",
+   "range": ">=0.1.0-rc.6 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-opencode-xdbridge",
+   "version": "0.1.0",
+   "range": ">=0.1.1-rc.1 <0.2.0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "model"
+  },
+  {
+   "name": "@xmoon76/dsh-pi-tui",
+   "version": "0.6.0",
+   "range": ">=0.2.2-rc.3 <0.2.3-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-prompt-easymanager",
+   "version": "0.3.9",
+   "range": ">=0.1.7-rc.2 <0.2.0-0 || >=0.2.0-rc.1 <0.2.1-0 || >=0.2.1-alpha.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "session"
+  },
+  {
+   "name": "@xiao-53/dsh-mindmap",
+   "version": "0.4.9",
+   "range": ">=0.2.2-alpha.3 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-cross-session-agent-pre",
+   "version": "0.2.0-rc.2.7",
+   "range": "0.2.0-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "session"
+  },
+  {
+   "name": "dsh-self-review",
+   "version": "0.4.2",
+   "range": "=0.2.1-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "usage"
+  },
+  {
+   "name": "dsh-md-notes",
+   "version": "0.13.0",
+   "range": ">=0.1.5-rc.2 <0.1.6",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "memory"
+  },
+  {
+   "name": "dsh-output-budget",
+   "version": "0.2.2",
+   "range": "^0.2.3-alpha.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-session-brief",
+   "version": "0.2.0",
+   "range": "^0.2.3-alpha.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "session"
+  },
+  {
+   "name": "dsh-scoped-rules",
+   "version": "1.0.1",
+   "range": "^0.2.2-rc.5",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "memory"
+  },
+  {
+   "name": "@yornni/dsh-session-delete",
+   "version": "1.0.2",
+   "range": ">=0.2.2-0 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "session"
+  },
+  {
+   "name": "@yornni/dsh-session-unfold",
+   "version": "0.14.1",
+   "range": ">=0.2.2-0 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "session"
+  },
+  {
+   "name": "dsh-theone",
+   "version": "0.4.7",
+   "range": ">=0.2.0-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "session"
+  },
+  {
+   "name": "dsh-tutorflow",
+   "version": "0.2.1",
+   "range": ">=0.2.0-0 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-orivii",
+   "version": "1.2.0",
+   "range": "^0.2.1-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "agi"
+  },
+  {
+   "name": "dsh-github-repo-search",
+   "version": "1.4.1",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-master",
+   "version": "0.2.7",
+   "range": ">=0.2.1-rc.5 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "workflow"
+  },
+  {
+   "name": "wishos-plan-book",
+   "version": "0.2.1",
+   "range": ">=0.2.1-rc.2 <0.2.2-0 || >=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "skill"
+  },
+  {
+   "name": "@zoria-lind/dsh-ecolink-adapter",
+   "version": "1.1.1",
+   "range": "0.2.2-rc.1",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "memory"
+  },
+  {
+   "name": "dsh-compact-saviour",
+   "version": "0.2.9",
+   "range": ">=0.2.1-rc.1 <0.2.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "session"
+  },
+  {
+   "name": "dsh-cua-drive",
+   "version": "0.2.2",
+   "range": ">=0.2.1-rc.1 <0.2.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-dragndrop-attachments",
+   "version": "1.3.2",
+   "range": ">=0.2.0-rc.2 <0.2.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-web-search-firecrawl",
+   "version": "0.1.6",
+   "range": ">=0.2.1-rc.1 <0.2.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "browser"
+  },
+  {
+   "name": "dsh-messaging-gateway",
+   "version": "0.2.5",
+   "range": ">=0.2.1-rc.1 <0.2.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "notify"
+  },
+  {
+   "name": "dsh-notch-focus",
+   "version": "0.1.5",
+   "range": ">=0.2.1-rc.1 <0.2.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "notify"
+  },
+  {
+   "name": "dsh-notch",
+   "version": "0.3.8",
+   "range": ">=0.2.1-rc.1 <0.2.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "notify"
+  },
+  {
+   "name": "dsh-oauth-login",
+   "version": "0.2.10",
+   "range": ">=0.2.0-rc.2 <0.2.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "model"
+  },
+  {
+   "name": "pstack-dsh",
+   "version": "0.2.5",
+   "range": ">=0.2.1-rc.1 <0.2.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-bilibili_video-study_buddy",
+   "version": "0.1.5",
+   "range": ">=0.2.0-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-subscription-agents",
+   "version": "1.5.0",
+   "range": ">=0.2.2-rc.3 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "model"
+  },
+  {
+   "name": "dsh-message-actions",
+   "version": "0.2.9",
+   "range": "^0.2.2-rc.1",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "session"
+  },
+  {
+   "name": "dsh-go-printable-doc",
+   "version": "1.1.0",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "docs"
+  },
+  {
+   "name": "dsh-workspace-optimize",
+   "version": "0.2.2",
+   "range": ">=0.2.0 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "@alb233/dsh-error-monitor",
+   "version": "1.7.0",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "session"
+  },
+  {
+   "name": "dsh-visual-interactive-engine",
+   "version": "0.32.0",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-tg-bridge",
+   "version": "1.55.13",
+   "range": ">=0.2.1-rc.2 <0.3.0-0 || >=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "remote"
+  },
+  {
+   "name": "@alpacachen/dsh-kanban",
+   "version": "1.14.1",
+   "range": "0.3.0-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "workflow"
+  },
+  {
+   "name": "@apolenkov/dsh-provider-proxy",
+   "version": "0.3.0",
+   "range": "^0.2.1-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "model"
+  },
+  {
+   "name": "dsh-skills-space",
+   "version": "0.2.2",
+   "range": ">=0.2.2-rc.1 <0.2.3-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "skill"
+  },
+  {
+   "name": "@ash-qw/dsh-theme-prts",
+   "version": "5.1.0",
+   "range": "0.3.0-rc.1 || 0.3.0-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": [
+    "0.3.0-rc.1",
+    "0.3.0-rc.2"
+   ],
+   "category": "theme"
+  },
+  {
+   "name": "dsh-gemini-image",
+   "version": "0.2.2",
+   "range": ">=0.2.0-rc.1 <0.3.0-0 || >=0.2.2-0 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "vision"
+  },
+  {
+   "name": "dsh-quota-card",
+   "version": "0.3.0",
+   "range": ">=0.2.2-0 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "usage"
+  },
+  {
+   "name": "dsh-conversation-completion-reminder",
+   "version": "1.0.1",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "notify"
+  },
+  {
+   "name": "dsh-model-groups",
+   "version": "0.3.11",
+   "range": "0.2.2-rc.1",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "model"
+  },
+  {
+   "name": "dsh-claude-compat",
+   "version": "2.0.2",
+   "range": ">=0.2.2-rc.5 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "dev"
+  },
+  {
+   "name": "@bigbrain-work/dsh-plugin-shiliu-ai",
+   "version": "0.1.1",
+   "range": ">=0.2.2-rc.1 <=0.2.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-token-burn",
+   "version": "0.1.2",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "usage"
+  },
+  {
+   "name": "@bitqyh/dsh-codex-bridge",
+   "version": "0.1.1",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "session"
+  },
+  {
+   "name": "@bittersmilezzz/dsh-model-selector",
+   "version": "0.4.3",
+   "range": "^0.2.1-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "@bittersmilezzz/dsh-notify",
+   "version": "0.4.5",
+   "range": "^0.2.1-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "notify"
+  },
+  {
+   "name": "dsh-comfyui-rp",
+   "version": "0.2.15",
+   "range": ">=0.2.0 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-context-zip",
+   "version": "0.1.10",
+   "range": ">=0.1.5-rc.2 <0.2.0-0 || >=0.2.0-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "memory"
+  },
+  {
+   "name": "dsh-longterm-memory",
+   "version": "0.5.0",
+   "range": ">=0.2.1-rc.3 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "memory"
+  },
+  {
+   "name": "dsh-session-rehome",
+   "version": "0.2.0",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "session"
+  },
+  {
+   "name": "dsh-perch",
+   "version": "0.6.2",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "identity"
+  },
+  {
+   "name": "dsh-checkpoint-dock",
+   "version": "0.2.4",
+   "range": ">=0.2.2-rc.1 <0.2.3-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-work-eta",
+   "version": "1.0.0",
+   "range": ">=0.2.2-rc.3 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "workflow"
+  },
+  {
+   "name": "@captainyufei/dsh-dock",
+   "version": "0.3.17",
+   "range": "0.2.1-rc.5 || >=0.2.2-rc.1 <0.2.3-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-remote-console",
+   "version": "0.14.0",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "remote"
+  },
+  {
+   "name": "@cccuuuhhh/dsh-skill-groups",
+   "version": "0.1.7",
+   "range": ">=0.2.0-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "skill"
+  },
+  {
+   "name": "dsh-better-file-viewer",
+   "version": "0.1.22",
+   "range": ">=0.2.2-rc.5 <0.3.0-0 || 0.3.0-rc.1",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "@zzchen/dsh-go-adb-link",
+   "version": "1.3.4",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-plugin-codemap",
+   "version": "0.12.1",
+   "range": ">=0.2.1-rc.5 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "docs"
+  },
+  {
+   "name": "dsh-skill-runner",
+   "version": "0.1.6",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "skill"
+  },
+  {
+   "name": "@chengzhao-dev/dsh-quarto-book",
+   "version": "0.6.31",
+   "range": ">=0.2.1-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "docs"
+  },
+  {
+   "name": "@chenhao6682108/dsh-skill-xiaohongshu-publish",
+   "version": "0.1.1",
+   "range": ">=0.1.2-rc.1 <0.2.0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "skill"
+  },
+  {
+   "name": "dsh-world",
+   "version": "0.8.11",
+   "range": ">=0.2.1-rc.2 <0.3.0-0 || >=0.2.2-rc.1 <0.3.0-0 || 0.3.0-rc.1 || 0.3.0-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": [
+    "0.3.0-rc.1",
+    "0.3.0-rc.2"
+   ],
+   "category": "agi"
+  },
+  {
+   "name": "dsh-2-atoll-notice",
+   "version": "0.1.1",
+   "range": ">=0.2.1-rc.5 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "notify"
+  },
+  {
+   "name": "dsh-image-designer",
+   "version": "0.1.3",
+   "range": ">=0.2.1-rc.5 <0.2.2-0 || >=0.2.2-alpha.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "vision"
+  },
+  {
+   "name": "dsh-image-editor",
+   "version": "0.2.0",
+   "range": ">=0.2.1-rc.5 <0.2.2-0 || >=0.2.2-alpha.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "vision"
+  },
+  {
+   "name": "@dsh-electron/dsh-plugin-git",
+   "version": "0.2.15",
+   "range": "0.2.2-rc.5 || 0.3.0-rc.1",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": [
+    "0.2.2-rc.5",
+    "0.3.0-rc.1"
+   ],
+   "category": "git"
+  },
+  {
+   "name": "dsh-soul-memory",
+   "version": "0.4.34",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "memory"
+  },
+  {
+   "name": "dsh-sidebar-wallet",
+   "version": "0.2.8",
+   "range": ">=0.2.1-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "usage"
+  },
+  {
+   "name": "openpals",
+   "version": "0.2.9",
+   "range": ">=0.2.2-0 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-guard-degen",
+   "version": "0.1.1",
+   "range": ">=0.1.6-alpha.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-jp-vocab",
+   "version": "1.2.0",
+   "range": "^0.2.2-rc.1",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-guidedog",
+   "version": "1.0.2",
+   "range": ">=0.2.2-rc.5 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "vision"
+  },
+  {
+   "name": "dsh-nitro",
+   "version": "1.0.6",
+   "range": ">=0.0.1-rc.5 <0.0.2-0 || >=0.1.0-rc.2 <0.1.1-0 || >=0.1.1-rc.1 <0.1.2-0 || >=0.1.2-alpha.2 <0.1.3-0 || >=0.1.3-alpha.2 <0.1.4-0 || >=0.1.5-alpha.1 <0.1.6-0 || >=0.1.6-alpha.1 <0.1.7-0 || >=0.1.7-alpha.1 <0.1.8-0 || >=0.2.0-rc.1 <0.2.1-0 || >=0.2.1-alpha.1 <0.2.2-0 || >=0.2.2-alpha.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-journal-calendar",
+   "version": "0.6.2",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "memory"
+  },
+  {
+   "name": "voice-call",
+   "version": "0.3.10",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "voice"
+  },
+  {
+   "name": "dsh-plugin-update-entry",
+   "version": "1.0.5",
+   "range": "^0.2.2-rc.1",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-find-any",
+   "version": "1.0.0",
+   "range": ">=0.1.5-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "market"
+  },
+  {
+   "name": "dsh-web-annotator",
+   "version": "0.2.2",
+   "range": "0.2.1-alpha.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "browser"
+  },
+  {
+   "name": "dsh-plugin-rea",
+   "version": "2.0.18",
+   "range": ">=0.1.7-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-html-annotate",
+   "version": "0.4.0",
+   "range": ">=0.2.0-0 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-workflow-orchestrator",
+   "version": "0.4.0",
+   "range": ">=0.2.2-rc.3 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-auto-archive-cleaner",
+   "version": "1.11.3",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "session"
+  },
+  {
+   "name": "dsh-browser-automation",
+   "version": "0.3.0",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "browser"
+  },
+  {
+   "name": "dsh-morning-paper",
+   "version": "0.1.1",
+   "range": ">=0.1.2-alpha.1 <0.2.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-queue-reorder",
+   "version": "0.1.1",
+   "range": ">=0.1.2-alpha.1 <0.2.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-handy",
+   "version": "0.8.2",
+   "range": ">=0.2.1-rc.3 <0.2.3-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-an-persona",
+   "version": "0.1.9",
+   "range": ">=0.2.0-rc.2 <=0.3.0-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "agi"
+  },
+  {
+   "name": "dsh-prompt-coach",
+   "version": "0.4.29",
+   "range": ">=0.2.1-rc.2 <=0.2.1-rc.5 || 0.2.2-rc.1",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-deepsight",
+   "version": "0.6.1",
+   "range": "^0.2.2-rc.3",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "skill"
+  },
+  {
+   "name": "dsh-session-digest",
+   "version": "0.1.0",
+   "range": ">=0.2.2-0 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-workspace-tidy",
+   "version": "0.1.1",
+   "range": ">=0.2.2-0 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-billing-badge",
+   "version": "0.1.4",
+   "range": "^0.2.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "usage"
+  },
+  {
+   "name": "dsh-local-link",
+   "version": "1.2.7",
+   "range": "0.1.0-rc.8 || 0.1.1-rc.2 || 0.1.2-rc.1 || 0.1.5-rc.1 || 0.1.5-rc.2 || 0.1.7-rc.2 || 0.2.0-rc.2 || 0.2.1-alpha.2 || 0.2.1-rc.2 || 0.2.1-rc.5 || 0.2.2-rc.1 || 0.2.2-rc.5",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": [
+    "0.1.0-rc.8",
+    "0.1.1-rc.2",
+    "0.1.2-rc.1",
+    "0.1.5-rc.1",
+    "0.1.5-rc.2",
+    "0.1.7-rc.2",
+    "0.2.0-rc.2",
+    "0.2.1-rc.2",
+    "0.2.1-rc.5",
+    "0.2.2-rc.1",
+    "0.2.2-rc.5"
+   ],
+   "category": "remote"
+  },
+  {
+   "name": "@dotv/dsh-canvas",
+   "version": "0.1.2",
+   "range": ">=0.2.1-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "@dreanzy/dsh-space-pack",
+   "version": "0.2.1",
+   "range": ">=0.2.2-rc.1 <0.2.3-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-voice-talk",
+   "version": "0.2.3",
+   "range": "^0.1.0-rc.7 || ^0.1.5-rc.1",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "voice"
+  },
+  {
+   "name": "harness-dsh-native",
+   "version": "0.8.0",
+   "range": "0.2.1-rc.2 || 0.2.2-rc.5",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": [
+    "0.2.1-rc.2",
+    "0.2.2-rc.5"
+   ],
+   "category": "session"
+  },
+  {
+   "name": "dsh-connect-tabbit",
+   "version": "0.2.2",
+   "range": ">=0.1.7-rc.1 <0.2.0-0 || >=0.2.0-rc.1 <0.2.1-0 || >=0.2.1-rc.1 <0.2.2-0 || >=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "model"
+  },
+  {
+   "name": "dsh-relay-phone",
+   "version": "0.18.6",
+   "range": "^0.2.1-rc.2 || ^0.2.2-rc.1",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "remote"
+  },
+  {
+   "name": "dsh-karpathy-guidelines",
+   "version": "1.0.0",
+   "range": "^0.2.2-rc.3",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "skill"
+  },
+  {
+   "name": "@elvisw/dsh-magic-context",
+   "version": "0.18.15",
+   "range": "0.2.1-rc.1 || 0.2.2-rc.1 || 0.2.2-rc.5",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": [
+    "0.2.1-rc.1",
+    "0.2.2-rc.1",
+    "0.2.2-rc.5"
+   ],
+   "category": "memory"
+  },
+  {
+   "name": "dsh-suzu-memory",
+   "version": "2.0.0",
+   "range": "0.3.0-rc.1",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "memory"
+  },
+  {
+   "name": "dsh-agent-hints",
+   "version": "0.4.0",
+   "range": "0.2.2-rc.1",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "model"
+  },
+  {
+   "name": "dsh-comfyui",
+   "version": "0.5.5",
+   "range": ">=0.1.2-alpha.4 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "vision"
+  },
+  {
+   "name": "dsh-pwa-icon",
+   "version": "1.1.2",
+   "range": ">=0.2.2-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-first-principles",
+   "version": "0.3.1",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-airpod-control",
+   "version": "0.3.0",
+   "range": ">=0.2.1-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "voice"
+  },
+  {
+   "name": "dsh-live-captions",
+   "version": "1.1.1",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "voice"
+  },
+  {
+   "name": "worklog-dsh",
+   "version": "0.5.2",
+   "range": "0.2.2-rc.5",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-remote",
+   "version": "1.6.10",
+   "range": ">=0.1.0-rc.6 <0.2.3-0 || >=0.1.5-0 <0.1.6 || >=0.1.7-0 <0.1.8 || >=0.2.0-0 <0.2.1 || >=0.2.1-0 <0.2.2 || >=0.2.2-0 <0.2.3-0 || 0.2.3-alpha.4 || 0.3.0-rc.1 || 0.3.0-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": [
+    "0.3.0-rc.1",
+    "0.3.0-rc.2"
+   ],
+   "category": "remote"
+  },
+  {
+   "name": "@fotor-ai/dsh-fotor-plugin",
+   "version": "0.8.1",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "vision"
+  },
+  {
+   "name": "dsh-btw-sidecar",
+   "version": "0.2.0",
+   "range": ">=0.2.3-alpha.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "session"
+  },
+  {
+   "name": "dsh-research-kit",
+   "version": "0.3.0",
+   "range": ">=0.1.7-0 <0.1.8-0 || >=0.2.0-0 <0.2.3-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-peak-indicator",
+   "version": "0.1.34",
+   "range": "0.2.1-rc.2 || 0.2.1-rc.5",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": [
+    "0.2.1-rc.2",
+    "0.2.1-rc.5"
+   ],
+   "category": "ui"
+  },
+  {
+   "name": "dsh-zack-todocalendar",
+   "version": "0.5.2",
+   "range": ">=0.2.0-0 <0.2.1-0 || >=0.2.1-rc.1 <0.2.2-0 || >=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-plugin-dingtalk-bridge",
+   "version": "0.5.1",
+   "range": ">=0.2.1-rc.3 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "notify"
+  },
+  {
+   "name": "dsh-plugin-wechat-dingtalk-bridge",
+   "version": "0.1.6",
+   "range": ">=0.2.1-rc.3 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "notify"
+  },
+  {
+   "name": "dsh-plugin-zhixing-ark-crm",
+   "version": "1.2.0",
+   "range": ">=0.2.2-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-plugin-zhixing-ark-erp",
+   "version": "1.2.0",
+   "range": ">=0.2.2-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-plugin-zhixing-ark-geo",
+   "version": "1.2.0",
+   "range": ">=0.2.2-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-plugin-zhixing-ark-manufacturing",
+   "version": "1.2.0",
+   "range": ">=0.2.2-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-plugin-zhixing-ark-mes",
+   "version": "1.2.0",
+   "range": ">=0.2.2-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-plugin-zhixing-ark-video-script",
+   "version": "1.1.0",
+   "range": ">=0.2.2-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "skill"
+  },
+  {
+   "name": "dsh-achievement-helper",
+   "version": "0.2.2",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "fun"
+  },
+  {
+   "name": "dsh-cache-helper",
+   "version": "0.3.3",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "usage"
+  },
+  {
+   "name": "dsh-thanks-carl",
+   "version": "0.3.0",
+   "range": ">=0.2.1-0 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "fun"
+  },
+  {
+   "name": "dsh-novel-shelf",
+   "version": "0.4.3",
+   "range": ">=0.2.0-0 <0.3.0-0 || >=0.2.1-0 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "fun"
+  },
+  {
+   "name": "@goodjin2/dsh-acp-agent",
+   "version": "0.3.2",
+   "range": ">=0.2.1-rc.2 <0.3",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "model"
+  },
+  {
+   "name": "@goodjin2/dsh-auto-resume",
+   "version": "0.1.0",
+   "range": ">=0.2.1-rc.2 <0.3",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "session"
+  },
+  {
+   "name": "@goodjin2/dsh-codex",
+   "version": "0.1.2",
+   "range": ">=0.2.1-rc.2 <0.3",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "model"
+  },
+  {
+   "name": "@goodjin2/dsh-superpowers",
+   "version": "0.3.1",
+   "range": ">=0.2.0-rc.2 <0.3",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "skill"
+  },
+  {
+   "name": "dsh-disk-panel",
+   "version": "0.1.1",
+   "range": "^0.2.2-rc.1",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "xander-zaozao-xiaban",
+   "version": "2.11.0",
+   "range": "^0.2.2-rc.3",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-multigameassistant",
+   "version": "2.4.1",
+   "range": ">=0.2.2-rc.3 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-composer-snow",
+   "version": "1.1.0",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-auto-todo",
+   "version": "0.1.2",
+   "range": "0.2.2-rc.5 || 0.2.3-alpha.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "workflow"
+  },
+  {
+   "name": "@hellonil/dsh-rollback",
+   "version": "0.1.1",
+   "range": "0.2.2-rc.5 || 0.2.3-alpha.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "session"
+  },
+  {
+   "name": "@hellonil/dsh-whiteboard",
+   "version": "0.1.1",
+   "range": "0.2.2-rc.5 || 0.2.3-alpha.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-plugin-onenote",
+   "version": "0.2.4",
+   "range": ">=0.2.0-rc.1 <0.2.1-0 || >=0.2.1-0 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-plugin-workspace-browser",
+   "version": "0.1.17",
+   "range": ">=0.2.2-rc.3 <0.2.3-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "browser"
+  },
+  {
+   "name": "dsh-domain-proxy",
+   "version": "0.1.2",
+   "range": "0.2.1-rc.3 || 0.2.1-rc.5",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": [
+    "0.2.1-rc.3",
+    "0.2.1-rc.5"
+   ],
+   "category": "model"
+  },
+  {
+   "name": "dsh-incremental",
+   "version": "0.1.0",
+   "range": "0.1.0-rc.6 || 0.2.2-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": [
+    "0.1.0-rc.6",
+    "0.2.2-rc.2"
+   ],
+   "category": "dev"
+  },
+  {
+   "name": "@hhuangpanda/dsh-automation",
+   "version": "0.3.40",
+   "range": "0.1.7-rc.2 || 0.2.0-rc.1 || 0.2.0-rc.2 || >=0.2.1-rc.1 <0.2.1 || >=0.2.2-rc.1 <0.2.2 || >=0.2.3-alpha.1 <0.2.3",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": [
+    "0.1.7-rc.2",
+    "0.2.0-rc.1",
+    "0.2.0-rc.2"
+   ],
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-tool-deny",
+   "version": "0.1.2",
+   "range": ">=0.2.1-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "@hl3207/dsh-movie",
+   "version": "0.4.1",
+   "range": ">=0.2.1-0 <0.3.0-0 || >=0.2.2-0 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-stay-calm",
+   "version": "1.0.0",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "fun"
+  },
+  {
+   "name": "dsh-user-message-timeline",
+   "version": "0.4.5",
+   "range": "^0.1.7-rc.2 || ^0.2.0-rc.1",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "deepclean-mydisk",
+   "version": "0.14.6",
+   "range": ">=0.2.1-rc.5 <0.3.0-0 || >=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "@hui-xu-ai/dsh-wensu",
+   "version": "0.20.4",
+   "range": "0.3.0-rc.1",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "@huiliyi37/dsh-tianshu-tui",
+   "version": "1.0.0-rc.10",
+   "range": ">=0.2.2-rc.3 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-hover-dict",
+   "version": "1.4.0",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "usage"
+  },
+  {
+   "name": "dsh-reading",
+   "version": "0.13.0",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-salary-flap",
+   "version": "1.0.0",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "@huliux/dsh-asr-plugin",
+   "version": "0.1.7",
+   "range": "0.2.0-rc.2 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.5 || >=0.2.2-rc.1 <0.2.3-0 || 0.3.0-rc.1",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": [
+    "0.2.0-rc.2",
+    "0.2.1-rc.2",
+    "0.2.1-rc.3",
+    "0.2.1-rc.5",
+    "0.3.0-rc.1"
+   ],
+   "category": "voice"
+  },
+  {
+   "name": "qfish",
+   "version": "0.3.39",
+   "range": "^0.2.1-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "identity"
+  },
+  {
+   "name": "@istarry/dsh-edit-regen",
+   "version": "0.1.11",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "session"
+  },
+  {
+   "name": "@istarry/dsh-ui-liquid-glass",
+   "version": "0.1.8",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "theme"
+  },
+  {
+   "name": "dsh-file-explorer-kit",
+   "version": "0.3.13",
+   "range": "^0.2.0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-workspace-kit",
+   "version": "0.1.14",
+   "range": "^0.2.0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "@ictrek/dsh-tool-audio-transcription",
+   "version": "0.1.2",
+   "range": "0.2.2-rc.1",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "voice"
+  },
+  {
+   "name": "@iggylove/dsh-docs",
+   "version": "1.1.0",
+   "range": ">=0.2.2-0 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "docs"
+  },
+  {
+   "name": "@iggylove/dsh-sheets",
+   "version": "1.0.0",
+   "range": ">=0.2.2-0 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "docs"
+  },
+  {
+   "name": "dsh-mosaic",
+   "version": "1.1.3",
+   "range": ">=0.2.1-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "@infcel/dsh-prompt-optimizer",
+   "version": "1.1.3",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "focus-guard",
+   "version": "3.5.5",
+   "range": ">=0.1.0-rc.1 <0.2.0-0 || >=0.2.0-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "security"
+  },
+  {
+   "name": "@iroha1145/dsh-modern-ui",
+   "version": "0.1.26",
+   "range": ">=0.2.1-rc.2 <0.3.0-0 || >=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "theme"
+  },
+  {
+   "name": "@isdou/dsh-journal",
+   "version": "0.1.4",
+   "range": "0.2.2-rc.3",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "session"
+  },
+  {
+   "name": "@ising-tech/isingq-dsh-plugin",
+   "version": "0.9.1",
+   "range": ">=0.1.0-rc.7 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-wsl-expose",
+   "version": "1.8.0",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "wsl"
+  },
+  {
+   "name": "dsh-projectless-session",
+   "version": "0.7.0",
+   "range": ">=0.2.0-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "session"
+  },
+  {
+   "name": "@jcs130/dsh-minecraft-agent",
+   "version": "0.3.0-rc.26",
+   "range": "^0.2.0-rc.2 || ^0.2.1-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "fun"
+  },
+  {
+   "name": "dsh-video-clip",
+   "version": "0.1.1",
+   "range": ">=0.2.0-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-harness-ui",
+   "version": "0.1.2",
+   "range": ">=0.1.6-alpha.2 <0.2.0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "@jianlong-ww/dsh-explorer-editor",
+   "version": "0.1.2",
+   "range": "^0.2.1-rc.5",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "@jidekaixin2dian/dsh-recall-search",
+   "version": "0.1.0",
+   "range": "0.2.3-alpha.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "session"
+  },
+  {
+   "name": "@jidekaixin2dian/dsh-run-receipt",
+   "version": "0.1.0-beta.2",
+   "range": ">=0.2.2-rc.1 <0.2.3",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-markitdown",
+   "version": "0.2.2",
+   "range": ">=0.1.5-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-plugin-opencode-usage",
+   "version": "0.1.3",
+   "range": ">=0.1.5-rc.1 <0.2.0-0 || >=0.2.0-rc.2 <0.2.1-0 || >=0.2.1-rc.1 <0.2.2-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "usage"
+  },
+  {
+   "name": "dsh-gitlab-dap",
+   "version": "0.1.4",
+   "range": ">=0.2.2-rc.3 <=0.2.2-rc.5",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "git"
+  },
+  {
+   "name": "dsh-rules-manager",
+   "version": "1.7.0",
+   "range": ">=0.1.0-rc.3 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "dev"
+  },
+  {
+   "name": "dsh-superagent-desktop",
+   "version": "0.1.3",
+   "range": "^0.2.1-alpha.2 || ^0.2.2-rc.1",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-update-guard",
+   "version": "0.5.6",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "dev"
+  },
+  {
+   "name": "dsh-ai-terminal-pet",
+   "version": "1.2.37",
+   "range": ">=0.2.0-0 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "notify"
+  },
+  {
+   "name": "dsh-remedy",
+   "version": "0.5.1",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "dev"
+  },
+  {
+   "name": "dsh-triage",
+   "version": "0.4.0",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "dev"
+  },
+  {
+   "name": "dsh-memj",
+   "version": "0.1.5",
+   "range": ">=0.1.5-rc.2 <0.1.6-0 || >=0.1.6-0 <0.1.7-0 || >=0.1.7-0 <0.2.0-0 || >=0.2.0-0 <0.2.1-0 || >=0.2.1-0 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "memory"
+  },
+  {
+   "name": "@jossionliu/workbench",
+   "version": "0.8.5",
+   "range": ">=0.2.1-rc.0 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-memory-curate",
+   "version": "0.4.3",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "memory"
+  },
+  {
+   "name": "dsh-zcode-ui",
+   "version": "2.3.16",
+   "range": ">=0.2.0-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "theme"
+  },
+  {
+   "name": "justskill-design",
+   "version": "3.4.0",
+   "range": ">=0.2.1-rc.3 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "skill"
+  },
+  {
+   "name": "dsh-vsceditor",
+   "version": "0.5.10",
+   "range": ">=0.1.0-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-warp-prism",
+   "version": "0.8.0",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-plugin-balance-usage",
+   "version": "1.0.1",
+   "range": ">=0.2.2-rc.1 <0.3.0-0 || >=0.2.3-rc.1 <0.3.0-0 || >=0.2.4-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "usage"
+  },
+  {
+   "name": "dsh-model-show",
+   "version": "1.1.0",
+   "range": ">=0.2.2-rc.1 <0.2.3-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "model"
+  },
+  {
+   "name": "dsh-bocha-web-search-plugin",
+   "version": "0.2.3",
+   "range": "0.2.0-rc.2 || 0.2.2-rc.5",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": [
+    "0.2.0-rc.2",
+    "0.2.2-rc.5"
+   ],
+   "category": "tools"
+  },
+  {
+   "name": "@kiritoko1029/dsh-multi-agent",
+   "version": "0.14.0",
+   "range": "0.2.2-rc.5",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "workflow"
+  },
+  {
+   "name": "@kirkchinese/dsh-citeciter",
+   "version": "0.9.0-beta.14",
+   "range": ">=0.2.0-rc.2 <0.2.3-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "session"
+  },
+  {
+   "name": "dsh-handoff-compaction",
+   "version": "0.2.0-rc.10",
+   "range": "^0.1.1-rc.2 || ^0.1.2-rc.1 || ^0.1.5-rc.2 || ^0.1.7-alpha.2 || 0.2.0-rc.1 || 0.2.0-rc.2 || 0.2.1-alpha.1 || 0.2.1-alpha.2 || 0.2.1-alpha.3 || 0.2.1-alpha.4 || 0.2.1-alpha.5 || 0.2.1-rc.1 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.4 || 0.2.1-rc.5 || 0.2.2-alpha.2 || 0.2.2-alpha.3 || 0.2.2-rc.1",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": [
+    "0.2.0-rc.1",
+    "0.2.0-rc.2",
+    "0.2.1-rc.1",
+    "0.2.1-rc.2",
+    "0.2.1-rc.3",
+    "0.2.1-rc.4",
+    "0.2.1-rc.5",
+    "0.2.2-rc.1"
+   ],
+   "category": "memory"
+  },
+  {
+   "name": "@kolmopdf/dsh-kolmopdf",
+   "version": "1.1.2",
+   "range": "^0.2.0-rc.1 || ^0.2.1-0 || ^0.2.2-0 || ^0.2.3-0 || ^0.2.4-0 || ^0.2.5-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "docs"
+  },
+  {
+   "name": "dsh-unthrottle",
+   "version": "1.14.0",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "model"
+  },
+  {
+   "name": "dsh-artel",
+   "version": "0.15.0",
+   "range": "^0.2.2-rc.1",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "dev"
+  },
+  {
+   "name": "dsh-history-window",
+   "version": "1.0.0",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "@kutebai/dsh-keelwatch",
+   "version": "0.4.3",
+   "range": ">=0.2.1-0 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "dev"
+  },
+  {
+   "name": "dsh-office-tools",
+   "version": "1.0.9",
+   "range": "^0.1.0-rc.6 || ^0.1.1-rc.0 || ^0.1.2-alpha.0 || ^0.1.5-alpha.0 || ^0.2.0-rc.1 || ^0.2.1-rc.3 || ^0.2.2-rc.5",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "docs"
+  },
+  {
+   "name": "@kyoukisu/dsh-rich-ui",
+   "version": "0.6.2",
+   "range": "^0.2.0-rc.1 || ^0.2.1-rc.1",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-lanxi-qq",
+   "version": "0.1.3",
+   "range": ">=0.1.5-rc.1 <0.1.6-0 || >=0.1.6-alpha.1 <0.1.7-0 || >=0.1.7-alpha.1 <0.2.0-0 || >=0.2.0-rc.1 <0.3.0-0 || >=0.2.1-0 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "identity"
+  },
+  {
+   "name": "dsh-radeon-capacity",
+   "version": "0.1.2",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "model"
+  },
+  {
+   "name": "dsh-file-review",
+   "version": "0.9.1",
+   "range": ">=0.2.2-rc.1 <0.2.3-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-task-time-cost",
+   "version": "2.1.0",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "usage"
+  },
+  {
+   "name": "dsh-matlab-workbench",
+   "version": "0.1.0-beta.2",
+   "range": "0.2.1-rc.2 || 0.2.1-rc.3",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": [
+    "0.2.1-rc.2",
+    "0.2.1-rc.3"
+   ],
+   "category": "dev"
+  },
+  {
+   "name": "dsh-plugin-sessivra",
+   "version": "0.3.0-dev.64",
+   "range": "0.2.1-rc.5 || 0.2.2-rc.1 || 0.2.2-rc.5 || 0.3.0-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": [
+    "0.2.1-rc.5",
+    "0.2.2-rc.1",
+    "0.2.2-rc.5",
+    "0.3.0-rc.2"
+   ],
+   "category": "session"
+  },
+  {
+   "name": "dsh-session-butler",
+   "version": "0.3.0",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "session"
+  },
+  {
+   "name": "dsh-file-tools",
+   "version": "0.3.0",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-memory-map",
+   "version": "0.1.0",
+   "range": ">=0.2.2-rc.1 <0.2.3-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "memory"
+  },
+  {
+   "name": "dsh-claude-code-delegate",
+   "version": "1.2.0",
+   "range": ">=0.2.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-codex-claude-pipeline",
+   "version": "1.0.1",
+   "range": ">=0.2.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-session-view",
+   "version": "0.12.39",
+   "range": ">=0.2.1-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-maoying",
+   "version": "0.1.41",
+   "range": ">=0.1.7 <0.3",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "agi"
+  },
+  {
+   "name": "dsh-paoding",
+   "version": "0.4.10",
+   "range": ">=0.1.5 <0.3",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-real-whale-pet",
+   "version": "1.0.0",
+   "range": ">=0.2.1-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "fun"
+  },
+  {
+   "name": "dsh-agent-compare",
+   "version": "4.0.0",
+   "range": ">=0.2.1-rc.3 <0.3.0-0 || =0.3.0-rc.1 || =0.3.0-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-bug-gps",
+   "version": "1.0.0",
+   "range": "0.2.1-rc.5",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "browser"
+  },
+  {
+   "name": "@agentduel/agentduel-dsh",
+   "version": "0.1.6",
+   "range": "^0.2.1-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "fun"
+  },
+  {
+   "name": "dsh-modelops",
+   "version": "0.2.0",
+   "range": "0.2.2-rc.5",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "model"
+  },
+  {
+   "name": "dsh-wage-pet",
+   "version": "1.0.1",
+   "range": ">=0.2.0-rc.1 <0.3.0-0 || >=0.2.1-rc.1 <0.3.0-0 || >=0.2.2-rc.1 <0.3.0-0 || >=0.2.3-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-token-gauge",
+   "version": "1.1.1",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "usage"
+  },
+  {
+   "name": "@liuyu-f/dsh-plugin-session-cascade-delete",
+   "version": "1.0.9",
+   "range": ">=0.2.0-rc.0 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "session"
+  },
+  {
+   "name": "dsh-tokeneconomizer",
+   "version": "0.1.0",
+   "range": "^0.2.1-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "usage"
+  },
+  {
+   "name": "dsh-mutipleagent",
+   "version": "0.4.1",
+   "range": "^0.2.2-rc.1",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-codecraft",
+   "version": "0.5.8",
+   "range": ">=0.2.2-rc.3 <0.2.3",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "dev"
+  },
+  {
+   "name": "@longbowzz/dsh-codegraph",
+   "version": "0.4.0",
+   "range": ">=0.2.0-0 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "docs"
+  },
+  {
+   "name": "@lostgost/dsh-timezone-set",
+   "version": "0.5.3",
+   "range": "^0.2.2-rc.5 || 0.3.0-rc.1 || 0.3.0-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": [
+    "0.3.0-rc.1",
+    "0.3.0-rc.2"
+   ],
+   "category": "ui"
+  },
+  {
+   "name": "@loveandbeepbrother/dsh-galatea-agent-sdk",
+   "version": "0.1.0-preview.6",
+   "range": ">=0.2.2-rc.5 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "model"
+  },
+  {
+   "name": "@loveandbeepbrother/dsh-galatea-cli",
+   "version": "0.1.0-preview.6",
+   "range": ">=0.2.2-rc.5 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "model"
+  },
+  {
+   "name": "@loveandbeepbrother/dsh-galatea-delegate",
+   "version": "0.1.0-preview.6",
+   "range": ">=0.2.2-rc.5 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "workflow"
+  },
+  {
+   "name": "@loveandbeepbrother/dsh-galatea",
+   "version": "0.1.0-preview.6",
+   "range": ">=0.2.2-rc.5 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "memory"
+  },
+  {
+   "name": "@loveandbeepbrother/dsh-galatea-channels",
+   "version": "0.1.0-preview.6",
+   "range": ">=0.2.2-rc.5 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "remote"
+  },
+  {
+   "name": "@loveandbeepbrother/dsh-galatea-project-tasks",
+   "version": "0.1.0-preview.6",
+   "range": ">=0.2.2-rc.5 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "workflow"
+  },
+  {
+   "name": "@loveandbeepbrother/dsh-galatea-team",
+   "version": "0.1.0-preview.6",
+   "range": ">=0.2.2-rc.5 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "workflow"
+  },
+  {
+   "name": "@loveandbeepbrother/dsh-tts-service",
+   "version": "0.1.0",
+   "range": ">=0.2.1-rc.3 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "voice"
+  },
+  {
+   "name": "dsh-pajama-whale",
+   "version": "0.3.6",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "fun"
+  },
+  {
+   "name": "dsh-skin-rotation",
+   "version": "2.0.1",
+   "range": ">=0.2.0-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "theme"
+  },
+  {
+   "name": "dsh-context-window-picker",
+   "version": "0.1.0",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-llm-pool",
+   "version": "0.2.0",
+   "range": ">=0.2.1-0 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "model"
+  },
+  {
+   "name": "dsh-artcraft-plugin-cadcraft",
+   "version": "0.2.15",
+   "range": "^0.2.1-rc.3",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-artcraft-plugin-deckcraft",
+   "version": "0.2.15",
+   "range": "^0.2.1-rc.3",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-artcraft-plugin-designcraft",
+   "version": "0.2.15",
+   "range": "^0.2.1-rc.3",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-artcraft-plugin-effectcraft",
+   "version": "0.2.15",
+   "range": "^0.2.1-rc.3",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-artcraft-plugin-figcraft",
+   "version": "0.2.15",
+   "range": "^0.2.1-rc.3",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-artcraft-plugin-filmcraft",
+   "version": "0.2.15",
+   "range": "^0.2.1-rc.3",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-artcraft-plugin-gridcraft",
+   "version": "0.2.15",
+   "range": "^0.2.1-rc.3",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-artcraft-plugin-lightcraft",
+   "version": "0.2.15",
+   "range": "^0.2.1-rc.3",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-artcraft-plugin-pdfcraft",
+   "version": "0.2.15",
+   "range": "^0.2.1-rc.3",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-artcraft-plugin-photocraft",
+   "version": "0.2.15",
+   "range": "^0.2.1-rc.3",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-artcraft-plugin-soundcraft",
+   "version": "0.2.15",
+   "range": "^0.2.1-rc.3",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-artcraft-plugin-texturecraft",
+   "version": "0.2.15",
+   "range": "^0.2.1-rc.3",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-artcraft-plugin-vectorcraft",
+   "version": "0.2.15",
+   "range": "^0.2.1-rc.3",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-artcraft-plugin-wordcraft",
+   "version": "0.2.15",
+   "range": "^0.2.1-rc.3",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-artcraft-preview-panel",
+   "version": "0.1.6",
+   "range": "^0.2.1-rc.3",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-plugin-brand-custom",
+   "version": "0.1.0",
+   "range": ">=0.1.7-rc.1 <0.1.8-0 || >=0.2.0-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-incognito-mode",
+   "version": "1.1.1",
+   "range": "^0.2.2-rc.1",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "security"
+  },
+  {
+   "name": "dsh-obsidian-memory",
+   "version": "1.0.1",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "memory"
+  },
+  {
+   "name": "dsh-codex-migration",
+   "version": "0.4.1-beta.11",
+   "range": ">=0.2.2-rc.1 <0.2.3-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "session"
+  },
+  {
+   "name": "deepseek-harness-zhipu_plan_tools",
+   "version": "0.1.8",
+   "range": ">=0.2.0-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "browser"
+  },
+  {
+   "name": "dsh-skin-magiclab",
+   "version": "1.0.3",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "theme"
+  },
+  {
+   "name": "dsh-kube",
+   "version": "2.0.0",
+   "range": "0.2.0-rc.2 || >=0.2.1-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-inline-link-preview",
+   "version": "0.7.4",
+   "range": ">=0.2.2-rc.5 <0.2.4-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-pixel-world",
+   "version": "0.6.1",
+   "range": ">=0.2.2-rc.5 <0.2.4-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "fun"
+  },
+  {
+   "name": "dsh-markdown-xyy",
+   "version": "2.2.1",
+   "range": ">=0.1.6-alpha.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "theme"
+  },
+  {
+   "name": "dsh-expmem",
+   "version": "0.1.1",
+   "range": "0.2.0-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "memory"
+  },
+  {
+   "name": "dsh-look",
+   "version": "0.1.1",
+   "range": "0.2.0-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "vision"
+  },
+  {
+   "name": "dsh-modern-web-guidance",
+   "version": "0.13.0",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "skill"
+  },
+  {
+   "name": "dsh-plugin-starlight-protocol",
+   "version": "1.0.3",
+   "range": ">=0.2.1-rc.3 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "theme"
+  },
+  {
+   "name": "@mjc030225/dsh-prompt-polish",
+   "version": "0.1.6",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-memory-layers",
+   "version": "1.2.1",
+   "range": ">=0.2.1-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "memory"
+  },
+  {
+   "name": "dsh-config-sync-lite",
+   "version": "0.5.0",
+   "range": ">=0.2.1-rc.5 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "dev"
+  },
+  {
+   "name": "dsh-open-code-review",
+   "version": "0.1.7",
+   "range": "0.1.7-rc.2 || 0.2.0-rc.2 || 0.2.1-rc.1 || 0.2.1-rc.2 || 0.2.1-rc.5 || 0.2.2-rc.1 || 0.2.2-rc.3 || 0.2.2-rc.5 || 0.3.0-rc.1 || 0.3.0-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": [
+    "0.1.7-rc.2",
+    "0.2.0-rc.2",
+    "0.2.1-rc.1",
+    "0.2.1-rc.2",
+    "0.2.1-rc.5",
+    "0.2.2-rc.1",
+    "0.2.2-rc.3",
+    "0.2.2-rc.5",
+    "0.3.0-rc.1",
+    "0.3.0-rc.2"
+   ],
+   "category": "git"
+  },
+  {
+   "name": "@mogragsigma/dsh-dual-host-plugin",
+   "version": "2.0.1",
+   "range": ">=0.2.1-rc.5 <0.2.2-0 || >=0.2.2-rc.1 <0.2.3-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "workflow"
+  },
+  {
+   "name": "@mokuyoaxis/agent-guard",
+   "version": "0.3.8",
+   "range": "0.1.5-rc.1 || 0.2.0-rc.2 || 0.2.1-alpha.4 || 0.2.2-rc.5 || 0.3.0-alpha.1",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": [
+    "0.1.5-rc.1",
+    "0.2.0-rc.2",
+    "0.2.2-rc.5"
+   ],
+   "category": "security"
+  },
+  {
+   "name": "@mokuyoaxis/dsh-iris",
+   "version": "0.3.6",
+   "range": "0.1.2-rc.1 || 0.1.5-rc.1 || 0.1.5-rc.2 || 0.1.5-rc.3 || 0.1.7-rc.1 || 0.1.7-rc.2 || 0.2.0-rc.1 || 0.2.0-rc.2 || 0.2.1-alpha.1 || 0.2.1-alpha.2 || 0.2.1-alpha.3 || 0.2.1-alpha.4 || 0.2.1-alpha.5 || 0.2.1-rc.1 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.4 || 0.2.1-rc.5 || 0.2.2-alpha.2 || 0.2.2-alpha.3 || 0.2.2-rc.1 || 0.2.2-rc.2 || 0.2.2-rc.3 || 0.2.2-rc.4 || 0.2.2-rc.5",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": [
+    "0.1.2-rc.1",
+    "0.1.5-rc.1",
+    "0.1.5-rc.2",
+    "0.1.5-rc.3",
+    "0.1.7-rc.1",
+    "0.1.7-rc.2",
+    "0.2.0-rc.1",
+    "0.2.0-rc.2",
+    "0.2.1-rc.1",
+    "0.2.1-rc.2",
+    "0.2.1-rc.3",
+    "0.2.1-rc.4",
+    "0.2.1-rc.5",
+    "0.2.2-rc.1",
+    "0.2.2-rc.2",
+    "0.2.2-rc.3",
+    "0.2.2-rc.4",
+    "0.2.2-rc.5"
+   ],
+   "category": "tools"
+  },
+  {
+   "name": "dsh-turn-time",
+   "version": "1.0.3",
+   "range": ">=0.2.0 <0.2.2-0 || >=0.2.2-0 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "usage"
+  },
+  {
+   "name": "dsh-coding-next-preset",
+   "version": "0.7.3",
+   "range": ">=0.2.2-rc.3 <=0.2.2-rc.5",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-compact-panel",
+   "version": "0.5.3",
+   "range": ">=0.2.2-rc.3 <=0.2.2-rc.5",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "session"
+  },
+  {
+   "name": "dsh-eplan",
+   "version": "0.16.4",
+   "range": ">=0.2.2-rc.3 <=0.2.2-rc.5",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-session-path-export",
+   "version": "1.1.3",
+   "range": ">=0.2.2-rc.3 <=0.2.2-rc.5",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "session"
+  },
+  {
+   "name": "dsh-qianwen",
+   "version": "0.1.2",
+   "range": ">=0.2.2-rc.5 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "model"
+  },
+  {
+   "name": "rss-pal-dsh",
+   "version": "0.1.2",
+   "range": ">=0.2.1-rc.5 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "docs"
+  },
+  {
+   "name": "gord-dsh-worktree",
+   "version": "0.6.1",
+   "range": "^0.1.5-rc.1 || ^0.1.6-0 || ^0.1.7-0 || ^0.2.0-0 || ^0.2.1-0 || ^0.2.2-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "git"
+  },
+  {
+   "name": "dsh-turn-toc",
+   "version": "0.1.1",
+   "range": ">=0.2.2-0 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "session"
+  },
+  {
+   "name": "dsh-drydock",
+   "version": "1.2.3",
+   "range": ">=0.1.7-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "market"
+  },
+  {
+   "name": "dsh-gme-test-generator",
+   "version": "0.2.0",
+   "range": ">=0.1.2-alpha.1 <0.2.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "workflow"
+  },
+  {
+   "name": "@nzlov/dsh-acp",
+   "version": "0.2.2",
+   "range": "0.2.2-rc.5 || 0.3.0-rc.1 || 0.3.0-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": [
+    "0.2.2-rc.5",
+    "0.3.0-rc.1",
+    "0.3.0-rc.2"
+   ],
+   "category": "model"
+  },
+  {
+   "name": "dsh-rainbow-activity",
+   "version": "1.5.7",
+   "range": ">=0.2.2-rc.4 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-agentdeck",
+   "version": "0.3.5",
+   "range": "0.2.3-alpha.3 || 0.2.3-alpha.4",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "agi"
+  },
+  {
+   "name": "dsh-gpt-adapter",
+   "version": "0.2.27",
+   "range": "0.2.3-alpha.4 || 0.2.3-alpha.3 || 0.2.3-alpha.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "model"
+  },
+  {
+   "name": "dsh-image-scope",
+   "version": "0.0.1",
+   "range": ">=0.2.1-rc.5 <0.3.0-0 || >=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "@one-dragon/dsh-rules-manager",
+   "version": "0.3.1",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-ambient-gallery",
+   "version": "1.0.0",
+   "range": ">=0.2.0-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-session-console",
+   "version": "0.1.1",
+   "range": ">=0.2.0-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-riskproof",
+   "version": "0.8.0",
+   "range": ">=0.1.0-rc.7 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "security"
+  },
+  {
+   "name": "@oxmumu3/dot-dsh-management",
+   "version": "0.6.0-preview.25",
+   "range": "0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.4 || 0.2.1-rc.5 || 0.2.2-rc.1",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": [
+    "0.2.1-rc.2",
+    "0.2.1-rc.3",
+    "0.2.1-rc.4",
+    "0.2.1-rc.5",
+    "0.2.2-rc.1"
+   ],
+   "category": "remote"
+  },
+  {
+   "name": "@oxmumu3/dsh-family-assistant",
+   "version": "0.2.13",
+   "range": "0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.4 || 0.2.1-rc.5 || 0.2.2-rc.1 || 0.2.2-rc.2 || 0.2.2-rc.3 || 0.2.2-rc.4 || 0.2.2-rc.5 || 0.2.3-alpha.2 || 0.2.3-alpha.3 || 0.3.0-rc.1 || 0.3.0-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": [
+    "0.2.1-rc.2",
+    "0.2.1-rc.3",
+    "0.2.1-rc.4",
+    "0.2.1-rc.5",
+    "0.2.2-rc.1",
+    "0.2.2-rc.2",
+    "0.2.2-rc.3",
+    "0.2.2-rc.4",
+    "0.2.2-rc.5",
+    "0.3.0-rc.1",
+    "0.3.0-rc.2"
+   ],
+   "category": "workflow"
+  },
+  {
+   "name": "@oxmumu3/dsh-plugin-finder",
+   "version": "0.17.1",
+   "range": "0.2.1-rc.5 || 0.2.2-rc.1 || 0.2.2-rc.2 || 0.2.2-rc.3 || 0.2.2-rc.4 || 0.2.2-rc.5 || 0.2.3-alpha.2 || 0.2.3-alpha.3 || 0.3.0-rc.1 || 0.3.0-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": [
+    "0.2.1-rc.5",
+    "0.2.2-rc.1",
+    "0.2.2-rc.2",
+    "0.2.2-rc.3",
+    "0.2.2-rc.4",
+    "0.2.2-rc.5",
+    "0.3.0-rc.1",
+    "0.3.0-rc.2"
+   ],
+   "category": "market"
+  },
+  {
+   "name": "@oxmumu3/dsh-project-companion",
+   "version": "0.45.17",
+   "range": "0.2.0-rc.2 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.4 || 0.2.1-rc.5 || 0.2.2-rc.1 || 0.2.2-rc.2 || 0.2.2-rc.3 || 0.2.2-rc.4 || 0.2.2-rc.5 || 0.2.3-alpha.2 || 0.2.3-alpha.3 || 0.3.0-rc.1 || 0.3.0-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": [
+    "0.2.0-rc.2",
+    "0.2.1-rc.2",
+    "0.2.1-rc.3",
+    "0.2.1-rc.4",
+    "0.2.1-rc.5",
+    "0.2.2-rc.1",
+    "0.2.2-rc.2",
+    "0.2.2-rc.3",
+    "0.2.2-rc.4",
+    "0.2.2-rc.5",
+    "0.3.0-rc.1",
+    "0.3.0-rc.2"
+   ],
+   "category": "workflow"
+  },
+  {
+   "name": "@oxmumu3/dsh-delivery-receipts",
+   "version": "0.1.3-preview.3",
+   "range": "0.2.0-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.4 || 0.2.1-rc.5 || 0.2.2-rc.1",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": [
+    "0.2.0-rc.2",
+    "0.2.1-rc.3",
+    "0.2.1-rc.4",
+    "0.2.1-rc.5",
+    "0.2.2-rc.1"
+   ],
+   "category": "workflow"
+  },
+  {
+   "name": "@oxmumu3/dsh-evidence-ledger",
+   "version": "0.1.3-preview.3",
+   "range": "0.2.0-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.4 || 0.2.1-rc.5 || 0.2.2-rc.1",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": [
+    "0.2.0-rc.2",
+    "0.2.1-rc.3",
+    "0.2.1-rc.4",
+    "0.2.1-rc.5",
+    "0.2.2-rc.1"
+   ],
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-batch-review",
+   "version": "1.1.3",
+   "range": ">=0.2.1-rc.3 <0.2.2 || >=0.2.2-rc.1 <=0.2.2 || >=0.2.3-alpha.1 <=0.2.3",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-latex-live",
+   "version": "1.1.0",
+   "range": "0.2.2-rc.5",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-stock-panel",
+   "version": "0.2.0",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "@deepblend/dsh-blender-bundle",
+   "version": "0.40.0",
+   "range": "0.1.5-rc.2 || 0.2.1-rc.1 || 0.2.2-rc.5",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": [
+    "0.1.5-rc.2",
+    "0.2.1-rc.1",
+    "0.2.2-rc.5"
+   ],
+   "category": "tools"
+  },
+  {
+   "name": "dsh-call-session",
+   "version": "0.1.12",
+   "range": ">=0.2.0-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "session"
+  },
+  {
+   "name": "dsh-ai-wiki",
+   "version": "0.1.2",
+   "range": "0.2.2-rc.5",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-edt-projects",
+   "version": "0.17.0",
+   "range": ">=0.2.2-rc.5 <0.3",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "lara-dsh",
+   "version": "0.0.2",
+   "range": ">=0.2.2-rc.2 <0.2.3",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "agi"
+  },
+  {
+   "name": "@qianhaoq/dsh-dota2ai",
+   "version": "0.2.208",
+   "range": ">=0.2.1-rc.3 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "fun"
+  },
+  {
+   "name": "dsh-vhcu",
+   "version": "1.1.3",
+   "range": ">=0.1.5-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "vision"
+  },
+  {
+   "name": "dsh-auto-handoff",
+   "version": "0.2.0",
+   "range": ">=0.0.1-0 <0.0.2-0 || >=0.1.0-0 <0.1.1-0 || >=0.1.1-0 <0.1.2-0 || >=0.1.2-0 <0.1.3-0 || >=0.1.3-0 <0.1.4-0 || >=0.1.5-0 <0.1.6-0 || >=0.1.6-0 <0.1.7-0 || >=0.1.7-0 <0.1.8-0 || >=0.2.0-0 <0.2.1-0 || >=0.2.1-0 <0.2.2-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "session"
+  },
+  {
+   "name": "dsh-qixin-insight-mcp-oauth",
+   "version": "1.1.1",
+   "range": ">=0.1.1-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-noname-kit",
+   "version": "2.0.3",
+   "range": "0.3.0-rc.2 || 0.3.0-rc.1 || 0.2.2-rc.5 || 0.2.2-rc.3 || 0.2.2-rc.1 || 0.2.1-rc.5 || 0.2.1-rc.3 || 0.2.1-rc.2 || 0.2.1-rc.1 || 0.2.0-rc.2 || 0.1.7-rc.1 || 0.1.5-rc.2 || 0.1.5-rc.1 || 0.1.5-alpha.2 || 0.1.5-alpha.1 || 0.1.3-alpha.2 || 0.1.2-rc.1 || 0.1.2-alpha.5 || 0.1.2-alpha.4 || 0.1.2-alpha.3 || 0.1.2-alpha.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": [
+    "0.3.0-rc.2",
+    "0.3.0-rc.1",
+    "0.2.2-rc.5",
+    "0.2.2-rc.3",
+    "0.2.2-rc.1",
+    "0.2.1-rc.5",
+    "0.2.1-rc.3",
+    "0.2.1-rc.2",
+    "0.2.1-rc.1",
+    "0.2.0-rc.2",
+    "0.1.7-rc.1",
+    "0.1.5-rc.2",
+    "0.1.5-rc.1",
+    "0.1.2-rc.1"
+   ],
+   "category": "dev"
+  },
+  {
+   "name": "@huanhuan123/dsh-prompt-optimizer",
+   "version": "1.2.3",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-panellist",
+   "version": "0.2.0",
+   "range": ">=0.2.0-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-simple-wiki-memory",
+   "version": "0.4.0",
+   "range": ">=0.1.0-rc.7 <0.2.0-0 || >=0.2.0-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "memory"
+  },
+  {
+   "name": "dsh-consult-advisor",
+   "version": "0.11.4",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "model"
+  },
+  {
+   "name": "dsh-oc-tui",
+   "version": "0.4.0",
+   "range": ">=0.1.1-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "@recued/dsh-officeroutines",
+   "version": "0.1.1",
+   "range": "^0.2.2-rc.5",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "@refkit/dsh-plugin",
+   "version": "0.3.2",
+   "range": "^0.1.7-rc.2 || ^0.2.1-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-bar",
+   "version": "0.4.1",
+   "range": ">=0.2.1-rc.3 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-doc-reader",
+   "version": "0.2.0",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "docs"
+  },
+  {
+   "name": "@riceawa/dsh-lan-gateway",
+   "version": "0.8.2",
+   "range": "^0.2.0-rc.1 || ^0.2.1-rc.1 || ^0.2.2-rc.1 || ^0.2.3-alpha.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "remote"
+  },
+  {
+   "name": "@rs-dsh/dsh-automations",
+   "version": "0.1.1",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "workflow"
+  },
+  {
+   "name": "@rs-dsh/dsh-cockpit",
+   "version": "0.3.3",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "workflow"
+  },
+  {
+   "name": "@rs-dsh/dsh-drafts",
+   "version": "0.1.2",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "@rs-dsh/dsh-quote",
+   "version": "0.3.4",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "@rs-dsh/dsh-threads",
+   "version": "0.5.0",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "session"
+  },
+  {
+   "name": "mont-forge-pipeline",
+   "version": "0.6.1",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-cookbook",
+   "version": "1.0.2",
+   "range": "^0.2.1-rc.3",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-conversation-branch",
+   "version": "0.1.0",
+   "range": ">=0.2.1-rc.3 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "session"
+  },
+  {
+   "name": "@scottlc/dsh-columbina-theme",
+   "version": "0.1.2",
+   "range": ">=0.2.0 <0.3.0-0 || >=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "theme"
+  },
+  {
+   "name": "dsh-sensenzi-conversation-search",
+   "version": "0.2.0-beta.2",
+   "range": "0.2.1-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "session"
+  },
+  {
+   "name": "dsh-plugin-goal-map",
+   "version": "0.2.0-beta.2",
+   "range": "0.2.0-rc.2 || 0.2.1-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": [
+    "0.2.0-rc.2",
+    "0.2.1-rc.2"
+   ],
+   "category": "session"
+  },
+  {
+   "name": "dsh-ccode",
+   "version": "1.1.0",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "model"
+  },
+  {
+   "name": "@serein1178/dsh-quick-shot",
+   "version": "1.0.5",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "@serein1178/dsh-todo-board",
+   "version": "1.2.3",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "workflow"
+  },
+  {
+   "name": "oss-prompt-optimizer",
+   "version": "1.13.4",
+   "range": "^0.2.0-rc.2 || ^0.2.1-rc.3 || ^0.2.2-rc.1",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "uagent-sync-dsh",
+   "version": "3.0.0",
+   "range": "0.1.0-rc.6 || 0.2.1-rc.5",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": [
+    "0.1.0-rc.6",
+    "0.2.1-rc.5"
+   ],
+   "category": "workflow"
+  },
+  {
+   "name": "@sh1robana/dsh-plugin-message-edit",
+   "version": "0.3.5",
+   "range": "0.2.0-rc.2 || 0.2.1-rc.1 || 0.2.1-rc.2 || 0.2.1-rc.5 || 0.2.2-rc.5 || 0.3.0-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": [
+    "0.2.0-rc.2",
+    "0.2.1-rc.1",
+    "0.2.1-rc.2",
+    "0.2.1-rc.5",
+    "0.2.2-rc.5",
+    "0.3.0-rc.2"
+   ],
+   "category": "session"
+  },
+  {
+   "name": "dsh-session-gateway",
+   "version": "0.3.0",
+   "range": "^0.2.3-alpha.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "session"
+  },
+  {
+   "name": "dsh-rea-mcp",
+   "version": "1.0.0",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-windows-mcp-lite",
+   "version": "1.0.0",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-plugin-sync-github",
+   "version": "1.0.0",
+   "range": ">=0.2.1-rc.2 <0.3.0-0 || >=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-qq-minigame",
+   "version": "0.1.2",
+   "range": ">=0.2.0-rc.1 <0.3.0-0 || >=0.2.1-0 <0.3.0-0 || >=0.2.2-0 <0.2.3-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-attune",
+   "version": "0.5.0",
+   "range": ">=0.2.1-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "memory"
+  },
+  {
+   "name": "dsh-note-to-learn",
+   "version": "0.1.11",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "docs"
+  },
+  {
+   "name": "dsh-outbound",
+   "version": "0.1.1",
+   "range": ">=0.2.1-rc.2 <0.3.0-0 || >=0.2.2-rc.1 <0.3.0-0 || >=0.2.3-rc.1 <0.3.0-0 || >=0.2.4-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "security"
+  },
+  {
+   "name": "dsh-quit-idle-fix",
+   "version": "0.1.0",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "dev"
+  },
+  {
+   "name": "@shuind/dsh-codex-connect",
+   "version": "0.2.11",
+   "range": ">=0.3.0-rc.1 <=0.3.0-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "model"
+  },
+  {
+   "name": "@shuind/dsh-codex-harness",
+   "version": "0.3.11",
+   "range": ">=0.3.0-rc.1 <=0.3.0-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "model"
+  },
+  {
+   "name": "dsh-approval-pop",
+   "version": "0.3.0",
+   "range": "^0.2.2-rc.5",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "security"
+  },
+  {
+   "name": "dsh-agent-history-import",
+   "version": "1.0.1",
+   "range": ">=0.2.2-rc.3 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "session"
+  },
+  {
+   "name": "dsh-session-retitle",
+   "version": "1.0.0",
+   "range": ">=0.2.2-rc.3 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "session"
+  },
+  {
+   "name": "dsh-codex-pet",
+   "version": "0.3.1",
+   "range": "0.1.5-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "fun"
+  },
+  {
+   "name": "dsh-nested-followups",
+   "version": "0.2.3",
+   "range": ">=0.1.0-rc.7 <0.1.1-0 || >=0.1.1-rc.1 <0.1.2-0 || >=0.1.2-alpha.1 <0.2.0-0 || >=0.2.0-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "session"
+  },
+  {
+   "name": "@soffits/dsh-oidc",
+   "version": "0.3.0-alpha.14",
+   "range": ">=0.2.1-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "identity"
+  },
+  {
+   "name": "dsh-environment-tray",
+   "version": "0.1.3",
+   "range": "^0.2.0-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "dev"
+  },
+  {
+   "name": "@sorooy/dsh-read-aloud",
+   "version": "0.5.1",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "voice"
+  },
+  {
+   "name": "dsh-plugin-bulk-update",
+   "version": "0.1.9",
+   "range": ">=0.2.2-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-bili-wallpaper",
+   "version": "0.3.4",
+   "range": "^0.2.0-rc.1",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "theme"
+  },
+  {
+   "name": "@starnighter/dsh-rollback",
+   "version": "1.0.0",
+   "range": ">=0.2.2-rc.5 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "session"
+  },
+  {
+   "name": "@starpickerr/dsh-alcor-secretary",
+   "version": "0.1.194",
+   "range": "0.2.2-alpha.3 || 0.2.2-rc.1 || 0.2.2-rc.2 || 0.2.2-rc.3 || 0.2.2-rc.5 || 0.3.0-rc.1 || 0.3.0-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": [
+    "0.2.2-rc.1",
+    "0.2.2-rc.2",
+    "0.2.2-rc.3",
+    "0.2.2-rc.5",
+    "0.3.0-rc.1",
+    "0.3.0-rc.2"
+   ],
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-tri-model",
+   "version": "1.0.6",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "model"
+  },
+  {
+   "name": "dsh-loadout-manager",
+   "version": "1.3.0",
+   "range": ">=0.2.2-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "skill"
+  },
+  {
+   "name": "dsh-provider-label",
+   "version": "1.0.0",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-s1",
+   "version": "0.2.1",
+   "range": ">=0.1.0-rc.6 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "browser"
+  },
+  {
+   "name": "dsh-structured-output",
+   "version": "1.2.9",
+   "range": "0.2.2-rc.5",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "identity"
+  },
+  {
+   "name": "dsh-task-sidebar",
+   "version": "0.10.6",
+   "range": "0.2.2-rc.5",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "session"
+  },
+  {
+   "name": "dsh-openviking-su",
+   "version": "0.4.0",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "memory"
+  },
+  {
+   "name": "@swimmwatch/dsh-tool-search",
+   "version": "1.0.0",
+   "range": "0.2.1-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "@takboo/dsh-coopanion",
+   "version": "0.4.27",
+   "range": "0.2.0-rc.2 || 0.2.1-alpha.1 || 0.2.1-rc.1 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.5 || 0.2.2-rc.1 || 0.2.2-rc.2 || 0.2.2-rc.3 || 0.2.2-rc.5",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": [
+    "0.2.0-rc.2",
+    "0.2.1-rc.1",
+    "0.2.1-rc.2",
+    "0.2.1-rc.3",
+    "0.2.1-rc.5",
+    "0.2.2-rc.1",
+    "0.2.2-rc.2",
+    "0.2.2-rc.3",
+    "0.2.2-rc.5"
+   ],
+   "category": "fun"
+  },
+  {
+   "name": "@takboo/dsh-session-bin",
+   "version": "0.3.2",
+   "range": "0.2.2-rc.3",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "session"
+  },
+  {
+   "name": "dsh-usage-state",
+   "version": "0.4.17",
+   "range": "^0.2.0-rc.2 || ^0.2.1-rc.1 || 0.2.2-rc.3",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "usage"
+  },
+  {
+   "name": "dsh-pr-release-workspace",
+   "version": "0.1.11",
+   "range": ">=0.2.2-rc.1 <0.3.0-0 || 0.3.0-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "git"
+  },
+  {
+   "name": "dsh-provider-doctor",
+   "version": "0.1.13",
+   "range": "0.2.2-rc.1 || 0.2.2-rc.3 || 0.2.2-rc.5 || 0.3.0-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": [
+    "0.2.2-rc.1",
+    "0.2.2-rc.3",
+    "0.2.2-rc.5",
+    "0.3.0-rc.2"
+   ],
+   "category": "dev"
+  },
+  {
+   "name": "dsh-sylvan-appearance",
+   "version": "0.1.1",
+   "range": ">=0.2.2-rc.3 <0.3.0-0 || 0.3.0-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "theme"
+  },
+  {
+   "name": "dsh-task-signal",
+   "version": "0.1.4",
+   "range": "0.2.2-rc.3 || 0.2.2-rc.5 || 0.3.0-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": [
+    "0.2.2-rc.3",
+    "0.2.2-rc.5",
+    "0.3.0-rc.2"
+   ],
+   "category": "notify"
+  },
+  {
+   "name": "dsh-workbuddy-connect-community",
+   "version": "0.1.29",
+   "range": "0.2.1-rc.1 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.4 || 0.2.1-rc.5 || 0.2.2-rc.1 || 0.2.2-rc.2 || 0.2.2-rc.3 || 0.2.2-rc.4 || 0.2.2-rc.5 || 0.3.0-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": [
+    "0.2.1-rc.1",
+    "0.2.1-rc.2",
+    "0.2.1-rc.3",
+    "0.2.1-rc.4",
+    "0.2.1-rc.5",
+    "0.2.2-rc.1",
+    "0.2.2-rc.2",
+    "0.2.2-rc.3",
+    "0.2.2-rc.4",
+    "0.2.2-rc.5",
+    "0.3.0-rc.2"
+   ],
+   "category": "model"
+  },
+  {
+   "name": "dsh-zcode-plan-bridge",
+   "version": "0.7.3",
+   "range": ">=0.1.5 <0.3.0-0 || ^0.1.5-rc.1 || ^0.1.7-rc.1 || ^0.2.0-rc.1 || ^0.2.1-rc.1 || 0.2.2-rc.1 || 0.2.2-rc.3 || 0.2.2-rc.5 || 0.3.0-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": [
+    "0.2.2-rc.1",
+    "0.2.2-rc.3",
+    "0.2.2-rc.5",
+    "0.3.0-rc.2"
+   ],
+   "category": "model"
+  },
+  {
+   "name": "dsh-pretty-cool",
+   "version": "1.4.15",
+   "range": "0.2.1-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-prompt-gate",
+   "version": "0.1.1",
+   "range": ">=0.2.2-alpha.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-friends",
+   "version": "0.1.0-alpha.12",
+   "range": "0.2.0-rc.2 || 0.2.1-rc.2 || 0.2.1-rc.5",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": [
+    "0.2.0-rc.2",
+    "0.2.1-rc.2",
+    "0.2.1-rc.5"
+   ],
+   "category": "identity"
+  },
+  {
+   "name": "dsh-dhdm",
+   "version": "0.1.6",
+   "range": "^0.2.2-rc.5",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "dev"
+  },
+  {
+   "name": "@thebtf/dsh-cliproxyapi-provider",
+   "version": "0.5.6",
+   "range": ">=0.2.2-rc.3 <0.2.3-0 || >=0.2.3-alpha.2 <0.2.4-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "model"
+  },
+  {
+   "name": "dsh-littlestar-anything-voice",
+   "version": "1.12.8",
+   "range": ">=0.1.7-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "voice"
+  },
+  {
+   "name": "dsh-tongflow",
+   "version": "1.1.1",
+   "range": "^0.1.2-rc.0 || ^0.1.3-alpha.0 || ^0.1.5-alpha.0 || ^0.1.7-alpha.0 || ^0.2.0-rc.0 || ^0.2.1-alpha.0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-super-kanban",
+   "version": "0.12.7",
+   "range": ">=0.2.1-rc.5 <0.3.0-0 || 0.3.0-rc.1 || 0.3.0-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": [
+    "0.3.0-rc.1",
+    "0.3.0-rc.2"
+   ],
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-checkpoints",
+   "version": "2.1.1",
+   "range": "^0.2.1-rc.3",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "session"
+  },
+  {
+   "name": "@tr1v3r/dsh-proxy",
+   "version": "0.2.6",
+   "range": ">=0.1.7-rc.1 <0.2.2-0 || 0.2.2-rc.1",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-quote-followup",
+   "version": "0.2.12",
+   "range": ">=0.1.2-rc.1 <0.2.3-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "@trmquang93/dsh-claude-code-account",
+   "version": "1.3.0",
+   "range": "^0.2.2-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "model"
+  },
+  {
+   "name": "dsh-deepseek-theme-studio",
+   "version": "0.3.2",
+   "range": ">=0.2.3-0 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "theme"
+  },
+  {
+   "name": "@tyr1105/dsh-buddy",
+   "version": "0.4.2",
+   "range": ">=0.2.1-rc.5 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "agi"
+  },
+  {
+   "name": "@undertale11121/dsh-phone-bridge",
+   "version": "0.6.20",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "remote"
+  },
+  {
+   "name": "dsh-brain-viewer",
+   "version": "0.4.0",
+   "range": ">=0.2.0-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-side-conversation",
+   "version": "0.1.0",
+   "range": ">=0.2.1-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "session"
+  },
+  {
+   "name": "dsh-conflict-doctor",
+   "version": "0.2.0",
+   "range": ">=0.1.0-rc.6 <0.3.0-0 || >=0.2.0-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "dev"
+  },
+  {
+   "name": "@viogus/dsh-rtk",
+   "version": "0.2.5",
+   "range": ">=0.2.1-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "dev"
+  },
+  {
+   "name": "dsh-better-trajectory",
+   "version": "0.3.6",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "session"
+  },
+  {
+   "name": "@vlln/dsh-loop",
+   "version": "0.8.0",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "workflow"
+  },
+  {
+   "name": "@vlln/dsh-share-link",
+   "version": "0.7.7",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-glass-weather",
+   "version": "0.3.0",
+   "range": "^0.2.0-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-better",
+   "version": "0.5.5",
+   "range": "0.1.2-rc.1",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-huawei-connect",
+   "version": "1.3.4",
+   "range": ">=0.1.7-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "model"
+  },
+  {
+   "name": "dsh-rtl-flow",
+   "version": "0.3.0",
+   "range": "0.2.2-rc.1",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-nanny-calendar",
+   "version": "1.0.1",
+   "range": ">=0.2.1-rc.1 <0.3.0-0 || >=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-dragon-control",
+   "version": "0.5.4",
+   "range": ">=0.2.0-rc.2 <0.2.2-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "browser"
+  },
+  {
+   "name": "dsh-stellar-effort",
+   "version": "1.1.6",
+   "range": ">=0.2.1-rc.3 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-go-caveman",
+   "version": "0.1.1",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "usage"
+  },
+  {
+   "name": "dsh-go-codegraph",
+   "version": "0.1.2",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-gov-audit",
+   "version": "0.1.0",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "security"
+  },
+  {
+   "name": "dsh-heat-panel",
+   "version": "0.1.1",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "@wangxiaocuo/dsh-composer-prefill",
+   "version": "0.4.4",
+   "range": ">=0.2.2-rc.1 <0.2.3-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "@wangxiaocuo/dsh-session-trash",
+   "version": "0.8.6",
+   "range": ">=0.2.2-rc.1 <0.2.3-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "session"
+  },
+  {
+   "name": "@codewei823/dsh-model-picker-2level",
+   "version": "0.2.0",
+   "range": "^0.2.1-rc.3",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-conversation-artifacts",
+   "version": "0.1.0",
+   "range": ">=0.2.1-0 <0.3.0-0 || >=0.2.2-0 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "session"
+  },
+  {
+   "name": "dsh-xiaoqi-pet",
+   "version": "1.5.4",
+   "range": ">=0.2.1-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "fun"
+  },
+  {
+   "name": "dsh-english-notes-wall",
+   "version": "1.18.1",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-plugin-update-checker",
+   "version": "0.1.8",
+   "range": ">=0.2.0-0 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-token-usage-board",
+   "version": "0.2.11",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "usage"
+  },
+  {
+   "name": "@wssdll/dsh-chat-preset",
+   "version": "1.3.5",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "identity"
+  },
+  {
+   "name": "dsh-damage-pulse",
+   "version": "4.3.16",
+   "range": "^0.1.0-rc.5||^0.1.1-rc.2||^0.1.2-alpha.1||^0.1.3-alpha.1||^0.1.5-alpha.1||^0.1.6-alpha.1||^0.1.7-rc.2||0.2.0-rc.2||0.2.1-rc.1||0.2.1-rc.2||0.2.1-rc.3||0.2.1-rc.4||0.2.1-rc.5||0.2.2-alpha.2||0.2.2-alpha.3||0.2.2-alpha.2-ce7073d-dirty||0.2.2-rc.1||0.2.2-rc.2||0.2.2-rc.3||0.2.2-rc.4||0.2.2-rc.5||0.2.3-alpha.1||0.2.3-alpha.2||0.2.3-alpha.3||0.2.3-alpha.4||0.3.0-alpha.1||0.3.0-rc.1",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": [
+    "0.2.0-rc.2",
+    "0.2.1-rc.1",
+    "0.2.1-rc.2",
+    "0.2.1-rc.3",
+    "0.2.1-rc.4",
+    "0.2.1-rc.5",
+    "0.2.2-rc.1",
+    "0.2.2-rc.2",
+    "0.2.2-rc.3",
+    "0.2.2-rc.4",
+    "0.2.2-rc.5",
+    "0.3.0-rc.1"
+   ],
+   "category": "usage"
+  },
+  {
+   "name": "@wufeng0105/dsh-plugin-kit",
+   "version": "0.4.0",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "dev"
+  },
+  {
+   "name": "@wufeng0105/dsh-tool-keeper",
+   "version": "0.8.1",
+   "range": ">=0.2.2-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-unlimited-retry",
+   "version": "4.0.1",
+   "range": ">=0.2.3-0 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "model"
+  },
+  {
+   "name": "dsh-amphoreus",
+   "version": "0.5.2",
+   "range": "0.2.1-rc.2 || 0.2.1-rc.3",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": [
+    "0.2.1-rc.2",
+    "0.2.1-rc.3"
+   ],
+   "category": "skill"
+  },
+  {
+   "name": "dsh-native-uia",
+   "version": "0.10.3",
+   "range": "0.3.0-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-crew-x",
+   "version": "0.5.0",
+   "range": ">=0.1.0-rc.6 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-vercel-agent-browser",
+   "version": "0.1.2",
+   "range": "^0.2.2-rc.1",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "browser"
+  },
+  {
+   "name": "@xiaoyuyu6420/dsh-backup",
+   "version": "0.14.8",
+   "range": "^0.1.1-rc.2 || ^0.1.2-rc.1 || ^0.1.5-rc.1 || ^0.1.6-alpha.1 || ^0.1.7-alpha.1 || ^0.2.0-rc.1",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "dev"
+  },
+  {
+   "name": "dsh-convenient-window",
+   "version": "0.3.3",
+   "range": "0.2.2-rc.1 || 0.2.2-rc.5 || 0.3.0-rc.1 || 0.3.0-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": [
+    "0.2.2-rc.1",
+    "0.2.2-rc.5",
+    "0.3.0-rc.1",
+    "0.3.0-rc.2"
+   ],
+   "category": "tools"
+  },
+  {
+   "name": "dsh-session-location",
+   "version": "0.2.0",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-persona-hub",
+   "version": "0.6.1",
+   "range": ">=0.2.2-rc.5 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "identity"
+  },
+  {
+   "name": "dsh-tied-memory",
+   "version": "0.10.8",
+   "range": ">=0.2.2-rc.5 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "memory"
+  },
+  {
+   "name": "dshgo-dir-share",
+   "version": "1.0.0",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "remote"
+  },
+  {
+   "name": "dshgo-ego-remote",
+   "version": "0.1.1",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "browser"
+  },
+  {
+   "name": "dshgo-vmbridge",
+   "version": "1.0.0",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-service-monitor",
+   "version": "1.0.7",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "usage"
+  },
+  {
+   "name": "dsh-server-ops-agent",
+   "version": "0.3.0-beta.1",
+   "range": "0.2.2-rc.5",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "remote"
+  },
+  {
+   "name": "@yangdcm/dsh-expert-team",
+   "version": "1.8.0",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-session-color",
+   "version": "0.1.1",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-settings-drag",
+   "version": "0.4.0",
+   "range": ">=0.2.0-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-nebula-memory",
+   "version": "2.11.6",
+   "range": ">=0.2.0-0 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "memory"
+  },
+  {
+   "name": "dsh-owlrunkit",
+   "version": "0.24.1",
+   "range": ">=0.2.1-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "skill"
+  },
+  {
+   "name": "@aspen138/dsh-btw",
+   "version": "0.5.1",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-codex-session-pin",
+   "version": "1.0.2",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "session"
+  },
+  {
+   "name": "dsh-image-rescue",
+   "version": "0.1.0",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "@yiliang114/dsh-session-deck",
+   "version": "0.1.10",
+   "range": "0.2.1-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "session"
+  },
+  {
+   "name": "dsh-crabtodo",
+   "version": "0.2.5",
+   "range": "0.1.7-rc.1 || 0.1.7-rc.2 || 0.2.0-rc.1 || 0.2.0-rc.2 || 0.2.1-rc.1 || 0.2.1-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": [
+    "0.1.7-rc.1",
+    "0.1.7-rc.2",
+    "0.2.0-rc.1",
+    "0.2.0-rc.2",
+    "0.2.1-rc.1",
+    "0.2.1-rc.2"
+   ],
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-header-dock",
+   "version": "0.2.2",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-my-computer",
+   "version": "0.2.0",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "remote"
+  },
+  {
+   "name": "dsh-drag-graft",
+   "version": "2.2.1",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "session"
+  },
+  {
+   "name": "dsh-plugin-mcp-switch",
+   "version": "1.0.0",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "yuezhiye-dsh-closet",
+   "version": "0.1.8",
+   "range": ">=0.2.0-0 <0.3.0-0 || >=0.2.1-0 <0.3.0-0 || >=0.2.2-0 <0.3.0-0 || >=0.2.3-0 <0.3.0-0 || >=0.2.4-0 <0.3.0-0 || >=0.2.5-0 <0.3.0-0 || >=0.2.6-0 <0.3.0-0 || >=0.2.7-0 <0.3.0-0 || >=0.2.8-0 <0.3.0-0 || >=0.2.9-0 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-session-md-export",
+   "version": "0.1.0",
+   "range": ">=0.2.1-rc.3 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "session"
+  },
+  {
+   "name": "dsh-icon-theme",
+   "version": "0.3.0",
+   "range": "0.2.1-rc.5 || 0.2.2-alpha.3",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "theme"
+  },
+  {
+   "name": "dsh-niuma-timer",
+   "version": "1.12.5",
+   "range": ">=0.2.2-rc.5 <0.3.0-0 || 0.3.0-rc.1 || 0.3.0-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": [
+    "0.3.0-rc.1",
+    "0.3.0-rc.2"
+   ],
+   "category": "ui"
+  },
+  {
+   "name": "dsh-smart-file-butler",
+   "version": "1.0.1",
+   "range": "0.2.2-rc.5 || 0.3.0-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": [
+    "0.2.2-rc.5",
+    "0.3.0-rc.2"
+   ],
+   "category": "tools"
+  },
+  {
+   "name": "dsh-mcp-link",
+   "version": "0.1.1",
+   "range": "^0.2.0-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-totonai",
+   "version": "0.1.35",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "model"
+  },
+  {
+   "name": "dsh-ai-gateway-provider",
+   "version": "0.7.4",
+   "range": ">=0.2.1-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "model"
+  },
+  {
+   "name": "dsh-newapi-provider",
+   "version": "0.9.4",
+   "range": ">=0.2.1-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "model"
+  },
+  {
+   "name": "dsh-annotate-browser",
+   "version": "0.2.8",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "browser"
+  },
+  {
+   "name": "dsh-annotation",
+   "version": "0.1.11",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-device-mirror",
+   "version": "0.4.5",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "dev"
+  },
+  {
+   "name": "@zengevent/dsh-effort-dial",
+   "version": "0.8.2",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-github-link",
+   "version": "0.4.6",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "git"
+  },
+  {
+   "name": "dsh-paste-chip",
+   "version": "0.1.28",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-pr-panel",
+   "version": "0.6.50",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "git"
+  },
+  {
+   "name": "dsh-session-rail",
+   "version": "0.1.16",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "session"
+  },
+  {
+   "name": "@guowenzhang/dsh-mcp-manager",
+   "version": "1.7.4",
+   "range": ">=0.1.7-alpha.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-plugin-zsxq",
+   "version": "0.1.0",
+   "range": ">=0.2.0-rc.2 <0.2.1-0 || >=0.2.1-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-skill-zsxq",
+   "version": "0.1.0",
+   "range": ">=0.2.0-rc.2 <0.2.1-0 || >=0.2.1-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "skill"
+  },
+  {
+   "name": "dsh-quickshot",
+   "version": "0.2.3",
+   "range": ">=0.2.0-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-plugin-lrc",
+   "version": "0.2.1",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "memory"
+  },
+  {
+   "name": "dsh-plugin-todos",
+   "version": "0.2.0",
+   "range": ">=0.2.1-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-env-manager-plugin",
+   "version": "0.2.0",
+   "range": ">=0.2.1-rc.5 <0.3.0-0 || >=0.2.2-0 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "dev"
+  },
+  {
+   "name": "dsh-image-router",
+   "version": "0.6.8",
+   "range": ">=0.1.5-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "vision"
+  },
+  {
+   "name": "dsh-memory-hub",
+   "version": "0.8.1",
+   "range": ">=0.2.1-rc.5 <0.3.0-0 || >=0.2.2-0 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "memory"
+  },
+  {
+   "name": "token-usage-statistic",
+   "version": "1.3.0",
+   "range": ">=0.2.1-rc.5 <0.3.0-0 || >=0.2.2-0 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "usage"
+  },
+  {
+   "name": "dsh-reverse-plugin",
+   "version": "0.8.0",
+   "range": "^0.2.1-rc.3",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-review-outbox",
+   "version": "0.1.11",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "workflow"
+  },
+  {
+   "name": "dsh-citelint",
+   "version": "0.1.5",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-hashcheck",
+   "version": "0.1.5",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-numberlint",
+   "version": "0.1.4",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-outline-lint",
+   "version": "0.1.6",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-tablelint",
+   "version": "0.2.2",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-adr-check",
+   "version": "0.2.4",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-agreement-check",
+   "version": "0.1.5",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-api-doc-check",
+   "version": "0.1.5",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-bug-report-check",
+   "version": "0.1.4",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-commit-msg-check",
+   "version": "0.3.3",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-contributing-check",
+   "version": "0.1.2",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "docs"
+  },
+  {
+   "name": "dsh-dockerfile-check",
+   "version": "0.1.3",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-document-check",
+   "version": "0.1.12",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "docs"
+  },
+  {
+   "name": "dsh-env-example-check",
+   "version": "0.2.3",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-expense-claim-check",
+   "version": "0.1.3",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-handover-check",
+   "version": "0.2.7",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-incident-report-check",
+   "version": "0.1.4",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-invoice-check",
+   "version": "0.1.4",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-license-check",
+   "version": "0.2.3",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-listing-check",
+   "version": "0.2.2",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-meeting-notes-check",
+   "version": "0.1.6",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-migration-guide-check",
+   "version": "0.1.5",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "docs"
+  },
+  {
+   "name": "dsh-onboarding-check",
+   "version": "0.3.8",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-ops-runbook-check",
+   "version": "0.2.5",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-perf-report-check",
+   "version": "0.1.2",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "docs"
+  },
+  {
+   "name": "dsh-plugin-entry-check",
+   "version": "0.1.5",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "dev"
+  },
+  {
+   "name": "dsh-plugin-healthcheck",
+   "version": "0.3.2",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "dev"
+  },
+  {
+   "name": "dsh-plugin-package-check",
+   "version": "0.1.0",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "dev"
+  },
+  {
+   "name": "dsh-pr-description-check",
+   "version": "0.2.3",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-privacy-notice-check",
+   "version": "0.1.5",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "docs"
+  },
+  {
+   "name": "dsh-release-notes-check",
+   "version": "0.3.3",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-resume-check",
+   "version": "0.1.7",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-security-advisory-check",
+   "version": "0.1.4",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "security"
+  },
+  {
+   "name": "dsh-spec-doc-check",
+   "version": "0.1.5",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-test-report-check",
+   "version": "0.1.7",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-weekly-report-check",
+   "version": "0.1.5",
+   "range": ">=0.2.2-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-claude-desktop-theme",
+   "version": "0.12.1",
+   "range": ">=0.2.1-rc.3 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "theme"
+  },
+  {
+   "name": "dsh-plugin-artifacts",
+   "version": "2.1.1",
+   "range": ">=0.2.1-rc.4 <0.3.0-0 || >=2.0.0-0 <3.0.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "session"
+  },
+  {
+   "name": "dsh-plugin-sticky-wall",
+   "version": "1.8.0",
+   "range": ">=0.2.1-rc.4 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "ui"
+  },
+  {
+   "name": "dsh-agnes-studio",
+   "version": "1.1.8",
+   "range": ">=0.2.0-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  },
+  {
+   "name": "dsh-deepseek-search",
+   "version": "0.1.1",
+   "range": "^0.2.1-rc.5",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "browser"
+  },
+  {
+   "name": "dsh-custom-instructions",
+   "version": "0.1.0",
+   "range": ">=0.1.0-rc.7 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "identity"
+  },
+  {
+   "name": "dsh-plugin-upgrader",
+   "version": "1.12.0",
+   "range": ">=0.2.1-rc.3 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "market"
+  },
+  {
+   "name": "dsh-crash-guard",
+   "version": "1.0.2",
+   "range": ">=0.2.0-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "dev"
+  },
+  {
+   "name": "dsh-approval-toast",
+   "version": "1.0.5",
+   "range": ">=0.2.1-rc.1 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "notify"
+  },
+  {
+   "name": "@zyfgood/dsh-feishu-bot",
+   "version": "0.9.0",
+   "range": ">=0.2.0-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "remote"
+  },
+  {
+   "name": "@zyfgood/dsh-mobile",
+   "version": "0.2.0",
+   "range": ">=0.2.1-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "remote"
+  },
+  {
+   "name": "@zyfgood/dsh-web-search-tavily",
+   "version": "0.2.0",
+   "range": ">=0.2.0-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "browser"
+  },
+  {
+   "name": "@zyfgood/dsh-whale-girl",
+   "version": "0.3.0",
+   "range": ">=0.2.0-rc.2 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "fun"
+  },
+  {
+   "name": "dsh-model-capability-sync",
+   "version": "0.2.1",
+   "range": "^0.2.1-rc.2",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "model"
+  },
+  {
+   "name": "dsh-deepseek-exa-hybrid-search",
+   "version": "1.1.3",
+   "range": ">=0.2.1-rc.4 <0.3.0-0",
+   "installable": false,
+   "reason": "not-satisfied",
+   "rcPins": null,
+   "category": "tools"
+  }
+ ]
+}
