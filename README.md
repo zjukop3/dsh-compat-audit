@@ -124,3 +124,17 @@ Full list: `data/catalog-compat-0.3.0-rc.3.json` (837 rows with range, version a
 Those two files are what the catalog needs but does not have: `probe-npm.mjs` already records
 `engines.dsh` and `market-index.mjs` copies it into `index.json`, but no step evaluates it. Proposed there
 as [awesome-dsh-plugin#23851](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/23851).
+
+## The fix, verified by control
+
+Changing one line in `package.json` is enough, and it does not depend on the registry — the runtime reads the
+package's own manifest at install time. Same package, two ranges, installed from a local tarball into a fresh
+`0.3.0-rc.3` profile:
+
+| `engines.dsh` | result |
+|---|---|
+| `>=0.2.2-rc.1 <0.3.0-0` | `exit 1` — `installation rejected: ... is incompatible with dsh 0.3.0-rc.3` |
+| `>=0.2.2-rc.1 \|\| >=0.3.0-0 <0.4.0-0` | `exit 0` — installed |
+
+`dsh-plugin-healthcheck@0.3.4` now carries the second range; it is refused on `0.3.0-rc.3` at `0.3.3` and
+installs at `0.3.4`. That is the whole remedy offered to the 837 entries above.
