@@ -17,6 +17,23 @@ This repo recomputes that verdict for every npm package that looks like a DSH pl
 
 DSH 0.3.0 起在安装期校验 `engines.dsh`，不满足就**直接拒绝安装**；没声明的放行。这个仓库在每次 DSH 发版时重算一遍全量判定。
 
+## A usable plugin market index — 8,355 plugins, format 1
+
+DSH 0.3.0 ships the Plugins page **Discover** tab itself and reads the plugin market indexes a user configures, so a
+catalog now ships as an index document instead of its own UI. This repo builds one from the awesome-dsh-plugin catalog:
+
+```
+https://zjukop3.github.io/dsh-compat-audit/market-index.json          # up to 15 releases per plugin, 15.4 MB
+https://zjukop3.github.io/dsh-compat-audit/market-index-latest.json   # newest release only, 9.3 MB
+```
+
+8,355 plugins, 62,253 releases, 23 categories. Each release carries the DSH range its manifest declares (falling back
+to the lockstep `@deepseek-ai/dsh*` peer range — the same field the install gate reads), so Discover shows compatibility
+before an install is attempted. Validated with the host's own `parseMarketIndex`, extracted unmodified from the DSH
+app bundle. See [MARKET-INDEX.md](MARKET-INDEX.md) to enable it and to rebuild it.
+
+Turn it on in DSH: **Plugins → Experimental plugins → Custom plugin indexes**, then add the URL above.
+
 ## Current result — `0.3.0-rc.3`, 2026-12-17
 
 | | |
