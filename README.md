@@ -546,3 +546,24 @@ Re-running the same 2,539 packages with the real two-stage rule (`node evaluate-
 Numbers on this page that are now known to be floors rather than totals: 837, 1,459, 622, 573,846. They remain
 correct **for the engines-only denominator**, and are labelled as such below. The correction is raised on the PR:
 [awesome-dsh-plugin#23851](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/23851).
+
+### The peer branch, confirmed on the runtime
+
+The two-stage rule stopped being an inference. An install attempt on a package with **no `engines.dsh`** and one
+`@deepseek-ai/dsh-llm` peer:
+
+```
+$ dsh plugin --profile peer-probe add @5115qwq/dsh-lantern
+dsh: installation rejected: Plugin @5115qwq/dsh-lantern@1.1.3 is incompatible with dsh 0.3.0-rc.3:
+requirements {"@deepseek-ai/dsh-llm":">=0.1.5-rc.2 <0.2.0-0 || >=0.2.0-rc.1 <0.3.0-0"}
+dsh: nothing was installed.
+```
+
+The key is what `requirements` names: the **peer**, not `engines.dsh`. Same shape as `dshmarket@1.69.0` in
+`dsh-market#1400`.
+
+So the 322 is not a paper number: 180 refused through `engines.dsh`, 142 through a peer, and the count is a floor
+wherever the input lacks peer data. Schema-level consequence, raised on `dsh-market#1408`: an index that records
+only `minDshVersion` or only `enginesDsh` cannot express 142 of the refusals, and an index that records neither
+peerDependencies nor a pre-evaluated verdict leaves its readers estimating (12.6% of the no-engines group on the
+npm side → roughly 560 of the catalog's 4,444).
