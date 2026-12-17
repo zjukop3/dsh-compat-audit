@@ -1,7 +1,8 @@
 <!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Which version of a DSH plugin can I install?</title>
+<title>dsh: installation rejected — which plugin version can I install?</title>
+<meta name="description" content="DeepSeek Harness refuses an install when a plugin's engines.dsh range does not cover your version. Pick your dsh version and a package name to get the release that actually installs, including when the newest one is the one being refused.">
 <style>
   :root { color-scheme: light dark; }
   body { font: 16px/1.6 system-ui, sans-serif; max-width: 46rem; margin: 3rem auto; padding: 0 1.5rem; }
@@ -39,6 +40,19 @@ This says which release to use instead — including when the newest one is the 
 <div id="answer" class="answer" hidden></div>
 
 <p class="hint" id="coverage"></p>
+
+<h2>Why the install was refused</h2>
+<p>dsh checks one field before it installs anything: the release's <code>engines.dsh</code> range. If your dsh version is
+not inside it, the install is refused outright — not warned about. A release that declares nothing is let through.</p>
+<table>
+  <tr><th>what the range says</th><th>survives a release train?</th></tr>
+  <tr><td><code>&gt;=0.3.0-0 &lt;0.4.0-0</code> — the minor line</td><td>yes: every rc, every patch, and the final</td></tr>
+  <tr><td><code>^0.2.0-0</code> or <code>&lt;0.3.0-0</code> — a ceiling</td><td>no: drops the moment the next minor ships</td></tr>
+  <tr><td><code>0.3.0-rc.2</code> — an exact pin</td><td>no: the next rc is already outside it</td></tr>
+  <tr><td><code>0.3.0-rc.1 || 0.3.0-rc.2</code> — enumerated rcs</td><td>no: catches up only after each publish</td></tr>
+</table>
+<p class="hint">Of the 761 plugins that refuse <code>0.3.0-rc.3</code> today, 623 use a ceiling and 101 pin or enumerate
+individual releases. <a href="engines.html">How fast the ecosystem moved</a> has the breakdown.</p>
 
 <script type="module">
 const hostSelect = document.getElementById('host')
