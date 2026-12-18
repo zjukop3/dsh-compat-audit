@@ -28,11 +28,20 @@ const argOf = (flag, fallback) => {
 const OUT = argOf('--json', join(root, 'docs', 'engines-history.json'))
 /** First release that opened the 0.3.0 line. */
 const SINCE = argOf('--since', '2026-12-11')
+/**
+ * The release a plugin's history is judged against — the `0.3.0` line stays
+ * the subject, but which rc counts as "covers it" follows `dist-tags.latest`
+ * so the numbers move with the ecosystem instead of being pinned here.
+ */
+const HOST = argOf('--host', (() => {
+  const packument = JSON.parse(readFileSync(join(root, 'data', 'dsh-packument.json'), 'utf8'))
+  return packument['dist-tags']?.latest ?? '0.3.0-rc.3'
+})())
 
 const PIVOT = SINCE
 const covers03 = range => {
   if (typeof range !== 'string' || semver.validRange(range) === null) return undefined
-  return semver.satisfies('0.3.0-rc.3', range, { includePrerelease: true })
+  return semver.satisfies(HOST, range, { includePrerelease: true })
 }
 
 const rows = []
@@ -94,6 +103,7 @@ const payload = {
   generatedAt: new Date().toISOString(),
   pivot: PIVOT,
   pivotNote: 'dsh 0.3.0-alpha.1 publishes on this day; 0.3.0-rc.1 follows on 2026-12-12.',
+  host: HOST,
   totals: {
     plugins: rows.length,
     releases: rows.reduce((sum, row) => sum + row.releases, 0),

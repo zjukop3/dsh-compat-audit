@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Why the plugins that still refuse 0.3.0-rc.3 refuse it.
+ * Why the plugins that still refuse the running dsh release refuse it.
  *
  * The shapes matter more than the count: an author who pins the exact rc they
  * tested against, or writes a ceiling at the current release, has already done
@@ -14,7 +14,19 @@ import semver from 'semver'
 
 const root = dirname(dirname(fileURLToPath(import.meta.url)))
 const CACHE = join(root, 'data', 'npm')
-const HOST = process.env.HOST_VERSION ?? '0.3.0-rc.3'
+/**
+ * The host to judge against. Defaults to whatever `dist-tags.latest` names in
+ * the cached packument, so a new rc does not need this file edited; override
+ * with HOST_VERSION when asking about an older release.
+ */
+const HOST = process.env.HOST_VERSION ?? latestHost()
+
+function latestHost() {
+  const packument = JSON.parse(readFileSync(join(root, 'data', 'dsh-packument.json'), 'utf8'))
+  const latest = packument['dist-tags']?.latest
+  if (typeof latest !== 'string') throw new Error('data/dsh-packument.json names no dist-tags.latest')
+  return latest
+}
 
 const EXACT = /^\d+\.\d+\.\d+(?:-[0-9A-Za-z.-]+)?$/
 const shapeOf = (range) => {

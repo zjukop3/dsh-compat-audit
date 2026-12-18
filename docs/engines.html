@@ -16,13 +16,13 @@
 </style>
 <h1>How fast the DSH plugin ecosystem moved to 0.3.0</h1>
 <p class="sub">Every npm release of every plugin in the catalog, grouped by the day its <code>engines.dsh</code> range first
-covered <code>0.3.0-rc.3</code>. Generated <span id="gen"></span> from 119,398 published releases.</p>
+covered <code id="hdr-host">0.3.0-rc.3</code>. Generated <span id="gen"></span> from 119,398 published releases.</p>
 
 <h2>Where things stand</h2>
 <table>
   <tr><td>plugins on npm</td><td class="n" id="t-plugins"></td></tr>
-  <tr><td>now covers <code>0.3.0-rc.3</code></td><td class="n" id="t-covers"></td></tr>
-  <tr><td>now refuses <code>0.3.0-rc.3</code></td><td class="n" id="t-refuses"></td></tr>
+  <tr><td>now covers <code class="host">0.3.0-rc.3</code></td><td class="n" id="t-covers"></td></tr>
+  <tr><td>now refuses <code class="host">0.3.0-rc.3</code></td><td class="n" id="t-refuses"></td></tr>
   <tr><td>declares no range at all (treated as "any version")</td><td class="n" id="t-none"></td></tr>
 </table>
 
@@ -61,7 +61,7 @@ range still stops at the release they happened to test. The shape that survives 
   treats those as "any version", so the catalog's index tells every reader they are compatible with 0.3.0 whether or
   not they are. Most of them support it through a lockstep <code>@deepseek-ai/dsh*</code> peer range instead — which
   the gate reads, and the index does not.</li>
-  <li><strong id="p-refuses"></strong> plugins still refuse <code>0.3.0-rc.3</code> outright, most of them on an
+  <li><strong id="p-refuses"></strong> plugins still refuse <code class="host">0.3.0-rc.3</code> outright, most of them on an
   explicit <code>&lt;0.3.0</code> ceiling or an exact pin.</li>
 </ul>
 
@@ -69,13 +69,20 @@ range still stops at the release they happened to test. The shape that survives 
 <p><a href="engines-history.json">engines-history.json</a> — per plugin: every release's range, the release that first
 covered 0.3.0, and what came before it. Rebuild with
 <code>node scripts/engines-history.mjs</code> from a warmed <code>data/npm</code> cache.</p>
-<p>Judgement is <code>semver.satisfies('0.3.0-rc.3', range, { includePrerelease: true })</code> — the same call dsh's
+<p>Judgement is <code>semver.satisfies(<span id="judge-host">'0.3.0-rc.3'</span>, range, { includePrerelease: true })</code> — the same call dsh's
 install gate makes.</p>
 
 <script type="module">
 const data = await (await fetch('engines-history.json')).json()
 const n = (value) => value.toLocaleString('en-US')
 document.getElementById('gen').textContent = data.generatedAt.slice(0, 10)
+// The judge target follows `dist-tags.latest`, so every label on this page is
+// filled from the payload rather than frozen when the page was written.
+if (typeof data.host === 'string') {
+  for (const el of document.querySelectorAll('.host, #hdr-host')) el.textContent = data.host
+  const judge = document.getElementById('judge-host')
+  if (judge !== null) judge.textContent = `'${data.host}'`
+}
 document.getElementById('t-plugins').textContent = n(data.totals.plugins)
 document.getElementById('t-covers').textContent = n(data.totals.covers03Now)
 document.getElementById('t-refuses').textContent = n(data.totals.rejects03Now)
